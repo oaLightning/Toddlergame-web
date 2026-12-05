@@ -15678,6 +15678,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "play-four-in-a-row.four-in-a-row": {
+    "text": "בחרו דמויות. בכל תור לחצו על טור כדי להפיל דמות. מי שמחברת ארבע דמויות בקו מנצחת.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "fa25ccc174c5692ace896614989ad150d53d88a9fc91fc26d7472fc475517c72",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "play.freeze.instructions": {
     "text": "בואי נעשה קסם כמו אלזה! לחצי על הדברים שזזים והקפיאי אותם. אין צורך למהר.",
     "lang": "he",

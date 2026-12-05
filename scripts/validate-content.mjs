@@ -9,7 +9,7 @@ const server = await createServer({ root, server: { middlewareMode: true }, appT
 try {
   const { lessons, wordBuildingPrerequisites = {} } = await server.ssrLoadModule('/src/content/index.ts');
   const ids = new Set();
-  const kinds = new Set(['introduce', 'trace', 'find', 'match', 'color', 'select', 'paint', 'count', 'arithmetic', 'keypad', 'handwrite', 'number-shape', 'build', 'freeze', 'puzzle', 'keybash', 'typing', 'trace-practice', 'trace-word', 'tic-tac-toe']);
+  const kinds = new Set(['introduce', 'trace', 'find', 'match', 'color', 'select', 'paint', 'count', 'arithmetic', 'keypad', 'handwrite', 'number-shape', 'build', 'freeze', 'puzzle', 'keybash', 'typing', 'trace-practice', 'trace-word', 'tic-tac-toe', 'four-in-a-row']);
   const plain = s => s.normalize('NFD').replace(/[\u0591-\u05C7]/g, '');
   const asset = path => assert(existsSync(resolve(root, 'public', path.replace(/^\.\//, ''))), `Missing asset: ${path}`);
   let pages = 0;

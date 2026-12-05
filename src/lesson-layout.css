@@ -136,3 +136,25 @@
   .exercise-content .puzzle-tray-first { grid-row: 1; }
   .exercise-content .puzzle-tray-last { grid-row: 3; }
 }
+
+.exercise-content .puzzle-layout { --board-width: min(48cqw, max(125px, calc((100cqh - 94px) * .75)), 380px); }
+.exercise-content .typing-tools { margin: 5px 0; gap: 6px; }
+.exercise-content .typing-keyboard { padding: 7px 5px; }
+.exercise-content .typing-key { height: clamp(28px, 10cqh, 53px); }
+.exercise-content .typing-key-row { margin: 4px auto; }
+.exercise-content .typing-actions:empty { display: none; }
+.exercise-content .handwrite-number .handwrite-paper { width: min(100%, 215px, 37cqh); }
+.activity-handwrite > .objects { display: grid; grid-template-columns: repeat(10, minmax(0,1fr)); width: min(100%,380px); gap: 2px; }
+.activity-handwrite > .objects .object { font-size: clamp(12px, 6cqw, 28px); padding: 1px; }
+.exercise-content .handwrite-number p { font-size: .85rem; }
+.exercise-content .numeral-actions button { padding: 6px 10px; min-height: 34px; }
+.drop-board {
+  width: min(97cqw, max(124px, calc((100cqh - 126px) * 7 / 6)), 490px);
+  aspect-ratio: 7/6; display: grid; grid-template-columns: repeat(7,minmax(0,1fr));
+  gap: 3px; padding: 4px; margin: auto; border-radius: 12px; background: #e6d7f2;
+}
+.drop-board button { display: grid; grid-template-rows: repeat(6,minmax(0,1fr)); gap: 3px; min-height: 0; padding: 0; opacity: 1; }
+.drop-board button:hover:not(:disabled) { transform: none; }
+.drop-board span { display: grid; place-items: center; min-height: 0; background: #fff9ff; border-radius: 35%; }
+.drop-board span.winning-cell { background: #c3ebd1; box-shadow: inset 0 0 0 2px #82b496; }
+.drop-board img { display: block; width: 100%; height: 100%; object-fit: contain; padding: 2px; pointer-events: none; }

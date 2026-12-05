@@ -3,7 +3,7 @@ import type { Choice, Exercise, Lesson } from './types';
 import { answerFor, graphemes, numberChoices, plain, shuffled } from './learning';
 import { assetUrl, speak } from './audio';
 import Trace, { TraceRow } from './Trace';
-import TicTacToe from './games/TicTacToe';
+import LineGame from './games/LineGame';
 import PaintGame from './games/PaintGame';
 import HandwriteNumber from './games/HandwriteNumber';
 import NumberShapeGame from './games/NumberShapeGame';
@@ -36,7 +36,7 @@ export default function ExerciseView({page,lesson,onSuccess,onWrong,onRestart,na
  });
  const [exampleOrder]=useState(()=>shuffled((page.examples??[]).map((_,index)=>index)));
  const font=(i=0)=>recognitionClass(`${lesson.id}/${page.id}`,i);
- if(page.kind==='tic-tac-toe')return <TicTacToe onComplete={onSuccess} onRestart={onRestart} effects={effects}/>;
+ if(page.kind==='tic-tac-toe'||page.kind==='four-in-a-row')return <LineGame drop={page.kind==='four-in-a-row'} onComplete={onSuccess} onRestart={onRestart} effects={effects}/>;
  if(page.traceCells)return <TraceRow cells={page.traceCells} practice={page.kind==='trace-practice'} rtl={lesson.theme==='hebrew'} onSuccess={onSuccess}/>;
  if(page.kind==='number-shape')return <NumberShapeGame target={page.target} letters={page.letters} onSuccess={onSuccess} onWrong={onWrong}/>;
  if(page.kind==='handwrite')return <>{page.count!==undefined&&<div className="objects">{Array.from({length:Math.min(20,page.count)},(_,i)=><span className="object" key={i}>{page.emoji??'🍎'}</span>)}</div>}<HandwriteNumber answer={answerFor(page)} onSuccess={onSuccess} onWrong={onWrong}/></>;
