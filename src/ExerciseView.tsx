@@ -1,8 +1,9 @@
 import { useState } from 'react';
-import type { Exercise, Lesson } from './types';
-import { answerFor, graphemes, numberChoices, plain } from './learning';
+import type { Choice, Exercise, Lesson } from './types';
+import { answerFor, graphemes, numberChoices, plain, shuffled } from './learning';
 import { assetUrl, speak } from './audio';
-import Trace from './Trace';
+import Trace, { TraceRow } from './Trace';
+import TicTacToe from './games/TicTacToe';
 import PaintGame from './games/PaintGame';
 import HandwriteNumber from './games/HandwriteNumber';
 import NumberShapeGame from './games/NumberShapeGame';
@@ -11,9 +12,32 @@ import PuzzleGame from './games/PuzzleGame';
 import KeyBashGame from './games/KeyBashGame';
 import TypingGame from './games/TypingGame';
 import { recognitionClass } from './recognition';
-export default function ExerciseView({page,lesson,onSuccess,onWrong,onRestart,narration,effects}: {page:Exercise;lesson:Lesson;onSuccess:()=>void;onWrong:()=>void;onRestart:()=>void;narration:boolean;effects:boolean}) {
+export default function ExerciseView({page,lesson,onSuccess,onWrong,onRestart,narration,effects}: {page:Exercise;lesson:Lesson;onSuccess:(playPraise?:boolean)=>void;onWrong:()=>void;onRestart:()=>void;narration:boolean;effects:boolean}) {
  const [selected,setSelected]=useState<string[]>([]); const [found,setFound]=useState<number[]>([]); const [built,setBuilt]=useState<number[]>([]);const [entry,setEntry]=useState('');const [revealed,setRevealed]=useState(false);
+ const [items]=useState<Choice[]>(()=>{
+  const answer=answerFor(page);
+  const base=page.choices??numberChoices(answer).map(n=>({id:String(n),label:String(n),correct:n===answer}));
+  if(!page.wordChoicePool)return shuffled(base);
+  const correctCount=base.filter(choice=>choice.correct).length;
+  const correct=shuffled(page.wordChoicePool.filter(choice=>choice.correct));
+  const usedPictures=new Set<string>();
+  function pick(pool:Choice[],count:number){
+   return pool.filter(choice=>{
+    if(!choice.emoji||usedPictures.has(choice.emoji))return false;
+    usedPictures.add(choice.emoji);
+    return true;
+   }).slice(0,count);
+  }
+  const answers=pick(correct,correctCount);
+  usedPictures.clear();
+  answers.forEach(choice=>{if(choice.emoji)usedPictures.add(choice.emoji);});
+  const distractors=pick(shuffled(page.wordChoicePool.filter(choice=>!choice.correct)),base.length-correctCount);
+  return answers.length+distractors.length===base.length?shuffled([...answers,...distractors]):shuffled(base);
+ });
+ const [exampleOrder]=useState(()=>shuffled((page.examples??[]).map((_,index)=>index)));
  const font=(i=0)=>recognitionClass(`${lesson.id}/${page.id}`,i);
+ if(page.kind==='tic-tac-toe')return <TicTacToe onComplete={onSuccess} onRestart={onRestart} effects={effects}/>;
+ if(page.traceCells)return <TraceRow cells={page.traceCells} practice={page.kind==='trace-practice'} rtl={lesson.theme==='hebrew'} onSuccess={onSuccess}/>;
  if(page.kind==='number-shape')return <NumberShapeGame target={page.target} letters={page.letters} onSuccess={onSuccess} onWrong={onWrong}/>;
  if(page.kind==='handwrite')return <>{page.count!==undefined&&<div className="objects">{Array.from({length:Math.min(20,page.count)},(_,i)=><span className="object" key={i}>{page.emoji??'🍎'}</span>)}</div>}<HandwriteNumber answer={answerFor(page)} onSuccess={onSuccess} onWrong={onWrong}/></>;
  if(page.kind==='paint')return <PaintGame target={page.target} onComplete={onSuccess} onRestart={onRestart} narration={narration} effects={effects}/>;
@@ -21,11 +45,23 @@ export default function ExerciseView({page,lesson,onSuccess,onWrong,onRestart,na
  if(page.kind==='puzzle')return <PuzzleGame onComplete={onSuccess} onRestart={onRestart} narration={narration} effects={effects}/>;
  if(page.kind==='keybash')return <KeyBashGame onComplete={onSuccess} onRestart={onRestart} narration={narration} effects={effects}/>;
  if(page.kind==='typing')return <TypingGame mode={page.typingMode??'find'} locale={page.keyboardLocale??lesson.locale} targets={page.targets} sequences={page.sequences} onComplete={onSuccess} onRestart={onRestart} narration={narration} effects={effects}/>;
- const answer=answerFor(page); const choose=(correct:boolean)=>correct?onSuccess():onWrong(); const items=page.choices ?? numberChoices(answer).map(n=>({id:String(n),label:String(n),correct:n===answer,emoji:undefined,image:undefined}));
+ const answer=answerFor(page); const choose=(correct:boolean)=>correct?onSuccess():onWrong();
  const objects=(count:number,clickable=false)=><div className="objects">{Array.from({length:Math.max(0,Math.min(count,20))},(_,i)=><button key={i} className={`object ${selected.includes(String(i))?'counted':''}`} aria-label={`${page.emoji??'פריט'} ${i+1}`} onClick={()=>{if(!clickable)return;setSelected(v=>v.includes(String(i))?v:[...v,String(i)]);speak(String(selected.includes(String(i))?selected.indexOf(String(i))+1:selected.length+1),'he',undefined,narration);}}>{page.emoji??'🍎'}{clickable&&selected.includes(String(i))&&<small>{selected.indexOf(String(i))+1}</small>}</button>)}</div>;
  const options=<div className="choices">{items.map(choice=><button key={choice.id} className={`choice ${selected.includes(choice.id)?'chosen':''}`} onClick={()=>choose(!!choice.correct)}>{choice.image?<img src={assetUrl(choice.image)} alt=""/>:choice.emoji&&<span className="choice-emoji">{choice.emoji}</span>}<span className={font(Number(choice.id)||0)}>{choice.label}</span></button>)}</div>;
  const keypad=<><output className="number-entry" aria-live="polite">{entry||'?'}</output><div className="keypad" dir="ltr">{['1','2','3','4','5','6','7','8','9','⌫','0','✓'].map(key=><button className={key==='✓'?'submit':''} key={key} aria-label={key==='⌫'?'מחיקה':key==='✓'?'בדיקת תשובה':key} onClick={()=>key==='⌫'?setEntry(v=>v.slice(0,-1)):key==='✓'?choose(entry!==''&&Number(entry)===answer):setEntry(v=>(v+key).slice(-2))}>{key}</button>)}</div></>;
- if(page.kind==='introduce')return <><div className={`hero-letter ${font()}`}>{page.target}</div><div className="examples">{page.examples?.map((example,i)=><button key={i} className="example" onClick={()=>speak(example.word,lesson.locale,`${lesson.id}.${page.id}.example.${i}`,narration)}>{example.image?<img src={assetUrl(example.image)} alt=""/>:<span className="example-emoji">{example.emoji??'✨'}</span>}<span className={font(i)} dir={lesson.locale==='he'?'rtl':'ltr'}>{graphemes(example.word).map((letter,j)=><span key={j} className={plain(example.highlight).includes(plain(letter))?'highlight':''}>{letter}</span>)}</span><small>🔊</small></button>)}</div><button className="primary" onClick={onSuccess}>הכרנו! ממשיכים ←</button></>;
+ if(page.kind==='introduce'){
+  const examples=page.examples??[];
+  const hero=<span className={`hero-letter ${font()}`}>{page.target}</span>;
+  return <>{examples.length?hero:<button onClick={()=>onSuccess(false)} aria-label={page.target}>{hero}</button>}
+   <div className="examples">{exampleOrder.map(i=>{const example=examples[i];return <button key={i} className="example" aria-pressed={found.includes(i)} onClick={()=>{
+    speak(example.word,lesson.locale,`${lesson.id}.${page.id}.example.${i}`,narration);
+    if(found.includes(i))return;
+    const next=[...found,i];setFound(next);
+    if(next.length===examples.length)onSuccess(false);
+   }}>{example.image?<img src={assetUrl(example.image)} alt=""/>:<span className="example-emoji">{example.emoji??'✨'}</span>}
+   <span className={font(i)} dir={lesson.locale==='he'?'rtl':'ltr'}>{graphemes(example.word).map((letter,j)=><span key={j} className={plain(example.highlight).includes(plain(letter))?'highlight':''}>{letter}</span>)}</span>
+   <small aria-hidden="true">{found.includes(i)?'✓':'🔊'}</small></button>;})}</div></>;
+ }
  if(page.kind==='trace')return <Trace target={page.target??''} strokes={page.strokes} onSuccess={onSuccess}/>;
  if(page.kind==='find'){const letters=graphemes(page.text??'');const matches=letters.map((letter,i)=>plain(letter)===plain(page.target??'')?i:-1).filter(i=>i>=0);return <><div className="find-target">מחפשים <strong>{page.target}</strong></div><div className="find-text" dir={lesson.locale==='he'?'rtl':'ltr'}>{letters.map((letter,i)=>/\s/.test(letter)?<span className="word-space" key={i}/>:<button key={i} className={`letter-tile ${font(i)} ${found.includes(i)?'found':''}`} onClick={()=>{if(found.includes(i))return;if(matches.includes(i)){const next=[...found,i];setFound(next);if(next.length===matches.length)onSuccess();}else onWrong();}}>{letter}</button>)}</div><p className="muted">{found.length} / {matches.length} נמצאו</p></>;}
  if(page.kind==='color'||page.kind==='select'){const correct=items.filter(c=>c.correct).map(c=>c.id);return <div className="color-grid selection-grid">{items.map((choice,i)=><button key={choice.id} className={`color-choice ${selected.includes(choice.id)?'painted chosen-picture':''}`} aria-pressed={selected.includes(choice.id)} onClick={()=>{if(!choice.correct){onWrong();return;}if(selected.includes(choice.id))return;const next=[...selected,choice.id];setSelected(next);if(correct.every(id=>next.includes(id)))onSuccess();}}>{choice.image?<img src={assetUrl(choice.image)} alt=""/>:choice.emoji?<span>{choice.emoji}</span>:null}<strong className={`${!choice.emoji?'pictured-label':''} ${font(i)}`}>{choice.label}</strong>{selected.includes(choice.id)&&<small>✓</small>}</button>)}</div>;}

@@ -560,6 +560,11 @@
     "lang": "he"
   },
   {
+    "id": "he-alef.he-alef-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "he-alef-words",
     "text": "בואי נסתכל על מילים שמתחילות באות אלף. לחצי על תמונה כדי לשמוע את המילה.",
     "lang": "he"
@@ -652,6 +657,11 @@
   {
     "id": "he-bet-trace",
     "text": "עקבי באצבע אחרי הקווים של האות בית.",
+    "lang": "he"
+  },
+  {
+    "id": "he-bet.he-bet-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -755,6 +765,11 @@
     "lang": "he"
   },
   {
+    "id": "he-gimel.he-gimel-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "he-gimel-words",
     "text": "בואי נסתכל על מילים שמתחילות באות גימל. לחצי על תמונה כדי לשמוע את המילה.",
     "lang": "he"
@@ -852,6 +867,11 @@
   {
     "id": "he-dalet-trace",
     "text": "עקבי באצבע אחרי הקווים של האות דלת.",
+    "lang": "he"
+  },
+  {
+    "id": "he-dalet.he-dalet-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -960,13 +980,28 @@
     "lang": "he"
   },
   {
+    "id": "he-known-words.he-known-words-dad-trace",
+    "text": "עקבי אחרי האותיות במילה אבא, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
     "id": "he-known-words-fish",
     "text": "המילה היא דג. בני את המילה דג.",
     "lang": "he"
   },
   {
+    "id": "he-known-words.he-known-words-fish-trace",
+    "text": "עקבי אחרי האותיות במילה דג, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
     "id": "he-known-words-roof",
     "text": "המילה היא גג. בני את המילה גג.",
+    "lang": "he"
+  },
+  {
+    "id": "he-known-words.he-known-words-roof-trace",
+    "text": "עקבי אחרי האותיות במילה גג, מימין לשמאל.",
     "lang": "he"
   },
   {
@@ -1002,6 +1037,11 @@
   {
     "id": "he-he-trace",
     "text": "עקבי באצבע אחרי הקווים של האות הא.",
+    "lang": "he"
+  },
+  {
+    "id": "he-he.he-he-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -1075,6 +1115,11 @@
     "lang": "he"
   },
   {
+    "id": "he-vav.he-vav-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "he-vav-words",
     "text": "בואי נסתכל על מילים שמתחילות באות וו. לחצי על תמונה כדי לשמוע את המילה.",
     "lang": "he"
@@ -1142,6 +1187,11 @@
   {
     "id": "he-zayin-trace",
     "text": "עקבי באצבע אחרי הקווים של האות זין.",
+    "lang": "he"
+  },
+  {
+    "id": "he-zayin.he-zayin-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -1215,6 +1265,11 @@
     "lang": "he"
   },
   {
+    "id": "he-het.he-het-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "he-het-words",
     "text": "בואי נסתכל על מילים שמתחילות באות חית. לחצי על תמונה כדי לשמוע את המילה.",
     "lang": "he"
@@ -1285,6 +1340,11 @@
     "lang": "he"
   },
   {
+    "id": "he-tet.he-tet-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "he-tet-words",
     "text": "בואי נסתכל על מילים שמתחילות באות טית. לחצי על תמונה כדי לשמוע את המילה.",
     "lang": "he"
@@ -1352,6 +1412,11 @@
   {
     "id": "he-yod-trace",
     "text": "עקבי באצבע אחרי הקווים של האות יוד.",
+    "lang": "he"
+  },
+  {
+    "id": "he-yod.he-yod-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -1445,6 +1510,11 @@
     "lang": "he"
   },
   {
+    "id": "he-words-to-yod.he-words-to-yod-build-0-trace",
+    "text": "עקבי אחרי האותיות במילה דובי, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
     "id": "he-words-to-yod-count-0",
     "text": "ספרי את האותיות הכתובות במילה דובי. כמה אותיות יש בה?",
     "lang": "he"
@@ -1452,6 +1522,11 @@
   {
     "id": "he-words-to-yod-build-1",
     "text": "המילה היא דוד. הרכיבי את המילה דוד, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
+    "id": "he-words-to-yod.he-words-to-yod-build-1-trace",
+    "text": "עקבי אחרי האותיות במילה דוד, מימין לשמאל.",
     "lang": "he"
   },
   {
@@ -1465,6 +1540,11 @@
     "lang": "he"
   },
   {
+    "id": "he-words-to-yod.he-words-to-yod-build-2-trace",
+    "text": "עקבי אחרי האותיות במילה חיה, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
     "id": "he-words-to-yod-count-2",
     "text": "ספרי את האותיות הכתובות במילה חיה. כמה אותיות יש בה?",
     "lang": "he"
@@ -1475,6 +1555,11 @@
     "lang": "he"
   },
   {
+    "id": "he-words-to-yod.he-words-to-yod-build-3-trace",
+    "text": "עקבי אחרי האותיות במילה בגד, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
     "id": "he-words-to-yod-count-3",
     "text": "ספרי את האותיות הכתובות במילה בגד. כמה אותיות יש בה?",
     "lang": "he"
@@ -1482,6 +1567,11 @@
   {
     "id": "he-words-to-yod-build-4",
     "text": "המילה היא זהב. הרכיבי את המילה זהב, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
+    "id": "he-words-to-yod.he-words-to-yod-build-4-trace",
+    "text": "עקבי אחרי האותיות במילה זהב, מימין לשמאל.",
     "lang": "he"
   },
   {
@@ -1502,6 +1592,11 @@
   {
     "id": "he-kaf-trace",
     "text": "עקבי באצבע אחרי הקווים של האות כף.",
+    "lang": "he"
+  },
+  {
+    "id": "he-kaf.he-kaf-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -1575,6 +1670,11 @@
     "lang": "he"
   },
   {
+    "id": "he-final-kaf.he-final-kaf-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "he-final-kaf-find",
     "text": "מצאי את כל ההופעות של כף סופית.",
     "lang": "he"
@@ -1602,6 +1702,11 @@
   {
     "id": "he-lamed-trace",
     "text": "עקבי באצבע אחרי הקווים של האות למד.",
+    "lang": "he"
+  },
+  {
+    "id": "he-lamed.he-lamed-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -1675,6 +1780,11 @@
     "lang": "he"
   },
   {
+    "id": "he-mem.he-mem-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "he-mem-words",
     "text": "בואי נסתכל על מילים שמתחילות באות מם. לחצי על תמונה כדי לשמוע את המילה.",
     "lang": "he"
@@ -1745,6 +1855,11 @@
     "lang": "he"
   },
   {
+    "id": "he-final-mem.he-final-mem-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "he-final-mem-find",
     "text": "מצאי את כל ההופעות של מם סופית.",
     "lang": "he"
@@ -1800,6 +1915,11 @@
     "lang": "he"
   },
   {
+    "id": "he-words-to-mem.he-words-to-mem-build-0-trace",
+    "text": "עקבי אחרי האותיות במילה מים, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
     "id": "he-words-to-mem-count-0",
     "text": "ספרי את האותיות הכתובות במילה מים. כמה אותיות יש בה?",
     "lang": "he"
@@ -1807,6 +1927,11 @@
   {
     "id": "he-words-to-mem-build-1",
     "text": "המילה היא ים. הרכיבי את המילה ים, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
+    "id": "he-words-to-mem.he-words-to-mem-build-1-trace",
+    "text": "עקבי אחרי האותיות במילה ים, מימין לשמאל.",
     "lang": "he"
   },
   {
@@ -1820,6 +1945,11 @@
     "lang": "he"
   },
   {
+    "id": "he-words-to-mem.he-words-to-mem-build-2-trace",
+    "text": "עקבי אחרי האותיות במילה לחם, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
     "id": "he-words-to-mem-count-2",
     "text": "ספרי את האותיות הכתובות במילה לחם. כמה אותיות יש בה?",
     "lang": "he"
@@ -1827,6 +1957,11 @@
   {
     "id": "he-words-to-mem-build-3",
     "text": "המילה היא כלב. הרכיבי את המילה כלב, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
+    "id": "he-words-to-mem.he-words-to-mem-build-3-trace",
+    "text": "עקבי אחרי האותיות במילה כלב, מימין לשמאל.",
     "lang": "he"
   },
   {
@@ -1840,6 +1975,11 @@
     "lang": "he"
   },
   {
+    "id": "he-words-to-mem.he-words-to-mem-build-4-trace",
+    "text": "עקבי אחרי האותיות במילה חלב, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
     "id": "he-words-to-mem-count-4",
     "text": "ספרי את האותיות הכתובות במילה חלב. כמה אותיות יש בה?",
     "lang": "he"
@@ -1847,6 +1987,11 @@
   {
     "id": "he-words-to-mem-build-5",
     "text": "המילה היא מלך. הרכיבי את המילה מלך, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
+    "id": "he-words-to-mem.he-words-to-mem-build-5-trace",
+    "text": "עקבי אחרי האותיות במילה מלך, מימין לשמאל.",
     "lang": "he"
   },
   {
@@ -1867,6 +2012,11 @@
   {
     "id": "he-nun-trace",
     "text": "עקבי באצבע אחרי הקווים של האות נון.",
+    "lang": "he"
+  },
+  {
+    "id": "he-nun.he-nun-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -1940,6 +2090,11 @@
     "lang": "he"
   },
   {
+    "id": "he-final-nun.he-final-nun-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "he-final-nun-find",
     "text": "מצאי את כל ההופעות של נון סופית.",
     "lang": "he"
@@ -1967,6 +2122,11 @@
   {
     "id": "he-samekh-trace",
     "text": "עקבי באצבע אחרי הקווים של האות סמך.",
+    "lang": "he"
+  },
+  {
+    "id": "he-samekh.he-samekh-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -2040,6 +2200,11 @@
     "lang": "he"
   },
   {
+    "id": "he-ayin.he-ayin-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "he-ayin-words",
     "text": "בואי נסתכל על מילים שמתחילות באות עין. לחצי על תמונה כדי לשמוע את המילה.",
     "lang": "he"
@@ -2107,6 +2272,11 @@
   {
     "id": "he-pe-trace",
     "text": "עקבי באצבע אחרי הקווים של האות פא.",
+    "lang": "he"
+  },
+  {
+    "id": "he-pe.he-pe-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -2180,6 +2350,11 @@
     "lang": "he"
   },
   {
+    "id": "he-final-pe.he-final-pe-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "he-final-pe-find",
     "text": "מצאי את כל ההופעות של פא סופית.",
     "lang": "he"
@@ -2207,6 +2382,11 @@
   {
     "id": "he-tsadi-trace",
     "text": "עקבי באצבע אחרי הקווים של האות צדי.",
+    "lang": "he"
+  },
+  {
+    "id": "he-tsadi.he-tsadi-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -2280,6 +2460,11 @@
     "lang": "he"
   },
   {
+    "id": "he-final-tsadi.he-final-tsadi-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "he-final-tsadi-find",
     "text": "מצאי את כל ההופעות של צדי סופית.",
     "lang": "he"
@@ -2335,6 +2520,11 @@
     "lang": "he"
   },
   {
+    "id": "he-words-to-tsadi.he-words-to-tsadi-build-0-trace",
+    "text": "עקבי אחרי האותיות במילה עץ, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
     "id": "he-words-to-tsadi-count-0",
     "text": "ספרי את האותיות הכתובות במילה עץ. כמה אותיות יש בה?",
     "lang": "he"
@@ -2342,6 +2532,11 @@
   {
     "id": "he-words-to-tsadi-build-1",
     "text": "המילה היא סוס. הרכיבי את המילה סוס, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
+    "id": "he-words-to-tsadi.he-words-to-tsadi-build-1-trace",
+    "text": "עקבי אחרי האותיות במילה סוס, מימין לשמאל.",
     "lang": "he"
   },
   {
@@ -2355,6 +2550,11 @@
     "lang": "he"
   },
   {
+    "id": "he-words-to-tsadi.he-words-to-tsadi-build-2-trace",
+    "text": "עקבי אחרי האותיות במילה צב, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
     "id": "he-words-to-tsadi-count-2",
     "text": "ספרי את האותיות הכתובות במילה צב. כמה אותיות יש בה?",
     "lang": "he"
@@ -2362,6 +2562,11 @@
   {
     "id": "he-words-to-tsadi-build-3",
     "text": "המילה היא נעל. הרכיבי את המילה נעל, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
+    "id": "he-words-to-tsadi.he-words-to-tsadi-build-3-trace",
+    "text": "עקבי אחרי האותיות במילה נעל, מימין לשמאל.",
     "lang": "he"
   },
   {
@@ -2375,6 +2580,11 @@
     "lang": "he"
   },
   {
+    "id": "he-words-to-tsadi.he-words-to-tsadi-build-4-trace",
+    "text": "עקבי אחרי האותיות במילה אף, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
     "id": "he-words-to-tsadi-count-4",
     "text": "ספרי את האותיות הכתובות במילה אף. כמה אותיות יש בה?",
     "lang": "he"
@@ -2382,6 +2592,11 @@
   {
     "id": "he-words-to-tsadi-build-5",
     "text": "המילה היא גן. הרכיבי את המילה גן, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
+    "id": "he-words-to-tsadi.he-words-to-tsadi-build-5-trace",
+    "text": "עקבי אחרי האותיות במילה גן, מימין לשמאל.",
     "lang": "he"
   },
   {
@@ -2402,6 +2617,11 @@
   {
     "id": "he-qof-trace",
     "text": "עקבי באצבע אחרי הקווים של האות קוף.",
+    "lang": "he"
+  },
+  {
+    "id": "he-qof.he-qof-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -2475,6 +2695,11 @@
     "lang": "he"
   },
   {
+    "id": "he-resh.he-resh-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "he-resh-words",
     "text": "בואי נסתכל על מילים שמתחילות באות ריש. לחצי על תמונה כדי לשמוע את המילה.",
     "lang": "he"
@@ -2545,6 +2770,11 @@
     "lang": "he"
   },
   {
+    "id": "he-shin.he-shin-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "he-shin-words",
     "text": "בואי נסתכל על מילים שמתחילות באות שין. לחצי על תמונה כדי לשמוע את המילה.",
     "lang": "he"
@@ -2612,6 +2842,11 @@
   {
     "id": "he-tav-trace",
     "text": "עקבי באצבע אחרי הקווים של האות תו.",
+    "lang": "he"
+  },
+  {
+    "id": "he-tav.he-tav-trace-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -2710,6 +2945,11 @@
     "lang": "he"
   },
   {
+    "id": "he-words-alphabet.he-words-alphabet-build-0-trace",
+    "text": "עקבי אחרי האותיות במילה תות, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
     "id": "he-words-alphabet-count-0",
     "text": "ספרי את האותיות הכתובות במילה תות. כמה אותיות יש בה?",
     "lang": "he"
@@ -2717,6 +2957,11 @@
   {
     "id": "he-words-alphabet-build-1",
     "text": "המילה היא שמש. הרכיבי את המילה שמש, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
+    "id": "he-words-alphabet.he-words-alphabet-build-1-trace",
+    "text": "עקבי אחרי האותיות במילה שמש, מימין לשמאל.",
     "lang": "he"
   },
   {
@@ -2730,6 +2975,11 @@
     "lang": "he"
   },
   {
+    "id": "he-words-alphabet.he-words-alphabet-build-2-trace",
+    "text": "עקבי אחרי האותיות במילה קשת, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
     "id": "he-words-alphabet-count-2",
     "text": "ספרי את האותיות הכתובות במילה קשת. כמה אותיות יש בה?",
     "lang": "he"
@@ -2737,6 +2987,11 @@
   {
     "id": "he-words-alphabet-build-3",
     "text": "המילה היא פרח. הרכיבי את המילה פרח, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
+    "id": "he-words-alphabet.he-words-alphabet-build-3-trace",
+    "text": "עקבי אחרי האותיות במילה פרח, מימין לשמאל.",
     "lang": "he"
   },
   {
@@ -2750,6 +3005,11 @@
     "lang": "he"
   },
   {
+    "id": "he-words-alphabet.he-words-alphabet-build-4-trace",
+    "text": "עקבי אחרי האותיות במילה חתול, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
     "id": "he-words-alphabet-count-4",
     "text": "ספרי את האותיות הכתובות במילה חתול. כמה אותיות יש בה?",
     "lang": "he"
@@ -2757,6 +3017,11 @@
   {
     "id": "he-words-alphabet-build-5",
     "text": "המילה היא אסיה. הרכיבי את המילה אסיה, מימין לשמאל.",
+    "lang": "he"
+  },
+  {
+    "id": "he-words-alphabet.he-words-alphabet-build-5-trace",
+    "text": "עקבי אחרי האותיות במילה אסיה, מימין לשמאל.",
     "lang": "he"
   },
   {
@@ -2852,6 +3117,11 @@
   {
     "id": "en-s-trace",
     "text": "Trace the lowercase letter S.",
+    "lang": "en"
+  },
+  {
+    "id": "en-s.en-s-trace-practice",
+    "text": "Trace the letter s five times.",
     "lang": "en"
   },
   {
@@ -2960,6 +3230,11 @@
     "lang": "en"
   },
   {
+    "id": "en-a.en-a-trace-practice",
+    "text": "Trace the letter a five times.",
+    "lang": "en"
+  },
+  {
     "id": "en-a-find",
     "text": "Find every lowercase A in these words.",
     "lang": "en"
@@ -3062,6 +3337,11 @@
   {
     "id": "en-t-trace",
     "text": "Trace the lowercase letter T.",
+    "lang": "en"
+  },
+  {
+    "id": "en-t.en-t-trace-practice",
+    "text": "Trace the letter t five times.",
     "lang": "en"
   },
   {
@@ -3170,6 +3450,11 @@
     "lang": "en"
   },
   {
+    "id": "en-m.en-m-trace-practice",
+    "text": "Trace the letter m five times.",
+    "lang": "en"
+  },
+  {
     "id": "en-m-find",
     "text": "Find every lowercase M in these words.",
     "lang": "en"
@@ -3205,8 +3490,18 @@
     "lang": "en"
   },
   {
+    "id": "en-first-words.en-first-words-mat-trace",
+    "text": "Trace the letters in the word mat, from left to right.",
+    "lang": "en"
+  },
+  {
     "id": "en-first-words-sat",
     "text": "Build the word sat. Sat means someone was sitting.",
+    "lang": "en"
+  },
+  {
+    "id": "en-first-words.en-first-words-sat-trace",
+    "text": "Trace the letters in the word sat, from left to right.",
     "lang": "en"
   },
   {
@@ -3272,6 +3567,11 @@
   {
     "id": "en-i-trace",
     "text": "Trace the lowercase letter I.",
+    "lang": "en"
+  },
+  {
+    "id": "en-i.en-i-trace-practice",
+    "text": "Trace the letter i five times.",
     "lang": "en"
   },
   {
@@ -3350,6 +3650,11 @@
     "lang": "en"
   },
   {
+    "id": "en-n.en-n-trace-practice",
+    "text": "Trace the letter n five times.",
+    "lang": "en"
+  },
+  {
     "id": "en-n-find",
     "text": "Find every lowercase N in these words.",
     "lang": "en"
@@ -3422,6 +3727,11 @@
   {
     "id": "en-p-trace",
     "text": "Trace the lowercase letter P.",
+    "lang": "en"
+  },
+  {
+    "id": "en-p.en-p-trace-practice",
+    "text": "Trace the letter p five times.",
     "lang": "en"
   },
   {
@@ -3500,6 +3810,11 @@
     "lang": "en"
   },
   {
+    "id": "en-c.en-c-trace-practice",
+    "text": "Trace the letter c five times.",
+    "lang": "en"
+  },
+  {
     "id": "en-c-find",
     "text": "Find every lowercase C in these words.",
     "lang": "en"
@@ -3575,6 +3890,11 @@
     "lang": "en"
   },
   {
+    "id": "en-k.en-k-trace-practice",
+    "text": "Trace the letter k five times.",
+    "lang": "en"
+  },
+  {
     "id": "en-k-find",
     "text": "Find every lowercase K in these words.",
     "lang": "en"
@@ -3630,6 +3950,11 @@
     "lang": "en"
   },
   {
+    "id": "en-words-first-cvc.en-words-first-cvc-build-0-trace",
+    "text": "Trace the letters in the word cat, from left to right.",
+    "lang": "en"
+  },
+  {
     "id": "en-words-first-cvc-count-0",
     "text": "Count the written letters in cat. How many letters are there?",
     "lang": "en"
@@ -3637,6 +3962,11 @@
   {
     "id": "en-words-first-cvc-build-1",
     "text": "Build the word pin. Start on the left.",
+    "lang": "en"
+  },
+  {
+    "id": "en-words-first-cvc.en-words-first-cvc-build-1-trace",
+    "text": "Trace the letters in the word pin, from left to right.",
     "lang": "en"
   },
   {
@@ -3650,6 +3980,11 @@
     "lang": "en"
   },
   {
+    "id": "en-words-first-cvc.en-words-first-cvc-build-2-trace",
+    "text": "Trace the letters in the word pan, from left to right.",
+    "lang": "en"
+  },
+  {
     "id": "en-words-first-cvc-count-2",
     "text": "Count the written letters in pan. How many letters are there?",
     "lang": "en"
@@ -3657,6 +3992,11 @@
   {
     "id": "en-words-first-cvc-build-3",
     "text": "Build the word tap. Start on the left.",
+    "lang": "en"
+  },
+  {
+    "id": "en-words-first-cvc.en-words-first-cvc-build-3-trace",
+    "text": "Trace the letters in the word tap, from left to right.",
     "lang": "en"
   },
   {
@@ -3670,6 +4010,11 @@
     "lang": "en"
   },
   {
+    "id": "en-words-first-cvc.en-words-first-cvc-build-4-trace",
+    "text": "Trace the letters in the word map, from left to right.",
+    "lang": "en"
+  },
+  {
     "id": "en-words-first-cvc-count-4",
     "text": "Count the written letters in map. How many letters are there?",
     "lang": "en"
@@ -3677,6 +4022,11 @@
   {
     "id": "en-words-first-cvc-build-5",
     "text": "Build the word tin. Start on the left.",
+    "lang": "en"
+  },
+  {
+    "id": "en-words-first-cvc.en-words-first-cvc-build-5-trace",
+    "text": "Trace the letters in the word tin, from left to right.",
     "lang": "en"
   },
   {
@@ -3742,6 +4092,11 @@
   {
     "id": "en-e-trace",
     "text": "Trace the lowercase letter E.",
+    "lang": "en"
+  },
+  {
+    "id": "en-e.en-e-trace-practice",
+    "text": "Trace the letter e five times.",
     "lang": "en"
   },
   {
@@ -3820,6 +4175,11 @@
     "lang": "en"
   },
   {
+    "id": "en-h.en-h-trace-practice",
+    "text": "Trace the letter h five times.",
+    "lang": "en"
+  },
+  {
     "id": "en-h-find",
     "text": "Find every lowercase H in these words.",
     "lang": "en"
@@ -3892,6 +4252,11 @@
   {
     "id": "en-r-trace",
     "text": "Trace the lowercase letter R.",
+    "lang": "en"
+  },
+  {
+    "id": "en-r.en-r-trace-practice",
+    "text": "Trace the letter r five times.",
     "lang": "en"
   },
   {
@@ -3970,6 +4335,11 @@
     "lang": "en"
   },
   {
+    "id": "en-d.en-d-trace-practice",
+    "text": "Trace the letter d five times.",
+    "lang": "en"
+  },
+  {
     "id": "en-d-find",
     "text": "Find every lowercase D in these words.",
     "lang": "en"
@@ -4045,6 +4415,11 @@
     "lang": "en"
   },
   {
+    "id": "en-g.en-g-trace-practice",
+    "text": "Trace the letter g five times.",
+    "lang": "en"
+  },
+  {
     "id": "en-g-find",
     "text": "Find every lowercase G in these words.",
     "lang": "en"
@@ -4100,6 +4475,11 @@
     "lang": "en"
   },
   {
+    "id": "en-words-next-cvc.en-words-next-cvc-build-0-trace",
+    "text": "Trace the letters in the word hen, from left to right.",
+    "lang": "en"
+  },
+  {
     "id": "en-words-next-cvc-count-0",
     "text": "Count the written letters in hen. How many letters are there?",
     "lang": "en"
@@ -4107,6 +4487,11 @@
   {
     "id": "en-words-next-cvc-build-1",
     "text": "Build the word red. Start on the left.",
+    "lang": "en"
+  },
+  {
+    "id": "en-words-next-cvc.en-words-next-cvc-build-1-trace",
+    "text": "Trace the letters in the word red, from left to right.",
     "lang": "en"
   },
   {
@@ -4120,6 +4505,11 @@
     "lang": "en"
   },
   {
+    "id": "en-words-next-cvc.en-words-next-cvc-build-2-trace",
+    "text": "Trace the letters in the word pig, from left to right.",
+    "lang": "en"
+  },
+  {
     "id": "en-words-next-cvc-count-2",
     "text": "Count the written letters in pig. How many letters are there?",
     "lang": "en"
@@ -4127,6 +4517,11 @@
   {
     "id": "en-words-next-cvc-build-3",
     "text": "Build the word hat. Start on the left.",
+    "lang": "en"
+  },
+  {
+    "id": "en-words-next-cvc.en-words-next-cvc-build-3-trace",
+    "text": "Trace the letters in the word hat, from left to right.",
     "lang": "en"
   },
   {
@@ -4140,6 +4535,11 @@
     "lang": "en"
   },
   {
+    "id": "en-words-next-cvc.en-words-next-cvc-build-4-trace",
+    "text": "Trace the letters in the word pen, from left to right.",
+    "lang": "en"
+  },
+  {
     "id": "en-words-next-cvc-count-4",
     "text": "Count the written letters in pen. How many letters are there?",
     "lang": "en"
@@ -4147,6 +4547,11 @@
   {
     "id": "en-words-next-cvc-build-5",
     "text": "Build the word ten. Start on the left.",
+    "lang": "en"
+  },
+  {
+    "id": "en-words-next-cvc.en-words-next-cvc-build-5-trace",
+    "text": "Trace the letters in the word ten, from left to right.",
     "lang": "en"
   },
   {
@@ -4212,6 +4617,11 @@
   {
     "id": "en-o-trace",
     "text": "Trace the lowercase letter O.",
+    "lang": "en"
+  },
+  {
+    "id": "en-o.en-o-trace-practice",
+    "text": "Trace the letter o five times.",
     "lang": "en"
   },
   {
@@ -4290,6 +4700,11 @@
     "lang": "en"
   },
   {
+    "id": "en-u.en-u-trace-practice",
+    "text": "Trace the letter u five times.",
+    "lang": "en"
+  },
+  {
     "id": "en-u-find",
     "text": "Find every lowercase U in these words.",
     "lang": "en"
@@ -4345,6 +4760,11 @@
     "lang": "en"
   },
   {
+    "id": "en-words-short-vowels.en-words-short-vowels-build-0-trace",
+    "text": "Trace the letters in the word dog, from left to right.",
+    "lang": "en"
+  },
+  {
     "id": "en-words-short-vowels-count-0",
     "text": "Count the written letters in dog. How many letters are there?",
     "lang": "en"
@@ -4352,6 +4772,11 @@
   {
     "id": "en-words-short-vowels-build-1",
     "text": "Build the word cup. Start on the left.",
+    "lang": "en"
+  },
+  {
+    "id": "en-words-short-vowels.en-words-short-vowels-build-1-trace",
+    "text": "Trace the letters in the word cup, from left to right.",
     "lang": "en"
   },
   {
@@ -4365,6 +4790,11 @@
     "lang": "en"
   },
   {
+    "id": "en-words-short-vowels.en-words-short-vowels-build-2-trace",
+    "text": "Trace the letters in the word sun, from left to right.",
+    "lang": "en"
+  },
+  {
     "id": "en-words-short-vowels-count-2",
     "text": "Count the written letters in sun. How many letters are there?",
     "lang": "en"
@@ -4372,6 +4802,11 @@
   {
     "id": "en-words-short-vowels-build-3",
     "text": "Build the word run. Start on the left.",
+    "lang": "en"
+  },
+  {
+    "id": "en-words-short-vowels.en-words-short-vowels-build-3-trace",
+    "text": "Trace the letters in the word run, from left to right.",
     "lang": "en"
   },
   {
@@ -4385,6 +4820,11 @@
     "lang": "en"
   },
   {
+    "id": "en-words-short-vowels.en-words-short-vowels-build-4-trace",
+    "text": "Trace the letters in the word rug, from left to right.",
+    "lang": "en"
+  },
+  {
     "id": "en-words-short-vowels-count-4",
     "text": "Count the written letters in rug. How many letters are there?",
     "lang": "en"
@@ -4392,6 +4832,11 @@
   {
     "id": "en-words-short-vowels-build-5",
     "text": "Build the word gum. Start on the left.",
+    "lang": "en"
+  },
+  {
+    "id": "en-words-short-vowels.en-words-short-vowels-build-5-trace",
+    "text": "Trace the letters in the word gum, from left to right.",
     "lang": "en"
   },
   {
@@ -4457,6 +4902,11 @@
   {
     "id": "en-l-trace",
     "text": "Trace the lowercase letter L.",
+    "lang": "en"
+  },
+  {
+    "id": "en-l.en-l-trace-practice",
+    "text": "Trace the letter l five times.",
     "lang": "en"
   },
   {
@@ -4535,6 +4985,11 @@
     "lang": "en"
   },
   {
+    "id": "en-f.en-f-trace-practice",
+    "text": "Trace the letter f five times.",
+    "lang": "en"
+  },
+  {
     "id": "en-f-find",
     "text": "Find every lowercase F in these words.",
     "lang": "en"
@@ -4607,6 +5062,11 @@
   {
     "id": "en-b-trace",
     "text": "Trace the lowercase letter B.",
+    "lang": "en"
+  },
+  {
+    "id": "en-b.en-b-trace-practice",
+    "text": "Trace the letter b five times.",
     "lang": "en"
   },
   {
@@ -4685,6 +5145,11 @@
     "lang": "en"
   },
   {
+    "id": "en-j.en-j-trace-practice",
+    "text": "Trace the letter j five times.",
+    "lang": "en"
+  },
+  {
     "id": "en-j-find",
     "text": "Find every lowercase J in these words.",
     "lang": "en"
@@ -4757,6 +5222,11 @@
   {
     "id": "en-v-trace",
     "text": "Trace the lowercase letter V.",
+    "lang": "en"
+  },
+  {
+    "id": "en-v.en-v-trace-practice",
+    "text": "Trace the letter v five times.",
     "lang": "en"
   },
   {
@@ -4835,6 +5305,11 @@
     "lang": "en"
   },
   {
+    "id": "en-w.en-w-trace-practice",
+    "text": "Trace the letter w five times.",
+    "lang": "en"
+  },
+  {
     "id": "en-w-find",
     "text": "Find every lowercase W in these words.",
     "lang": "en"
@@ -4907,6 +5382,11 @@
   {
     "id": "en-x-trace",
     "text": "Trace the lowercase letter X.",
+    "lang": "en"
+  },
+  {
+    "id": "en-x.en-x-trace-practice",
+    "text": "Trace the letter x five times.",
     "lang": "en"
   },
   {
@@ -4985,6 +5465,11 @@
     "lang": "en"
   },
   {
+    "id": "en-y.en-y-trace-practice",
+    "text": "Trace the letter y five times.",
+    "lang": "en"
+  },
+  {
     "id": "en-y-find",
     "text": "Find every lowercase Y in these words.",
     "lang": "en"
@@ -5057,6 +5542,11 @@
   {
     "id": "en-z-trace",
     "text": "Trace the lowercase letter Z.",
+    "lang": "en"
+  },
+  {
+    "id": "en-z.en-z-trace-practice",
+    "text": "Trace the letter z five times.",
     "lang": "en"
   },
   {
@@ -5135,6 +5625,11 @@
     "lang": "en"
   },
   {
+    "id": "en-q.en-q-trace-practice",
+    "text": "Trace the letter q five times.",
+    "lang": "en"
+  },
+  {
     "id": "en-q-find",
     "text": "Find every lowercase Q in these words.",
     "lang": "en"
@@ -5190,6 +5685,11 @@
     "lang": "en"
   },
   {
+    "id": "en-words-alphabet.en-words-alphabet-build-0-trace",
+    "text": "Trace the letters in the word jam, from left to right.",
+    "lang": "en"
+  },
+  {
     "id": "en-words-alphabet-count-0",
     "text": "Count the written letters in jam. How many letters are there?",
     "lang": "en"
@@ -5197,6 +5697,11 @@
   {
     "id": "en-words-alphabet-build-1",
     "text": "Build the word van. Start on the left.",
+    "lang": "en"
+  },
+  {
+    "id": "en-words-alphabet.en-words-alphabet-build-1-trace",
+    "text": "Trace the letters in the word van, from left to right.",
     "lang": "en"
   },
   {
@@ -5210,6 +5715,11 @@
     "lang": "en"
   },
   {
+    "id": "en-words-alphabet.en-words-alphabet-build-2-trace",
+    "text": "Trace the letters in the word web, from left to right.",
+    "lang": "en"
+  },
+  {
     "id": "en-words-alphabet-count-2",
     "text": "Count the written letters in web. How many letters are there?",
     "lang": "en"
@@ -5217,6 +5727,11 @@
   {
     "id": "en-words-alphabet-build-3",
     "text": "Build the word zip. Start on the left.",
+    "lang": "en"
+  },
+  {
+    "id": "en-words-alphabet.en-words-alphabet-build-3-trace",
+    "text": "Trace the letters in the word zip, from left to right.",
     "lang": "en"
   },
   {
@@ -5230,6 +5745,11 @@
     "lang": "en"
   },
   {
+    "id": "en-words-alphabet.en-words-alphabet-build-4-trace",
+    "text": "Trace the letters in the word fox, from left to right.",
+    "lang": "en"
+  },
+  {
     "id": "en-words-alphabet-count-4",
     "text": "Count the written letters in fox. How many letters are there?",
     "lang": "en"
@@ -5237,6 +5757,11 @@
   {
     "id": "en-words-alphabet-build-5",
     "text": "Build the word bed. Start on the left.",
+    "lang": "en"
+  },
+  {
+    "id": "en-words-alphabet.en-words-alphabet-build-5-trace",
+    "text": "Trace the letters in the word bed, from left to right.",
     "lang": "en"
   },
   {
@@ -5260,6 +5785,11 @@
     "lang": "he"
   },
   {
+    "id": "numbers-0-5.numbers-0-5-trace-0-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "numbers-0-5-count-1",
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he"
@@ -5272,6 +5802,11 @@
   {
     "id": "numbers-0-5-trace-1",
     "text": "עקבי אחרי הספרה 1.",
+    "lang": "he"
+  },
+  {
+    "id": "numbers-0-5.numbers-0-5-trace-1-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -5290,6 +5825,11 @@
     "lang": "he"
   },
   {
+    "id": "numbers-0-5.numbers-0-5-trace-2-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "numbers-0-5-count-3",
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he"
@@ -5302,6 +5842,11 @@
   {
     "id": "numbers-0-5-trace-3",
     "text": "עקבי אחרי הספרה 3.",
+    "lang": "he"
+  },
+  {
+    "id": "numbers-0-5.numbers-0-5-trace-3-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -5320,6 +5865,11 @@
     "lang": "he"
   },
   {
+    "id": "numbers-0-5.numbers-0-5-trace-4-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "numbers-0-5-count-5",
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he"
@@ -5332,6 +5882,11 @@
   {
     "id": "numbers-0-5-trace-5",
     "text": "עקבי אחרי הספרה 5.",
+    "lang": "he"
+  },
+  {
+    "id": "numbers-0-5.numbers-0-5-trace-5-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -5365,6 +5920,11 @@
     "lang": "he"
   },
   {
+    "id": "numbers-6-10.numbers-6-10-trace-6-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "numbers-6-10-count-7",
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he"
@@ -5377,6 +5937,11 @@
   {
     "id": "numbers-6-10-trace-7",
     "text": "עקבי אחרי הספרה 7.",
+    "lang": "he"
+  },
+  {
+    "id": "numbers-6-10.numbers-6-10-trace-7-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -5395,6 +5960,11 @@
     "lang": "he"
   },
   {
+    "id": "numbers-6-10.numbers-6-10-trace-8-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "numbers-6-10-count-9",
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he"
@@ -5410,6 +5980,11 @@
     "lang": "he"
   },
   {
+    "id": "numbers-6-10.numbers-6-10-trace-9-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "numbers-6-10-count-10",
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he"
@@ -5422,6 +5997,11 @@
   {
     "id": "numbers-6-10-trace-10",
     "text": "עקבי אחרי המספר 10.",
+    "lang": "he"
+  },
+  {
+    "id": "numbers-6-10.numbers-6-10-trace-10-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -5455,6 +6035,11 @@
     "lang": "he"
   },
   {
+    "id": "numbers-11-20.numbers-11-20-trace-11-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "numbers-11-20-count-12",
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he"
@@ -5467,6 +6052,11 @@
   {
     "id": "numbers-11-20-trace-12",
     "text": "עקבי אחרי המספר 12.",
+    "lang": "he"
+  },
+  {
+    "id": "numbers-11-20.numbers-11-20-trace-12-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -5485,6 +6075,11 @@
     "lang": "he"
   },
   {
+    "id": "numbers-11-20.numbers-11-20-trace-13-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "numbers-11-20-count-14",
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he"
@@ -5497,6 +6092,11 @@
   {
     "id": "numbers-11-20-trace-14",
     "text": "עקבי אחרי המספר 14.",
+    "lang": "he"
+  },
+  {
+    "id": "numbers-11-20.numbers-11-20-trace-14-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -5515,6 +6115,11 @@
     "lang": "he"
   },
   {
+    "id": "numbers-11-20.numbers-11-20-trace-15-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "numbers-11-20-count-16",
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he"
@@ -5527,6 +6132,11 @@
   {
     "id": "numbers-11-20-trace-16",
     "text": "עקבי אחרי המספר 16.",
+    "lang": "he"
+  },
+  {
+    "id": "numbers-11-20.numbers-11-20-trace-16-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -5545,6 +6155,11 @@
     "lang": "he"
   },
   {
+    "id": "numbers-11-20.numbers-11-20-trace-17-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "numbers-11-20-count-18",
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he"
@@ -5557,6 +6172,11 @@
   {
     "id": "numbers-11-20-trace-18",
     "text": "עקבי אחרי המספר 18.",
+    "lang": "he"
+  },
+  {
+    "id": "numbers-11-20.numbers-11-20-trace-18-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -5575,6 +6195,11 @@
     "lang": "he"
   },
   {
+    "id": "numbers-11-20.numbers-11-20-trace-19-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he"
+  },
+  {
     "id": "numbers-11-20-count-20",
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he"
@@ -5587,6 +6212,11 @@
   {
     "id": "numbers-11-20-trace-20",
     "text": "עקבי אחרי המספר 20.",
+    "lang": "he"
+  },
+  {
+    "id": "numbers-11-20.numbers-11-20-trace-20-practice",
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
     "lang": "he"
   },
   {
@@ -5917,6 +6547,11 @@
   {
     "id": "numbers-try-keypad-answer-10",
     "text": "ספרי את התותים והקישי כמה יש.",
+    "lang": "he"
+  },
+  {
+    "id": "play-tic-tac-toe.three-in-a-row",
+    "text": "בחרו דמויות. כל אחת בתורה מניחה דמות במשבצת ריקה. מי שמצליחה למלא שלוש משבצות בקו מנצחת.",
     "lang": "he"
   },
   {

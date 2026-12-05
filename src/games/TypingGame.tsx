@@ -3,6 +3,7 @@ import { sound, speak } from '../audio';
 import { recognitionClass } from '../recognition';
 import { defaultSequences, defaultTargets, keyboardRows, keyboardValue, spokenKey } from './typing-logic';
 import type { KeyboardLocale } from './typing-logic';
+import { shuffled } from '../learning';
 import './typing.css';
 
 export interface TypingGameProps {
@@ -17,7 +18,7 @@ export interface TypingGameProps {
 /** Both on-screen taps and physical keyboard input go through the same validation path. */
 export default function TypingGame({mode,locale,onComplete,onRestart,narration,effects,targets,sequences}:TypingGameProps) {
   const values = targets?.length ? targets : defaultTargets[locale];
-  const rounds = mode === 'repeat' ? (sequences?.length ? sequences : defaultSequences(values)) : values;
+  const [rounds,setRounds] = useState(()=>shuffled(mode==='repeat'?(sequences?.length?sequences:defaultSequences(values)):values));
   const [round,setRound] = useState(0);
   const [prefix,setPrefix] = useState(0);
   const [demoIndex,setDemoIndex] = useState<number|null>(null);
@@ -51,12 +52,18 @@ export default function TypingGame({mode,locale,onComplete,onRestart,narration,e
     }
   }
   function demonstrate(){
-    if(complete)return;clearTimers();setPlayingDemo(true);setDemoIndex(0);setNotice('מסתכלות ומקשיבות. אין צורך למהר.');
+    if(complete||roundDone)return;clearTimers();setPlayingDemo(true);setDemoIndex(0);setNotice('מסתכלות ומקשיבות. אין צורך למהר.');
     expected.forEach((value,i)=>timers.current.push(setTimeout(()=>{setDemoIndex(i);hear(value);},i*1250)));
     timers.current.push(setTimeout(()=>{setDemoIndex(null);setPlayingDemo(false);setNotice('עכשיו תורך. אפשר להסתכל על הרצף.');stage.current?.focus({preventScroll:true});},expected.length*1250));
   }
-  function nextRound(){clearTimers();setPlayingDemo(false);setDemoIndex(null);setRound(r=>r+1);setPrefix(0);setRoundDone(false);setNotice('');setPressed(null);stage.current?.focus({preventScroll:true});}
-  function replay(){onRestart?.();clearTimers();setRound(0);setPrefix(0);setRoundDone(false);setComplete(false);setPlayingDemo(false);setDemoIndex(null);setNotice('');once.current=false;stage.current?.focus({preventScroll:true});}
+  useEffect(()=>{
+    if(!roundDone||complete)return;
+    const delay=setTimeout(()=>{
+      setRound(r=>r+1);setPrefix(0);setRoundDone(false);setNotice('');setPressed(null);
+    },2500);
+    return ()=>clearTimeout(delay);
+  },[roundDone,complete]);
+  function replay(){onRestart?.();setRounds(shuffled(rounds));clearTimers();setRound(0);setPrefix(0);setRoundDone(false);setComplete(false);setPlayingDemo(false);setDemoIndex(null);setNotice('');once.current=false;stage.current?.focus({preventScroll:true});}
   return <div className={`typing-game ${wrong?'typing-soft-bump':''}`} onKeyDown={e=>{
     if(e.ctrlKey||e.metaKey||e.altKey||e.repeat||e.nativeEvent.isComposing||document.querySelector('.parent-modal'))return;
     if(e.target instanceof HTMLInputElement||e.target instanceof HTMLTextAreaElement)return;
@@ -68,7 +75,7 @@ export default function TypingGame({mode,locale,onComplete,onRestart,narration,e
       {expected.map((value,i)=><button key={`${round}-${i}`} className={`typing-target ${i<prefix?'typed':''} ${demoIndex===i?'demonstrating':''} ${i===prefix&&!roundDone?'next':''}`} aria-label={`לשמוע ${spokenKey(value)}`} onClick={()=>hear(value)}><span className={recognitionClass(`${locale}:${mode}:${round}`,i)}>{value}</span>{i<prefix&&<small>✓</small>}</button>)}
     </div>
     <div className="typing-tools">
-      {mode==='repeat'?<button onClick={demonstrate} disabled={playingDemo||complete}>🔊 הדגימי לי שוב</button>:<button onClick={()=>hear(expected[0])}>🔊 לשמוע את שם המקש</button>}
+      {mode==='repeat'?<button onClick={demonstrate} disabled={playingDemo||roundDone||complete}>🔊 הדגימי לי שוב</button>:<button onClick={()=>hear(expected[0])}>🔊 לשמוע את שם המקש</button>}
       <span>{mode==='repeat'?(locale==='he'?'מתחילות בצד ימין ←':'מתחילות בצד שמאל →'):'אפשר לגעת או להשתמש במקלדת של המחשב'}</span>
     </div>
     <div ref={stage} className="typing-keyboard" tabIndex={0} role="group" aria-label="מקלדת משחק — אפשר לגעת במקשים או להקליד" dir="ltr"
@@ -77,6 +84,6 @@ export default function TypingGame({mode,locale,onComplete,onRestart,narration,e
     </div>
     <p className="typing-hint">{locale==='he'?'במחשב אפשר להקליד גם כשהמקלדת באנגלית: האותיות העבריות נמצאות באותם מקומות.':locale==='numbers'?'השורה העליונה היא שורת הספרות, כמו במקלדת מחשב.':'אותיות מוכרות מסומנות בעדינות. אפשר לנסות שוב כמה שרוצים.'}</p>
     <p className="typing-notice" role="status" aria-live="polite">{playingDemo?'מקשיבות לרצף…':complete?'הצלחת את כל המקשים! ✨':roundDone?'נהדר! סיימת את הרצף הזה.':notice||'אין שעון ואין למהר.'}</p>
-    <div className="typing-actions">{roundDone&&!complete&&<button className="primary" onClick={nextRound}>{mode==='repeat'?'לרצף הבא ←':'למקש הבא ←'}</button>}{complete&&<button onClick={replay}>↶ נשחק שוב</button>}</div>
+    <div className="typing-actions">{complete&&<button onClick={replay}>↶ נשחק שוב</button>}</div>
   </div>;
 }

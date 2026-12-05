@@ -2,7 +2,7 @@ export type Locale = 'he' | 'en';
 export type Theme = 'hebrew' | 'english' | 'numbers' | 'play';
 export interface Choice { id: string; label: string; emoji?: string; image?: string; correct?: boolean }
 export interface WordExample { word: string; highlight: string; emoji?: string; image?: string }
-export type ExerciseKind = 'introduce' | 'trace' | 'find' | 'match' | 'color' | 'select' | 'paint' | 'count' | 'arithmetic' | 'keypad' | 'build' | 'freeze' | 'puzzle' | 'keybash' | 'typing' | 'handwrite' | 'number-shape';
+export type ExerciseKind = 'introduce' | 'trace' | 'find' | 'match' | 'color' | 'select' | 'paint' | 'count' | 'arithmetic' | 'keypad' | 'build' | 'freeze' | 'puzzle' | 'keybash' | 'typing' | 'handwrite' | 'number-shape' | 'trace-practice' | 'trace-word' | 'tic-tac-toe';
 export interface Exercise {
   id: string;
   kind: ExerciseKind;
@@ -12,10 +12,12 @@ export interface Exercise {
   target?: string;
   examples?: WordExample[];
   choices?: Choice[];
+  wordChoicePool?: Choice[];
   /** find: tap each occurrence of target in text */
   text?: string;
   /** trace: optional SVG path d strings in a 0 0 200 200 viewBox */
   strokes?: string[];
+  traceCells?: { target: string; strokes: string[] }[];
   /** count/keypad: expected answer; arithmetic can derive it from operands */
   answer?: number;
   count?: number;

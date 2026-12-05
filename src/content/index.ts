@@ -219,7 +219,7 @@ englishOrder.forEach((letter,index)=>{
  if(letter==='q')englishProgression.push(wordChapter('en-words-alphabet','en','jam · van · fox',known,[['jam','🍓'],['van','🚐'],['web','🕸️'],['zip','🤐'],['fox','🦊'],['bed','🛏️']]));
 });
 const numberArt:Lesson={id:'numbers-shape-lab',theme:'numbers',locale:'he',title:'בונות ומציירות מספרים',subtitle:'משחק צורות וכתיבה, בלי לחץ ובלי זמן',cover:'🎨',color:'#e9d9ec',pages:finishPages('numbers-shape-lab',[
- {id:'intro',kind:'introduce',target:'3',instruction:'נבנה צורות של מספרים מאותיות מוכרות',speech:'היום האותיות הן חלקי יצירה. נניח אותן על הקווים ונבנה צורה של מספר. זהו משחק צורות, לא חישוב.',help:'לאותיות אין כאן ערך מספרי. משתמשות בצורתן כמו בחלקי פסיפס.'},
+ {id:'intro',kind:'introduce',target:'3',instruction:'געי בספרה כדי להתחיל לבנות מספרים',speech:'היום האותיות הן חלקי יצירה. נניח אותן על הקווים ונבנה צורה של מספר. זהו משחק צורות, לא חישוב.',help:'לאותיות אין כאן ערך מספרי. משתמשות בצורתן כמו בחלקי פסיפס.'},
  ...[0,1,2,3,4,5,6,7,8,9].map(n=>({id:`mosaic-${n}`,kind:'number-shape' as const,target:String(n),letters:['א','ב','ג','ד'],instruction:`בני את צורת הספרה ${n} מאותיות`,speech:`הניחי חלקי אותיות על הקווים ובני את צורת הספרה ${n}.`})),
  ...[0,1,2,3,4,5,6,7,8,9,10,12,15,20].map(n=>({id:`draw-${n}`,kind:'handwrite' as const,count:n,answer:n,emoji:'🌸',instruction:'ספרי וציירי את המספר',speech:'ספרי את הפרחים וציירי את המספר. אפשר גם לבחור מספר בלוח הספרות.',help:'זהו ניסיון כתיבה חופשי. אם המחשב לא מזהה, בחרי את המספר שהתכוונת אליו או השתמשי בלוח הספרות.'})),
 ])};
@@ -234,4 +234,39 @@ const starterLessons: Lesson[] = [
   { id: 'numbers-try-keypad', theme: 'numbers', locale: 'he', title: 'סופרת ומקישה', subtitle: 'ללא אפשרויות: מזינות מספר בעצמנו', cover: '🔢', color: '#d8e6e6', pages: finishPages('numbers-try-keypad', [2, 4, 5, 7, 9, 10].map(n => ({ id: `answer-${n}`, kind: 'keypad', count: n, answer: n, emoji: '🍓', instruction: 'ספרי את התותים והקישי כמה יש', speech: 'ספרי את התותים והקישי כמה יש.' }))) },
 ];
 
-export const lessons: Lesson[] = [...starterLessons, ...playLessons, ...typingLessons];
+function withWordPool(lesson: Lesson, page: Exercise): Exercise {
+ const target=page.target;
+ if(!target||!page.choices?.every(choice=>choice.emoji)||!['match','select'].includes(page.kind))return page;
+ const pool=lesson.locale==='he'?examples:englishExamples;
+ if(!pool[target]||!page.choices.every(choice=>choice.label.length>1))return page;
+ const matches=(word:string)=>lesson.locale==='en'&&target==='x'?word.includes(target):word.startsWith(target);
+ // Keep the curated examples for the target sound. Use only pictured words as distractors.
+ const candidates=[...pool[target],...Object.values(pool).flat().filter(example=>!matches(example.word))];
+ const pictured=new Map(candidates.filter(example=>example.emoji).map(example=>[example.word,example]));
+ const wordChoicePool=[...pictured.values()].map(example=>({
+  id:example.word,label:example.word,emoji:example.emoji,correct:matches(example.word),
+ }));
+ return {...page,wordChoicePool};
+}
+
+export const lessons: Lesson[] = [...starterLessons, ...playLessons, ...typingLessons].map(lesson => ({
+ ...lesson,
+ pages: lesson.pages.flatMap((page): Exercise[] => {
+  if(page.kind==='trace' && page.target && page.strokes){
+   const cell={target:page.target,strokes:page.strokes};
+   return [page,{id:`${page.id}-practice`,kind:'trace-practice',target:page.target,
+    instruction:`כתבי ${page.target} חמש פעמים`,
+    speech:lesson.locale==='en'?`Trace the letter ${page.target} five times.`:'עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.',
+    traceCells:Array.from({length:5},()=>cell)}];
+  }
+  if(page.kind==='build' && page.target && wordBuildingPrerequisites[lesson.id]){
+   const word=page.target;
+   const strokes=lesson.locale==='he'?heStrokes:englishStrokes;
+   return [page,{id:`${page.id}-trace`,kind:'trace-word',target:word,
+    instruction:`עקבי אחרי האותיות במילה ${word}`,
+    speech:lesson.locale==='he'?`עקבי אחרי האותיות במילה ${word}, מימין לשמאל.`:`Trace the letters in the word ${word}, from left to right.`,
+    traceCells:[...word].map(target=>({target,strokes:strokes[target]}))}];
+  }
+  return [withWordPool(lesson,page)];
+ }),
+}));

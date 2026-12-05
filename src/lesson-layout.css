@@ -1,0 +1,138 @@
+.in-lesson {
+  height: 100dvh;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.in-lesson .topbar { display: none; }
+.in-lesson .audio-status-banner {
+  position: fixed;
+  inset: auto .5rem .5rem;
+  z-index: 8;
+  margin: 0 auto;
+  padding: 4px 10px;
+  font-size: .8rem;
+}
+.lesson-layout {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: max(6px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right))
+    max(6px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
+}
+.lesson-toolbar { flex: none; gap: 8px; margin: 0 0 6px; }
+.lesson-toolbar .quiet,.lesson-toolbar .replay { min-height: 44px; min-width: 44px; white-space: nowrap; }
+.level-picker { display: grid; gap: 2px; min-width: 0; width: min(54%, 340px); text-align: center; font-size: .85rem; font-weight: bold; }
+.level-picker > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.level-picker select,.tic-pickers select {
+  width: 100%;
+  min-height: 35px;
+  color: #664d75;
+  font: inherit;
+  background: #fff;
+  border: 1px solid #dbc9e2;
+  border-radius: 10px;
+  padding: 4px 8px;
+}
+.lesson-layout .exercise-page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: 8px clamp(8px, 2vw, 20px);
+  overflow: hidden;
+}
+.lesson-layout .exercise-page h1 { flex: none; font-size: clamp(17px, 3vw, 24px); margin: 0 auto 5px; line-height: 1.28; }
+.exercise-content {
+  flex: 1;
+  min-height: 0;
+  padding: 4px;
+  gap: clamp(4px, 1.2dvh, 12px);
+  justify-content: safe center;
+  overflow: auto;
+  overscroll-behavior: contain;
+  container-type: size;
+}
+.exercise-content > * { flex-shrink: 0; }
+.exercise-content .muted { margin: 2px 0; }
+.exercise-content .hero-letter { font-size: clamp(42px, 20cqh, 110px); }
+.exercise-content .examples,.exercise-content .choices,.exercise-content .color-grid { gap: 7px; }
+.exercise-content .example { position: relative; min-width: 70px; padding: 5px 9px; font-size: clamp(16px, 5cqh, 24px); border: 2px solid transparent; }
+.exercise-content .example[aria-pressed=true] { background: #e3f1e7; border-color: #8bb69a; }
+.exercise-content .example img { width: 42px; height: 42px; }
+.exercise-content .example-emoji { font-size: clamp(25px, 8cqh, 42px); }
+.exercise-content .choice,.exercise-content .color-choice { min-width: 62px; min-height: 58px; padding: 5px 9px; }
+.exercise-content .color-choice > span,.exercise-content .choice-emoji { font-size: clamp(26px, 9cqh, 42px); }
+.exercise-content .object { padding: 3px; font-size: clamp(23px, 7cqh, 39px); }
+.exercise-content .objects { gap: 5px; }
+.exercise-content .match-target { font-size: clamp(32px, 14cqh, 64px); }
+.exercise-content .letter-tile { min-height: 44px; min-width: 34px; font-size: 26px; }
+.exercise-content .keypad { gap: 4px; }
+.exercise-content .keypad button { height: clamp(32px, 9cqh, 48px); }
+.exercise-content .number-entry { min-height: 35px; font-size: 34px; }
+.exercise-content .math-group { padding: 5px; }
+.exercise-content .handwrite-paper { width: min(100%, 235px, 40cqh); margin: 4px auto; }
+.exercise-content .number-shape-board { max-width: min(100%, 295px, 58cqh); margin: auto; }
+.exercise-content :is(.numeral-actions,.shape-letter-bank,.digit-suggestions) { gap: 5px; margin: 4px auto; }
+.exercise-content :is(.number-shape-game,.handwrite-number) p { margin: 4px 0; }
+.exercise-content .trace-canvas { width: min(100%, 300px, 75cqh); }
+.trace-practice { width: min(100%, 820px); }
+.trace-row { display: grid; gap: clamp(3px, 1vw, 12px); }
+.trace-cell .trace-wrap { width: 100%; }
+.trace-cell .trace-canvas { width: 100%; border-radius: 8px; }
+.trace-cell[data-current=true] .trace-canvas { outline: 2px solid #9c75b2; outline-offset: -2px; }
+.trace-cell[data-finished=true] .trace-canvas { background: #ecf6ee; }
+.trace-cell[data-current=false][data-finished=false] { opacity: .65; }
+.lesson-layout :is(.success-message,.help-message) {
+  position: absolute; inset: auto 8px 8px; margin: 0 auto;
+  z-index: 3; pointer-events: none; padding: 6px 12px; font-size: .85rem;
+}
+.exercise-content .paint-intro,.exercise-content .play-instructions { display: none; }
+.exercise-content .paint-tools { margin: 3px 0; gap: 5px; }
+.exercise-content .paint-palette { max-width: none; gap: 4px; }
+.exercise-content .paint-paper { width: min(100%, 495px, 83cqh); margin: auto; }
+.exercise-content .paint-bottom,.exercise-content .paint-finish { margin-top: 4px; }
+.exercise-content .play-footer,.exercise-content .freeze-progress,.exercise-content .freeze-miss { margin: 3px 0; min-height: 0; }
+.exercise-content :is(.freeze-stage,.keybash-stage) { height: max(150px, calc(100cqh - 108px)); min-height: 0; aspect-ratio: auto; }
+.exercise-content :is(.typing-sequence,.typing-prompt,.typing-hint,.typing-notice) { margin: 4px 0; }
+.exercise-content .typing-target { height: clamp(46px, 15cqh, 80px); width: clamp(44px, 15cqh, 80px); font-size: clamp(24px, 8cqh, 44px); }
+
+.exercise-content .puzzle-pickers { gap: 4px 8px; }
+.exercise-content .puzzle-pickers select { padding: 4px; min-height: 34px; }
+.exercise-content :is(.puzzle-progress,.puzzle-note) { margin: 3px 0; min-height: 0; font-size: .75rem; }
+.exercise-content .puzzle-note { min-height: 1.25em; }
+.exercise-content .puzzle-layout {
+  --board-width: min(48cqw, 60cqh, 380px);
+  --piece-width: min(7cqw, 12cqh, 64px);
+  grid-template-columns: minmax(0,1fr) var(--board-width) minmax(0,1fr);
+  max-width: 900px;
+  gap: 7px;
+  margin: 4px auto;
+}
+.exercise-content .puzzle-board { grid-row: auto; width: 100%; }
+.exercise-content .puzzle-tray { grid-row: auto; grid-template-columns: repeat(2,var(--piece-width)); justify-content: center; gap: 4px; }
+.exercise-content .puzzle-piece { min-height: 0; }
+.tic-tac-toe { text-align: center; width: 100%; }
+.tic-pickers { display: flex; gap: 10px; justify-content: center; }
+.tic-pickers label { display: flex; align-items: center; gap: 5px; }
+.tic-status { min-height: 30px; display: flex; align-items: center; justify-content: center; gap: 6px; margin: 4px 0; }
+.tic-status img { width: 30px; height: 30px; object-fit: contain; border-radius: 6px; }
+.tic-board { display: grid; grid-template: repeat(3,1fr) / repeat(3,1fr); gap: 5px; width: min(88cqw, max(100px, calc(100cqh - 120px)), 410px); aspect-ratio: 1; margin: auto; }
+.tic-board button { min-height: 0; padding: 4px; background: #f3e8f5; border: 1px solid #e1cce6; border-radius: 10px; opacity: 1; transform: none; }
+.tic-board .winning-cell { background: #d8efde; border-color: #87b79a; }
+.tic-board img { display: block; width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
+@media(min-height: 650px) and (max-width: 550px) {
+  .exercise-content .puzzle-layout {
+    --piece-width: min(13cqw, 45px);
+    grid-template-columns: 1fr;
+    grid-template-rows: calc(var(--piece-width) * 1.4) auto calc(var(--piece-width) * 1.4);
+    max-width: 430px;
+  }
+  .exercise-content .puzzle-board { grid-row: 2; width: min(80cqw, 39cqh, 300px); }
+  .exercise-content .puzzle-tray { grid-template-columns: repeat(6,var(--piece-width)); }
+  .exercise-content .puzzle-tray-first { grid-row: 1; }
+  .exercise-content .puzzle-tray-last { grid-row: 3; }
+}

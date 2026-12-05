@@ -9,7 +9,7 @@ const server = await createServer({ root, server: { middlewareMode: true }, appT
 try {
   const { lessons, wordBuildingPrerequisites = {} } = await server.ssrLoadModule('/src/content/index.ts');
   const ids = new Set();
-  const kinds = new Set(['introduce', 'trace', 'find', 'match', 'color', 'select', 'paint', 'count', 'arithmetic', 'keypad', 'handwrite', 'number-shape', 'build', 'freeze', 'puzzle', 'keybash', 'typing']);
+  const kinds = new Set(['introduce', 'trace', 'find', 'match', 'color', 'select', 'paint', 'count', 'arithmetic', 'keypad', 'handwrite', 'number-shape', 'build', 'freeze', 'puzzle', 'keybash', 'typing', 'trace-practice', 'trace-word', 'tic-tac-toe']);
   const plain = s => s.normalize('NFD').replace(/[\u0591-\u05C7]/g, '');
   const asset = path => assert(existsSync(resolve(root, 'public', path.replace(/^\.\//, ''))), `Missing asset: ${path}`);
   let pages = 0;
@@ -30,6 +30,23 @@ try {
       if (p.kind === 'trace') {
         assert(p.target && p.strokes?.length, `Missing explicit trace strokes: ${label}`);
         for (const stroke of p.strokes) assert(/^M[\d .,-]+/i.test(stroke) && !/NaN|undefined/.test(stroke), `Invalid trace path: ${label}`);
+      }
+      if (p.kind === 'trace-practice' || p.kind === 'trace-word') {
+        const cells = p.traceCells ?? [];
+        assert(cells.length >= 2 && cells.every(cell => cell.strokes?.length), `Missing tracing guides: ${label}`);
+        if (p.kind === 'trace-practice') {
+          assert(cells.length === 5 && cells.every(cell => cell.target === p.target), `Invalid practice row: ${label}`);
+        } else {
+          assert.equal(cells.map(cell => cell.target).join(''), p.target, `Incorrect word tracing order: ${label}`);
+          assert(cells.every(cell => wordBuildingPrerequisites[lesson.id]?.includes(cell.target)), `Unintroduced letter in tracing word: ${label}`);
+        }
+      }
+      if (p.wordChoicePool) {
+        assert(new Set(p.wordChoicePool.map(choice => choice.id)).size === p.wordChoicePool.length, `Duplicate replay words: ${label}`);
+        for (const choice of p.wordChoicePool) {
+          const matches = lesson.locale === 'en' && p.target === 'x' ? choice.label.includes(p.target) : choice.label.startsWith(p.target);
+          assert.equal(choice.correct, matches, `Wrong replay word: ${label}/${choice.id}`);
+        }
       }
       if (['match','select','color'].includes(p.kind) && [...(p.target ?? '')].length === 1 && /מתחיל/.test(p.instruction)) {
         for (const choice of p.choices ?? []) assert.equal(plain(choice.label).toLowerCase().startsWith(plain(p.target).toLowerCase()), !!choice.correct, `Wrong initial-letter choice: ${label}/${choice.id}`);

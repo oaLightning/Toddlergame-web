@@ -12,3 +12,13 @@ export function traceComplete(strokes: {covered:number;total:number}[]): boolean
   const covered=strokes.reduce((sum,stroke)=>sum+stroke.covered,0);
   return total>0 && covered/total>=.75 && strokes.every(stroke=>stroke.total>0 && stroke.covered/stroke.total>=.5);
 }
+
+/** Shuffle a copy so lesson definitions and saved progress stay stable. */
+export function shuffled<T>(values: readonly T[]): T[] {
+  const result=[...values];
+  for(let i=result.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [result[i],result[j]]=[result[j],result[i]];
+  }
+  return result;
+}

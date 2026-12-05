@@ -1524,6 +1524,16 @@
     "creditCost": 28,
     "creditCostEstimated": false
   },
+  "he-alef.he-alef-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-alef-words": {
     "text": "בואי נסתכל על מילים שמתחילות באות אלף. לחצי על תמונה כדי לשמוע את המילה.",
     "lang": "he",
@@ -1790,6 +1800,16 @@
     "generatedAt": "2026-11-16T03:24:11.298Z",
     "creditCost": 28,
     "creditCostEstimated": false
+  },
+  "he-bet.he-bet-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "he-bet-words": {
     "text": "בואי נסתכל על מילים שמתחילות באות בית. לחצי על תמונה כדי לשמוע את המילה.",
@@ -2072,6 +2092,16 @@
     "creditCost": 29,
     "creditCostEstimated": false
   },
+  "he-gimel.he-gimel-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-gimel-words": {
     "text": "בואי נסתכל על מילים שמתחילות באות גימל. לחצי על תמונה כדי לשמוע את המילה.",
     "lang": "he",
@@ -2353,6 +2383,16 @@
     "generatedAt": "2026-11-16T03:24:53.556Z",
     "creditCost": 28,
     "creditCostEstimated": false
+  },
+  "he-dalet.he-dalet-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "he-dalet-words": {
     "text": "בואי נסתכל על מילים שמתחילות באות דלת. לחצי על תמונה כדי לשמוע את המילה.",
@@ -2654,6 +2694,16 @@
     "creditCost": 39,
     "creditCostEstimated": false
   },
+  "he-known-words.he-known-words-dad-trace": {
+    "text": "עקבי אחרי האותיות במילה אבא, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "1dff00f51d46bc75910ce20a401528180b2416de58f613b352dfda40d0f1732a",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-known-words-fish": {
     "text": "המילה היא דג. בני את המילה דג.",
     "lang": "he",
@@ -2668,6 +2718,16 @@
     "creditCost": 24,
     "creditCostEstimated": false
   },
+  "he-known-words.he-known-words-fish-trace": {
+    "text": "עקבי אחרי האותיות במילה דג, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "e2a4621b1b767c4a524d007cfb35de64cfde1588c8d9de8c98cac932d4ccb3c8",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-known-words-roof": {
     "text": "המילה היא גג. בני את המילה גג.",
     "lang": "he",
@@ -2681,6 +2741,16 @@
     "generatedAt": "2026-11-16T06:13:49.530Z",
     "creditCost": 24,
     "creditCostEstimated": false
+  },
+  "he-known-words.he-known-words-roof-trace": {
+    "text": "עקבי אחרי האותיות במילה גג, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "c1e2d4b6af3f59690c5507370e21eac79871be3023c5c46d4c81d51f3329f9b9",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "he-known-words-letter-count-dad": {
     "text": "הסתכלי על המילה אבא. ספרי את האותיות. כמה אותיות יש בה?",
@@ -2779,6 +2849,16 @@
     "generatedAt": "2026-11-16T06:14:49.040Z",
     "creditCost": 27,
     "creditCostEstimated": false
+  },
+  "he-he.he-he-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "he-he-words": {
     "text": "בואי נסתכל על מילים שמתחילות באות הא. לחצי על תמונה כדי לשמוע את המילה.",
@@ -2979,6 +3059,16 @@
     "creditCost": 27,
     "creditCostEstimated": false
   },
+  "he-vav.he-vav-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-vav-words": {
     "text": "בואי נסתכל על מילים שמתחילות באות וו. לחצי על תמונה כדי לשמוע את המילה.",
     "lang": "he",
@@ -3177,6 +3267,16 @@
     "generatedAt": "2026-11-16T06:15:21.498Z",
     "creditCost": 28,
     "creditCostEstimated": false
+  },
+  "he-zayin.he-zayin-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "he-zayin-words": {
     "text": "בואי נסתכל על מילים שמתחילות באות זין. לחצי על תמונה כדי לשמוע את המילה.",
@@ -3377,6 +3477,16 @@
     "creditCost": 28,
     "creditCostEstimated": false
   },
+  "he-het.he-het-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-het-words": {
     "text": "בואי נסתכל על מילים שמתחילות באות חית. לחצי על תמונה כדי לשמוע את המילה.",
     "lang": "he",
@@ -3576,6 +3686,16 @@
     "creditCost": 28,
     "creditCostEstimated": false
   },
+  "he-tet.he-tet-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-tet-words": {
     "text": "בואי נסתכל על מילים שמתחילות באות טית. לחצי על תמונה כדי לשמוע את המילה.",
     "lang": "he",
@@ -3774,6 +3894,16 @@
     "generatedAt": "2026-11-16T06:16:04.009Z",
     "creditCost": 28,
     "creditCostEstimated": false
+  },
+  "he-yod.he-yod-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "he-yod-words": {
     "text": "בואי נסתכל על מילים שמתחילות באות יוד. לחצי על תמונה כדי לשמוע את המילה.",
@@ -4030,6 +4160,16 @@
     "creditCost": 40,
     "creditCostEstimated": false
   },
+  "he-words-to-yod.he-words-to-yod-build-0-trace": {
+    "text": "עקבי אחרי האותיות במילה דובי, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "d2329fae24dd22c1273ce6af66b814800224bcc7cbb3cb5306063dec34dad9c9",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-words-to-yod-count-0": {
     "text": "ספרי את האותיות הכתובות במילה דובי. כמה אותיות יש בה?",
     "lang": "he",
@@ -4057,6 +4197,16 @@
     "generatedAt": "2026-11-16T06:17:56.847Z",
     "creditCost": 38,
     "creditCostEstimated": false
+  },
+  "he-words-to-yod.he-words-to-yod-build-1-trace": {
+    "text": "עקבי אחרי האותיות במילה דוד, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "e1400bf20be6ca2aba8d7fa5d0ec6181d59041bd95cc4838e74f6d476ab0029c",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "he-words-to-yod-count-1": {
     "text": "ספרי את האותיות הכתובות במילה דוד. כמה אותיות יש בה?",
@@ -4086,6 +4236,16 @@
     "creditCost": 38,
     "creditCostEstimated": false
   },
+  "he-words-to-yod.he-words-to-yod-build-2-trace": {
+    "text": "עקבי אחרי האותיות במילה חיה, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "861f046e5748a36279518944c346a81aef96c1a1353caa633a65c7a5fa620bdb",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-words-to-yod-count-2": {
     "text": "ספרי את האותיות הכתובות במילה חיה. כמה אותיות יש בה?",
     "lang": "he",
@@ -4114,6 +4274,16 @@
     "creditCost": 38,
     "creditCostEstimated": false
   },
+  "he-words-to-yod.he-words-to-yod-build-3-trace": {
+    "text": "עקבי אחרי האותיות במילה בגד, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "1317b232628d7ae66839cf6620742bfa1f0124ee80d4c1e182fbcc658f38e89c",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-words-to-yod-count-3": {
     "text": "ספרי את האותיות הכתובות במילה בגד. כמה אותיות יש בה?",
     "lang": "he",
@@ -4141,6 +4311,16 @@
     "generatedAt": "2026-11-16T06:18:10.928Z",
     "creditCost": 38,
     "creditCostEstimated": false
+  },
+  "he-words-to-yod.he-words-to-yod-build-4-trace": {
+    "text": "עקבי אחרי האותיות במילה זהב, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "1fd170091881710d8eb4940d78c5cb7f8cf705a290903c2e039a688f8d4a17e8",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "he-words-to-yod-count-4": {
     "text": "ספרי את האותיות הכתובות במילה זהב. כמה אותיות יש בה?",
@@ -4197,6 +4377,16 @@
     "generatedAt": "2026-11-16T06:18:16.363Z",
     "creditCost": 27,
     "creditCostEstimated": false
+  },
+  "he-kaf.he-kaf-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "he-kaf-words": {
     "text": "בואי נסתכל על מילים שמתחילות באות כף. לחצי על תמונה כדי לשמוע את המילה.",
@@ -4397,6 +4587,16 @@
     "creditCost": 23,
     "creditCostEstimated": false
   },
+  "he-final-kaf.he-final-kaf-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-final-kaf-find": {
     "text": "מצאי את כל ההופעות של כף סופית.",
     "lang": "he",
@@ -4480,6 +4680,16 @@
     "generatedAt": "2026-11-16T06:19:18.661Z",
     "creditCost": 28,
     "creditCostEstimated": false
+  },
+  "he-lamed.he-lamed-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "he-lamed-words": {
     "text": "בואי נסתכל על מילים שמתחילות באות למד. לחצי על תמונה כדי לשמוע את המילה.",
@@ -4679,6 +4889,16 @@
     "generatedAt": "2026-11-16T06:19:39.762Z",
     "creditCost": 27,
     "creditCostEstimated": false
+  },
+  "he-mem.he-mem-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "he-mem-words": {
     "text": "בואי נסתכל על מילים שמתחילות באות מם. לחצי על תמונה כדי לשמוע את המילה.",
@@ -4881,6 +5101,16 @@
     "creditCost": 23,
     "creditCostEstimated": false
   },
+  "he-final-mem.he-final-mem-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-final-mem-find": {
     "text": "מצאי את כל ההופעות של מם סופית.",
     "lang": "he",
@@ -5049,6 +5279,16 @@
     "creditCost": 38,
     "creditCostEstimated": false
   },
+  "he-words-to-mem.he-words-to-mem-build-0-trace": {
+    "text": "עקבי אחרי האותיות במילה מים, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "c380ca595560f193cc5631fcb53b33b4da9598a3da2337c8973bc586646c5302",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-words-to-mem-count-0": {
     "text": "ספרי את האותיות הכתובות במילה מים. כמה אותיות יש בה?",
     "lang": "he",
@@ -5070,6 +5310,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore",
     "generatedAt": "2026-11-16T08:50:43.473Z"
+  },
+  "he-words-to-mem.he-words-to-mem-build-1-trace": {
+    "text": "עקבי אחרי האותיות במילה ים, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "e950725e86d621a633c007c511dee24e4d3bd9ba2da91260e655dd47adc9d997",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "he-words-to-mem-count-1": {
     "text": "ספרי את האותיות הכתובות במילה ים. כמה אותיות יש בה?",
@@ -5093,6 +5343,16 @@
     "voice": "Kore",
     "generatedAt": "2026-11-16T08:51:08.701Z"
   },
+  "he-words-to-mem.he-words-to-mem-build-2-trace": {
+    "text": "עקבי אחרי האותיות במילה לחם, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "61b95085a39872a7f7e0641e253ee5fb6c2f678458fd1a3201a9383701578877",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-words-to-mem-count-2": {
     "text": "ספרי את האותיות הכתובות במילה לחם. כמה אותיות יש בה?",
     "lang": "he",
@@ -5114,6 +5374,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore",
     "generatedAt": "2026-11-16T08:52:05.502Z"
+  },
+  "he-words-to-mem.he-words-to-mem-build-3-trace": {
+    "text": "עקבי אחרי האותיות במילה כלב, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "29dfa9282eab82559bd19933128daf9db7e656f1627b371809eb4d8a2ee1f883",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "he-words-to-mem-count-3": {
     "text": "ספרי את האותיות הכתובות במילה כלב. כמה אותיות יש בה?",
@@ -5137,6 +5407,16 @@
     "voice": "Kore",
     "generatedAt": "2026-11-16T08:52:28.563Z"
   },
+  "he-words-to-mem.he-words-to-mem-build-4-trace": {
+    "text": "עקבי אחרי האותיות במילה חלב, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "5039ab3cb297eed0a0587f1c959acfe470cdf2b287b328932b135f6783da4849",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-words-to-mem-count-4": {
     "text": "ספרי את האותיות הכתובות במילה חלב. כמה אותיות יש בה?",
     "lang": "he",
@@ -5158,6 +5438,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore",
     "generatedAt": "2026-11-16T08:52:51.566Z"
+  },
+  "he-words-to-mem.he-words-to-mem-build-5-trace": {
+    "text": "עקבי אחרי האותיות במילה מלך, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "7964d7637b28b8e719f13740a5c7cf00e11fe8474f8cdda67ccc6861df51d94c",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "he-words-to-mem-count-5": {
     "text": "ספרי את האותיות הכתובות במילה מלך. כמה אותיות יש בה?",
@@ -5197,6 +5487,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "e0a30f6b2edc9a03f716a544b0958251eaeaac421b1808a3c5ef3a23fd611e5e",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "he-nun.he-nun-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -5353,6 +5653,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "he-final-nun.he-final-nun-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-final-nun-find": {
     "text": "מצאי את כל ההופעות של נון סופית.",
     "lang": "he",
@@ -5409,6 +5719,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "e54eeecdda4efac3cb39babf8e68ac9f7f91ea2d8f44d181d24cf4fefd31de12",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "he-samekh.he-samekh-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -5559,6 +5879,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "he-ayin.he-ayin-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-ayin-words": {
     "text": "בואי נסתכל על מילים שמתחילות באות עין. לחצי על תמונה כדי לשמוע את המילה.",
     "lang": "he",
@@ -5701,6 +6031,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "3eabd740c8aa6902d1d41c066c4e3b0e757ac9b51224560757d89269e0e8ebbd",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "he-pe.he-pe-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -5851,6 +6191,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "he-final-pe.he-final-pe-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-final-pe-find": {
     "text": "מצאי את כל ההופעות של פא סופית.",
     "lang": "he",
@@ -5907,6 +6257,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "7d6bfd3b663b3bc79fc3e3647487da09c9ef7e41b06fede38cab1168d7378402",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "he-tsadi.he-tsadi-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -6057,6 +6417,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "he-final-tsadi.he-final-tsadi-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-final-tsadi-find": {
     "text": "מצאי את כל ההופעות של צדי סופית.",
     "lang": "he",
@@ -6173,6 +6543,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "he-words-to-tsadi.he-words-to-tsadi-build-0-trace": {
+    "text": "עקבי אחרי האותיות במילה עץ, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "114c2909c6d80a5261855fd3e9f9a61afde7f1b5e990dba3ed5dd64f191bb37d",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-words-to-tsadi-count-0": {
     "text": "ספרי את האותיות הכתובות במילה עץ. כמה אותיות יש בה?",
     "lang": "he",
@@ -6189,6 +6569,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "cb13242f1114d0020fe31f4bffc87c6cb8b21759b658ba71bc5ca79cbe4e2131",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "he-words-to-tsadi.he-words-to-tsadi-build-1-trace": {
+    "text": "עקבי אחרי האותיות במילה סוס, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "9fa7e72ebb0648b3aa3290cfb6cdf8cc4cb6528ed0e28ef02e4e5193ed7ed70d",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -6213,6 +6603,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "he-words-to-tsadi.he-words-to-tsadi-build-2-trace": {
+    "text": "עקבי אחרי האותיות במילה צב, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "05c58c6935f88672c8ce71719194c70d1de8e6b4d2e2d53ccc9c89b534f0eba4",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-words-to-tsadi-count-2": {
     "text": "ספרי את האותיות הכתובות במילה צב. כמה אותיות יש בה?",
     "lang": "he",
@@ -6229,6 +6629,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "3ab12f2aa72fdf5f859670d864ec7534d300d19d287114bfaf09097a5c8d537c",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "he-words-to-tsadi.he-words-to-tsadi-build-3-trace": {
+    "text": "עקבי אחרי האותיות במילה נעל, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "20b3acd9bab09a81d349f6b54390fccae76a83ef8cf0cc13810c134f1f22b8e6",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -6253,6 +6663,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "he-words-to-tsadi.he-words-to-tsadi-build-4-trace": {
+    "text": "עקבי אחרי האותיות במילה אף, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "4d04f3435cbf9d57d720d78d77f467285d12073877f3396aa532a55d643e8e4c",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-words-to-tsadi-count-4": {
     "text": "ספרי את האותיות הכתובות במילה אף. כמה אותיות יש בה?",
     "lang": "he",
@@ -6269,6 +6689,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "1f3f255ef02e8aaf4c0bf54809ea53347c4d591c66600e92d93de14082ce9d9a",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "he-words-to-tsadi.he-words-to-tsadi-build-5-trace": {
+    "text": "עקבי אחרי האותיות במילה גן, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "5c8f54dc98f07abec42f72f0fa2c4533dd92192fb7dfe631dd322699831eab79",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -6309,6 +6739,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "1f0839e13d521eb48c76be4534c1a6479f61d1bd05e7d1dce1c671a6e88527c1",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "he-qof.he-qof-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -6459,6 +6899,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "he-resh.he-resh-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-resh-words": {
     "text": "בואי נסתכל על מילים שמתחילות באות ריש. לחצי על תמונה כדי לשמוע את המילה.",
     "lang": "he",
@@ -6605,6 +7055,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "he-shin.he-shin-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-shin-words": {
     "text": "בואי נסתכל על מילים שמתחילות באות שין. לחצי על תמונה כדי לשמוע את המילה.",
     "lang": "he",
@@ -6747,6 +7207,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "146318831866128d084b4dbc048631061f3bbe0c6948f57ad98b0be93f715c85",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "he-tav.he-tav-trace-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -6965,6 +7435,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "he-words-alphabet.he-words-alphabet-build-0-trace": {
+    "text": "עקבי אחרי האותיות במילה תות, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "c2a5716883d198a4ff097378971e797594d6e3293ff1fea793f1ad301ae41756",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-words-alphabet-count-0": {
     "text": "ספרי את האותיות הכתובות במילה תות. כמה אותיות יש בה?",
     "lang": "he",
@@ -6981,6 +7461,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "eb04e3876bfa0e001887c935bfde161934abfa809cce52ea76b0ab0841bdccdd",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "he-words-alphabet.he-words-alphabet-build-1-trace": {
+    "text": "עקבי אחרי האותיות במילה שמש, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "7f393881dc7fc4444e99014e1b2864003260577c308cee5a4e4eca789a7f0df9",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -7005,6 +7495,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "he-words-alphabet.he-words-alphabet-build-2-trace": {
+    "text": "עקבי אחרי האותיות במילה קשת, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "fd1a3f4d29df0632b1737526e55e6d9b673b7e8d6c0fc38a11af4a37e26ed67b",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-words-alphabet-count-2": {
     "text": "ספרי את האותיות הכתובות במילה קשת. כמה אותיות יש בה?",
     "lang": "he",
@@ -7021,6 +7521,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "5c3d55b9d573b7028feea6125e37f8ad04d37cb81216977ce8b51d073035712b",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "he-words-alphabet.he-words-alphabet-build-3-trace": {
+    "text": "עקבי אחרי האותיות במילה פרח, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "b2b216b5d678a1173cef50d4ccc42ccc4e5cc4cb2b4dabb80d79c654dabd8801",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -7045,6 +7555,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "he-words-alphabet.he-words-alphabet-build-4-trace": {
+    "text": "עקבי אחרי האותיות במילה חתול, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "885f2ddc1d3e1f306efb2613226de4baa8c62c840881bc41407a8448cb19eef2",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "he-words-alphabet-count-4": {
     "text": "ספרי את האותיות הכתובות במילה חתול. כמה אותיות יש בה?",
     "lang": "he",
@@ -7061,6 +7581,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "7c588b65551a6ca5e2eca9211c0f8c5a03ae4606d20a34fdcdd6461435832b3b",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "he-words-alphabet.he-words-alphabet-build-5-trace": {
+    "text": "עקבי אחרי האותיות במילה אסיה, מימין לשמאל.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "3fd11ad779c33ef3eb03c022532ff1c1c65c0d5ab502c79b3b16ca1d7e27663e",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -7333,6 +7863,16 @@
     "generatedAt": "2026-11-16T03:25:12.198Z",
     "creditCost": 23,
     "creditCostEstimated": false
+  },
+  "en-s.en-s-trace-practice": {
+    "text": "Trace the letter s five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "0fd7c85c246c870075194547648d600dedfe816d39a88f958b1c39a070796aeb",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "en-s-find": {
     "text": "Find every lowercase S in these words.",
@@ -7637,6 +8177,16 @@
     "creditCost": 23,
     "creditCostEstimated": false
   },
+  "en-a.en-a-trace-practice": {
+    "text": "Trace the letter a five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "b56e6061c829f9c5d52cdfffaeccd973a78b5a499d9bbfdf52cd59f15156153e",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-a-find": {
     "text": "Find every lowercase A in these words.",
     "lang": "en",
@@ -7939,6 +8489,16 @@
     "generatedAt": "2026-11-16T03:25:28.753Z",
     "creditCost": 23,
     "creditCostEstimated": false
+  },
+  "en-t.en-t-trace-practice": {
+    "text": "Trace the letter t five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "1f27bc26070b36bb479bb880d230b8a39021ed7f870a20ed631bfa5d52a96ea3",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "en-t-find": {
     "text": "Find every lowercase T in these words.",
@@ -8243,6 +8803,16 @@
     "creditCost": 23,
     "creditCostEstimated": false
   },
+  "en-m.en-m-trace-practice": {
+    "text": "Trace the letter m five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "723e0c26f13bc3557b2c336769f9151d3723215dffdb634bc374e14bf194cf18",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-m-find": {
     "text": "Find every lowercase M in these words.",
     "lang": "en",
@@ -8341,6 +8911,16 @@
     "creditCost": 30,
     "creditCostEstimated": false
   },
+  "en-first-words.en-first-words-mat-trace": {
+    "text": "Trace the letters in the word mat, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "cc251c9ff426933ece06493bf32cf2cc85d689026e88d417c3f940789dff4b75",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-first-words-sat": {
     "text": "Build the word sat. Sat means someone was sitting.",
     "lang": "en",
@@ -8354,6 +8934,16 @@
     "generatedAt": "2026-11-16T03:27:59.132Z",
     "creditCost": 40,
     "creditCostEstimated": false
+  },
+  "en-first-words.en-first-words-sat-trace": {
+    "text": "Trace the letters in the word sat, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "866c6708d77b8943199cb000b944182b6665d178c1afd6940aa6c2369ebbc05d",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "en-first-words-count": {
     "text": "Count the written letters in mat. How many letters are there?",
@@ -8536,6 +9126,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-i.en-i-trace-practice": {
+    "text": "Trace the letter i five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "127777cf82f53e5218671773d0e6269f73a7f1b6a31790431ba9e80d03f624b6",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-i-find": {
     "text": "Find every lowercase I in these words.",
     "lang": "en",
@@ -8694,6 +9294,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "9df6f014fe2f41f78901e1bcbac05ce937bb73680a882a369a74bd6af2e49cd4",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-n.en-n-trace-practice": {
+    "text": "Trace the letter n five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "15a9e17aed7dd93529c3bb2d17f42907faeaf61a77816d00cd9bfd668acea71f",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -8860,6 +9470,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-p.en-p-trace-practice": {
+    "text": "Trace the letter p five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "7d9a52b8d50a5124880fb961e3d056d2b3704d20244765381dfe82e2fe78d94d",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-p-find": {
     "text": "Find every lowercase P in these words.",
     "lang": "en",
@@ -9018,6 +9638,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "797700c28de8fdd89b5aca2efee3802d16fc8d0d85bbef0cf8aab346291f557e",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-c.en-c-trace-practice": {
+    "text": "Trace the letter c five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "77da6da12f630576468ec3e06180fa76b73819b48d8e094b7c189659eb2a02e8",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -9184,6 +9814,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-k.en-k-trace-practice": {
+    "text": "Trace the letter k five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "566723179dc6b653208de4a4f1424a9bea9a133b6a3aa97c0537d22a689d13a2",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-k-find": {
     "text": "Find every lowercase K in these words.",
     "lang": "en",
@@ -9294,6 +9934,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-words-first-cvc.en-words-first-cvc-build-0-trace": {
+    "text": "Trace the letters in the word cat, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "07b54233e2af1a59ca10906c715ead978b89c548536654d3acce28ebb64e3c7c",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-words-first-cvc-count-0": {
     "text": "Count the written letters in cat. How many letters are there?",
     "lang": "en",
@@ -9310,6 +9960,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "4b054e776e71b01d702aeb6884f6d2910a3e92b6d297590a3a5894210bb2f4ce",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-words-first-cvc.en-words-first-cvc-build-1-trace": {
+    "text": "Trace the letters in the word pin, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "f56c7cccd4ac54a7d6cbde49078f2f0873a1d81c495780741f458f4320ace9cc",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -9334,6 +9994,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-words-first-cvc.en-words-first-cvc-build-2-trace": {
+    "text": "Trace the letters in the word pan, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "d462b1f20d60bd241116542c9d73b12d7502506c2b6a6d4ad91efdef7718f1a1",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-words-first-cvc-count-2": {
     "text": "Count the written letters in pan. How many letters are there?",
     "lang": "en",
@@ -9350,6 +10020,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "5be4980e486792fc8fc7bbfc78e647ef161c1cc4d1d5f729c717eed3b3567204",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-words-first-cvc.en-words-first-cvc-build-3-trace": {
+    "text": "Trace the letters in the word tap, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "6940f34385b0e82e16f60bb0fd26abe5c824701f73d253a10ac7d999a724627b",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -9374,6 +10054,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-words-first-cvc.en-words-first-cvc-build-4-trace": {
+    "text": "Trace the letters in the word map, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "2acbb47e600eeaa62d7f36c41f668e356c9cac96d5b37e5ddb0b69f93f2933a5",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-words-first-cvc-count-4": {
     "text": "Count the written letters in map. How many letters are there?",
     "lang": "en",
@@ -9390,6 +10080,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "183e356fcf7e5da9cd2d879ad9f3277ec012cff07bea3571526dfbeae093dabd",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-words-first-cvc.en-words-first-cvc-build-5-trace": {
+    "text": "Trace the letters in the word tin, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "964bd30426ce02d6eb60b646d14cef3de7bd4c0a3c5468f31a509a2d350533b4",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -9532,6 +10232,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "9b8e432ecd8eb0f3d2c20fea5a2e55ff6578a4d180eee9eb56a598c0e3db65e6",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-e.en-e-trace-practice": {
+    "text": "Trace the letter e five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "5feee97aa56ebe304e87ff39bce2a2adef765c1ee5138fcca3cb7f535e54ec78",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -9698,6 +10408,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-h.en-h-trace-practice": {
+    "text": "Trace the letter h five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "31de5ab6782037cb8891f30011efd84ebff3ea828ff0393ed55b5c6171c469cb",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-h-find": {
     "text": "Find every lowercase H in these words.",
     "lang": "en",
@@ -9856,6 +10576,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "9143b0c8bc6bef6239f98bf1bee5e99040555477118e490972a1ee8ed8cea53e",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-r.en-r-trace-practice": {
+    "text": "Trace the letter r five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "46735fdd3a48b8d48f71a1d390db32c840c67c5034a2392e95d0589ae8bb21f2",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -10022,6 +10752,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-d.en-d-trace-practice": {
+    "text": "Trace the letter d five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "e71df33e0800924b87b75a404b18b05fc0f1f1c532d108ac274ae151ad42fed6",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-d-find": {
     "text": "Find every lowercase D in these words.",
     "lang": "en",
@@ -10184,6 +10924,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-g.en-g-trace-practice": {
+    "text": "Trace the letter g five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "4d4ff9ddb10bdc832f45413feecd1b8ca491435968157392999ba433f7934e01",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-g-find": {
     "text": "Find every lowercase G in these words.",
     "lang": "en",
@@ -10294,6 +11044,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-words-next-cvc.en-words-next-cvc-build-0-trace": {
+    "text": "Trace the letters in the word hen, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "6f0e8959e9f584b6cf18fc4d529168d02e5e06fd50f67c1e387a47a61558e9b5",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-words-next-cvc-count-0": {
     "text": "Count the written letters in hen. How many letters are there?",
     "lang": "en",
@@ -10310,6 +11070,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "4e3e5095c9da5f9cb41cbb98fd760c7ed48299731cfd50e72c146a5d785d1360",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-words-next-cvc.en-words-next-cvc-build-1-trace": {
+    "text": "Trace the letters in the word red, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "bb03c8f9e423429d9cdd067620918de595441578c4f7cbe51c1e227ebb8b25ba",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -10334,6 +11104,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-words-next-cvc.en-words-next-cvc-build-2-trace": {
+    "text": "Trace the letters in the word pig, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "e09603a55c59084a32dfdbf0f5eba6c54eaa0b2e2ee02045392a2ade6f4cc761",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-words-next-cvc-count-2": {
     "text": "Count the written letters in pig. How many letters are there?",
     "lang": "en",
@@ -10350,6 +11130,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "97fc7fc8a30f8fe7a0ffe6d9925d79b50330774aa9314b8bc7b354d9c4175891",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-words-next-cvc.en-words-next-cvc-build-3-trace": {
+    "text": "Trace the letters in the word hat, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "324f156b0ba02eec42ff0978022fdbf06172326ce0eda030a802444a3041cf7b",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -10374,6 +11164,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-words-next-cvc.en-words-next-cvc-build-4-trace": {
+    "text": "Trace the letters in the word pen, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "09364b70db1d9df6fce755d56054a57e4898f1dacb70fbc3e7e3f66852131da3",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-words-next-cvc-count-4": {
     "text": "Count the written letters in pen. How many letters are there?",
     "lang": "en",
@@ -10390,6 +11190,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "90b41002988e1f536b69d1deeae168a072fe2812e7dc1af8c43f0e4b9ece0015",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-words-next-cvc.en-words-next-cvc-build-5-trace": {
+    "text": "Trace the letters in the word ten, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "2dddca4cac79a841d1a7e59ffe8f4f6ea66def1cea6ec1dbf46274ff249fa1a8",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -10532,6 +11342,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "1051ea96efe2774dc73414dac557e115ac593057f068254dc04c689c4e43af49",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-o.en-o-trace-practice": {
+    "text": "Trace the letter o five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "fca589ab4412ad8a6f63624d656e202309035e67cb185847fd348ddd24ea7822",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -10698,6 +11518,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-u.en-u-trace-practice": {
+    "text": "Trace the letter u five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "8b5c160cc107f3563f939d3f7953ced710487f14b0b8d07f07920834345651a4",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-u-find": {
     "text": "Find every lowercase U in these words.",
     "lang": "en",
@@ -10814,6 +11644,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-words-short-vowels.en-words-short-vowels-build-0-trace": {
+    "text": "Trace the letters in the word dog, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "120a3c0f9e41c3ec4c3030f837a2768b6ac496cfedc20c472a8eecab3a5a3a8b",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-words-short-vowels-count-0": {
     "text": "Count the written letters in dog. How many letters are there?",
     "lang": "en",
@@ -10830,6 +11670,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "bb1fec73ab5f86e871a0938a1c52c2a332962826f4891e08598a27a58b0a9d4d",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-words-short-vowels.en-words-short-vowels-build-1-trace": {
+    "text": "Trace the letters in the word cup, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "dcec65a9c8a9e859e73ce9c65e52c702fbf0abdbe2e08010b561af18b9149309",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -10854,6 +11704,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-words-short-vowels.en-words-short-vowels-build-2-trace": {
+    "text": "Trace the letters in the word sun, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "69e5d8e65ab04c04cbac24f5e92b055302fcd2c91ddc1f4781d0b73bb603506c",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-words-short-vowels-count-2": {
     "text": "Count the written letters in sun. How many letters are there?",
     "lang": "en",
@@ -10870,6 +11730,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "5bb4f7b8f3378ffe26796702c8f8a6c57000e2bbe1aa3ef3bd0686da53bd5e72",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-words-short-vowels.en-words-short-vowels-build-3-trace": {
+    "text": "Trace the letters in the word run, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "bb61cab6978c17eefff27960e289c517b1f6dd32e80272b88db8beee1ce0b652",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -10894,6 +11764,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-words-short-vowels.en-words-short-vowels-build-4-trace": {
+    "text": "Trace the letters in the word rug, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "bb200349295fa79f9e132c199f2a9fb362c0816af601276be3a2b6c2acb8ee96",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-words-short-vowels-count-4": {
     "text": "Count the written letters in rug. How many letters are there?",
     "lang": "en",
@@ -10910,6 +11790,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "4d6c0d8c89bd49dd371ab781ad3a1c7dd293411eed9fdc21b9658563d03efe16",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-words-short-vowels.en-words-short-vowels-build-5-trace": {
+    "text": "Trace the letters in the word gum, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "0831da4b2726fff497ed1355613f4eccbe47499b76cb61bec6d4cbddc2307f57",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -11052,6 +11942,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "94b9ff3cfecf2c903bc7018ee04bbdf4a585cf42942e053343ad6dbb01f2c249",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-l.en-l-trace-practice": {
+    "text": "Trace the letter l five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "fe20612b0bfcc92a6e6c95b472c2bd7cbf6efe4834ba61a61893778f2e4652d5",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -11218,6 +12118,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-f.en-f-trace-practice": {
+    "text": "Trace the letter f five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "bedb22e8bc8ae8b6413875c43910f5fdc47f5b4dcbbcd2ce2135f662df710957",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-f-find": {
     "text": "Find every lowercase F in these words.",
     "lang": "en",
@@ -11376,6 +12286,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "3c50886e275444d00236fe5901af4851d17033e2324708feb85b345525650c03",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-b.en-b-trace-practice": {
+    "text": "Trace the letter b five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "a90c23df9844d967e60c4c74e7d621dc94065a0d9029bd226e9200089c67c5e6",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -11542,6 +12462,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-j.en-j-trace-practice": {
+    "text": "Trace the letter j five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "c602136392945f60ca0c7b2764ab276b9a613a31bb88814710cc9bbfb38ea512",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-j-find": {
     "text": "Find every lowercase J in these words.",
     "lang": "en",
@@ -11700,6 +12630,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "0b34fc0f11c905009bd352f58d5512061fc359c92c7e25fa6e05fb4afed0995b",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-v.en-v-trace-practice": {
+    "text": "Trace the letter v five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "2f8dd47dd4d759084d8899012ffef269dbad2e51f7b2bc76a4312eb249ef319f",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -11866,6 +12806,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-w.en-w-trace-practice": {
+    "text": "Trace the letter w five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "69bf668785770db647e8963b229214c91306e197386418a602fe495647d0d4af",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-w-find": {
     "text": "Find every lowercase W in these words.",
     "lang": "en",
@@ -12024,6 +12974,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "5ab53393a55264bae7bc80357fb1f3fa440a5575aea408d22219072c09a5b036",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-x.en-x-trace-practice": {
+    "text": "Trace the letter x five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "61f561a731a92fd9ecd70f5e1e550a26da524a5f1619a2bb9ff0a2b35af6f010",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -12190,6 +13150,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-y.en-y-trace-practice": {
+    "text": "Trace the letter y five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "caf0c2b480f380db17b1368e4e9a9759daa2eaede5ec0b71a987ac368188d491",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-y-find": {
     "text": "Find every lowercase Y in these words.",
     "lang": "en",
@@ -12348,6 +13318,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "d5e8ae96f42339fcddb8f1780761357e39b95f453bb4903f54229a6207f21775",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-z.en-z-trace-practice": {
+    "text": "Trace the letter z five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "6201c23a884f7c3b1b56f3e5794fcdc0ad5ae8f33e3058114c7cd844cca148a0",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -12514,6 +13494,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-q.en-q-trace-practice": {
+    "text": "Trace the letter q five times.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "4983953b462d33eaeb4fda60dfdb84149f25a0aa5de8eeeb39c4e81e4f407107",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-q-find": {
     "text": "Find every lowercase Q in these words.",
     "lang": "en",
@@ -12624,6 +13614,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-words-alphabet.en-words-alphabet-build-0-trace": {
+    "text": "Trace the letters in the word jam, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "46366953e872f5d15908ca46df8e085c86782c50fbe39ecbf98d78fdde1618fc",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-words-alphabet-count-0": {
     "text": "Count the written letters in jam. How many letters are there?",
     "lang": "en",
@@ -12640,6 +13640,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "dabbe1e16d4c5cce924ea35e658696a26da6446a5ef50b1058d73fb6ae7b867d",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-words-alphabet.en-words-alphabet-build-1-trace": {
+    "text": "Trace the letters in the word van, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "a2f54449dcb8c41dbee218cf49952db0fefd0bde9b1f68be15db7049e4441690",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -12664,6 +13674,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-words-alphabet.en-words-alphabet-build-2-trace": {
+    "text": "Trace the letters in the word web, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "c61202bac701463cfb50269168da4aa5d32fc2e6c7825d58f4139b8e61fe46bf",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-words-alphabet-count-2": {
     "text": "Count the written letters in web. How many letters are there?",
     "lang": "en",
@@ -12680,6 +13700,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "3915927f47f8d9cfaa4821d0a056dfefaab9ccebb5cb08daca0d7890f3dc2aaa",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-words-alphabet.en-words-alphabet-build-3-trace": {
+    "text": "Trace the letters in the word zip, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "29662de064c5da2ec47c87b31c80ebb4478459e6bf3cfc9f70e2b43b3aad45c8",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -12704,6 +13734,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "en-words-alphabet.en-words-alphabet-build-4-trace": {
+    "text": "Trace the letters in the word fox, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "675d854b51f5ef1663fb08cffa06726790b68e15a7514c0b33418dca92408e1d",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "en-words-alphabet-count-4": {
     "text": "Count the written letters in fox. How many letters are there?",
     "lang": "en",
@@ -12720,6 +13760,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "5c78621b5f752129b00f598e24fcf794b945881a08e10c5d07d50c0adeb019c5",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "en-words-alphabet.en-words-alphabet-build-5-trace": {
+    "text": "Trace the letters in the word bed, from left to right.",
+    "lang": "en",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "1801a7657017c53b7a4f738b5340e8489f62ceb8b6e674cf7afcf4a1efa60a0b",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -12776,6 +13826,16 @@
     "creditCost": 14,
     "creditCostEstimated": false
   },
+  "numbers-0-5.numbers-0-5-trace-0-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "numbers-0-5-count-1": {
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he",
@@ -12817,6 +13877,16 @@
     "generatedAt": "2026-11-16T03:25:47.644Z",
     "creditCost": 14,
     "creditCostEstimated": false
+  },
+  "numbers-0-5.numbers-0-5-trace-1-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "numbers-0-5-count-2": {
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
@@ -12861,6 +13931,16 @@
     "creditCost": 14,
     "creditCostEstimated": false
   },
+  "numbers-0-5.numbers-0-5-trace-2-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "numbers-0-5-count-3": {
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he",
@@ -12903,6 +13983,16 @@
     "generatedAt": "2026-11-16T03:25:50.707Z",
     "creditCost": 14,
     "creditCostEstimated": false
+  },
+  "numbers-0-5.numbers-0-5-trace-3-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "numbers-0-5-count-4": {
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
@@ -12947,6 +14037,16 @@
     "creditCost": 14,
     "creditCostEstimated": false
   },
+  "numbers-0-5.numbers-0-5-trace-4-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "numbers-0-5-count-5": {
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he",
@@ -12989,6 +14089,16 @@
     "generatedAt": "2026-11-16T03:25:53.294Z",
     "creditCost": 14,
     "creditCostEstimated": false
+  },
+  "numbers-0-5.numbers-0-5-trace-5-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "numbers-0-5-paint-quantity": {
     "text": "בחרי קבוצות שיש בהן 3 פריטים.",
@@ -13068,6 +14178,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "numbers-6-10.numbers-6-10-trace-6-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "numbers-6-10-count-7": {
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he",
@@ -13100,6 +14220,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "412d764d504c6113b184053e9ba267d7fbf5e5d5e5e8be6470ceabacf77c5cbe",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "numbers-6-10.numbers-6-10-trace-7-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -13140,6 +14270,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "numbers-6-10.numbers-6-10-trace-8-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "numbers-6-10-count-9": {
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he",
@@ -13176,6 +14316,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "numbers-6-10.numbers-6-10-trace-9-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "numbers-6-10-count-10": {
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he",
@@ -13208,6 +14358,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "50a4c8d0ea1c80a8a0af21132578baee21f3fa825d6d9e0701493dcb94e49fad",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "numbers-6-10.numbers-6-10-trace-10-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -13284,6 +14444,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "numbers-11-20.numbers-11-20-trace-11-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "numbers-11-20-count-12": {
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he",
@@ -13316,6 +14486,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "2614a8813b9c85ef2dd57cdeed8b375ffa592fecf1ca2e3a6d58ae95bfe68c3d",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "numbers-11-20.numbers-11-20-trace-12-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -13356,6 +14536,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "numbers-11-20.numbers-11-20-trace-13-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "numbers-11-20-count-14": {
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he",
@@ -13388,6 +14578,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "3b1a3fc3badd87f5f423d220f9ee30791fd46459ac50dc1e4fdf5993f606114c",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "numbers-11-20.numbers-11-20-trace-14-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -13428,6 +14628,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "numbers-11-20.numbers-11-20-trace-15-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "numbers-11-20-count-16": {
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he",
@@ -13460,6 +14670,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "df09cc9ef991f1a644118e4dbb230f48bd558c68912e938821ea008754e21973",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "numbers-11-20.numbers-11-20-trace-16-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -13500,6 +14720,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "numbers-11-20.numbers-11-20-trace-17-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "numbers-11-20-count-18": {
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he",
@@ -13532,6 +14762,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "5a7425578b81096e51e2b8604aba65a4603b03eb4f033efc06a05a81f31d6790",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "numbers-11-20.numbers-11-20-trace-18-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -13572,6 +14812,16 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "numbers-11-20.numbers-11-20-trace-19-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "numbers-11-20-count-20": {
     "text": "געי בכל פריט וספרי. כמה פריטים יש כאן?",
     "lang": "he",
@@ -13604,6 +14854,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "b20b86a202ee57efaf53e2b1b96310a5280cff6108bb677e5ea8cdaef7f22363",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "numbers-11-20.numbers-11-20-trace-20-practice": {
+    "text": "עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "68250abe5f4c6f2d71ee552ec0f9ee0bd9bd7a743385d6c1cdf14fb27d561248",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -14404,6 +15664,16 @@
     "status": "pending",
     "src": null,
     "fingerprint": "0746926becb246c306580eb4eaaff672946fba9fd7721da10eb75220919274ec",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play-tic-tac-toe.three-in-a-row": {
+    "text": "בחרו דמויות. כל אחת בתורה מניחה דמות במשבצת ריקה. מי שמצליחה למלא שלוש משבצות בקו מנצחת.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "d2bb3d0469c379c9d796f8e4fa0df6a24b85b3a897076977ba7df6f01f4ff4b2",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
