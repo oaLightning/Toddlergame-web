@@ -2,7 +2,7 @@ import type { Exercise, Lesson } from '../types';
 import { englishOrder, hebrewAlphabet } from './alphabet';
 
 export const playLessons: Lesson[] = [
-  { id:'play-tic-tac-toe', theme:'play', locale:'he', title:'שלוש בשורה', subtitle:'בוחרים דמויות ומשחקים בתורות', cover:'🌟', color:'#f2dfed', pages:[
+  { id:'play-tic-tac-toe', theme:'play', locale:'he', title:'איקס עיגול', subtitle:'בוחרים דמויות ומשחקים בתורות', cover:'🌟', color:'#f2dfed', pages:[
    { id:'three-in-a-row', kind:'tic-tac-toe', instruction:'שלוש דמויות בשורה!', speech:'בחרו דמויות. כל אחת בתורה מניחה דמות במשבצת ריקה. מי שמצליחה למלא שלוש משבצות בקו מנצחת.' },
   ] },
   { id:'play-four-in-a-row', theme:'play', locale:'he', title:'ארבע בשורה', subtitle:'בוחרים דמויות ומפילים אותן לטורים', cover:'🟣', color:'#dfd8f2', pages:[
@@ -11,7 +11,7 @@ export const playLessons: Lesson[] = [
   { id: 'play-freeze', theme: 'play', locale: 'he', title: 'קסם הקרח של אלזה', subtitle: 'מקפיאות דברים שזזים, בלי שעון', cover: '❄️', color: '#d4e7ef', pages: [
     { id: 'freeze-garden', kind: 'freeze', instruction: 'הקפיאי את כל הדברים בגן הקסום', speech: 'בואי נעשה קסם כמו אלזה! לחצי על הדברים שזזים והקפיאי אותם. אין צורך למהר.', audioId: 'play.freeze.instructions' },
   ] },
-  { id: 'play-puzzle', theme: 'play', locale: 'he', title: 'תמונות שמתחברות', subtitle: 'דמויות אהובות, 20 עד 60 חלקים', cover: '🧩', color: '#ead6e9', pages: [
+  { id: 'play-puzzle', theme: 'play', locale: 'he', title: 'פאזל', subtitle: 'דמויות אהובות, 20 עד 60 חלקים', cover: '🧩', color: '#ead6e9', pages: [
     { id: 'picture-puzzle', kind: 'puzzle', instruction: 'בואי נחבר את התמונה', speech: 'בחרי תמונה וכמה חלקים תרצי. גררי כל חלק צבעוני למקום שלו בתמונה. אם הוא לא מתאים, הוא יחזור למגש.', audioId: 'play.puzzle.instructions' },
   ] },
   { id: 'play-keybash', theme: 'play', locale: 'he', title: 'מקלדת של הפתעות', subtitle: 'מקישות, נוגעות ומגלות קסמים', cover: '🫧', color: '#d8e9df', pages: [
