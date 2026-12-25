@@ -766,5 +766,65 @@
     "width": 226,
     "height": 270,
     "transparent": true
+  },
+  {
+    "id": "maui",
+    "name": "Maui",
+    "downloadUrl": "https://impact.disney.com/app/uploads/2022/01/Moana-Educators-Guide.pdf",
+    "sourceUrl": "https://impact.disney.com/app/uploads/2022/01/Moana-Educators-Guide.pdf#page=27",
+    "group": "moana",
+    "attribution": "Character artwork © Disney.",
+    "src": "./characters/maui.webp",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "id": "heihei",
+    "name": "Heihei",
+    "downloadUrl": "https://impact.disney.com/app/uploads/2022/01/Moana-Educators-Guide.pdf",
+    "sourceUrl": "https://impact.disney.com/app/uploads/2022/01/Moana-Educators-Guide.pdf#page=27",
+    "group": "moana",
+    "attribution": "Character artwork © Disney.",
+    "src": "./characters/heihei.webp",
+    "width": 142,
+    "height": 166,
+    "transparent": true
+  },
+  {
+    "id": "pua",
+    "name": "Pua",
+    "downloadUrl": "https://i.pinimg.com/originals/09/54/ce/0954ce2ea5462ea682a5726e26324ac8.png",
+    "sourceUrl": "https://i.pinimg.com/originals/09/54/ce/0954ce2ea5462ea682a5726e26324ac8.png",
+    "group": "moana",
+    "attribution": "Character artwork © Disney.",
+    "src": "./characters/pua.webp",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "id": "shrek",
+    "name": "Shrek",
+    "downloadUrl": "https://www.vhv.rs/dpng/d/546-5464966_shrek-forever-after-hd-png-download.png",
+    "sourceUrl": "https://www.dreamworks.com/movies/shrek-forever-after",
+    "group": "shrek",
+    "attribution": "Character artwork © DreamWorks Animation.",
+    "src": "./characters/shrek.webp",
+    "width": 242,
+    "height": 242,
+    "transparent": false
+  },
+  {
+    "id": "donkey",
+    "name": "Donkey",
+    "downloadUrl": "https://www.vhv.rs/dpng/d/331-3310246_donkey-shrek-transparent-background-hd-png-download.png",
+    "sourceUrl": "https://www.dreamworks.com/movies/shrek",
+    "group": "shrek",
+    "attribution": "Character artwork © DreamWorks Animation.",
+    "src": "./characters/donkey.webp",
+    "width": 256,
+    "height": 256,
+    "transparent": false
   }
 ]

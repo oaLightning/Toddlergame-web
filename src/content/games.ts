@@ -3,19 +3,19 @@ import { englishOrder, hebrewAlphabet } from './alphabet';
 
 export const playLessons: Lesson[] = [
   { id:'play-tic-tac-toe', theme:'play', locale:'he', title:'איקס עיגול', subtitle:'בוחרים דמויות ומשחקים בתורות', cover:'🌟', color:'#f2dfed', pages:[
-   { id:'three-in-a-row', kind:'tic-tac-toe', instruction:'שלוש דמויות בשורה!', speech:'בחרו דמויות. כל אחת בתורה מניחה דמות במשבצת ריקה. מי שמצליחה למלא שלוש משבצות בקו מנצחת.' },
+   { id:'three-in-a-row', kind:'tic-tac-toe', audioId:'play.tic-tac-toe.instructions', instruction:'שלוש דמויות בשורה!', speech:'בחרו דמויות. כל אחת בתורה מניחה דמות במשבצת ריקה. מי שמצליחה למלא שלוש משבצות בקו מנצחת.' },
   ] },
   { id:'play-four-in-a-row', theme:'play', locale:'he', title:'ארבע בשורה', subtitle:'בוחרים דמויות ומפילים אותן לטורים', cover:'🟣', color:'#dfd8f2', pages:[
-   { id:'four-in-a-row', kind:'four-in-a-row', instruction:'ארבע דמויות בשורה!', speech:'בחרו דמויות. בכל תור לחצו על טור כדי להפיל דמות. מי שמחברת ארבע דמויות בקו מנצחת.' },
+   { id:'four-in-a-row', kind:'four-in-a-row', audioId:'play.four-in-a-row.instructions', instruction:'ארבע דמויות בשורה!', speech:'בחרו דמויות. בכל תור לחצו על טור כדי להפיל דמות. מי שמחברת ארבע דמויות בקו מנצחת.' },
   ] },
-  { id: 'play-freeze', theme: 'play', locale: 'he', title: 'קסם הקרח של אלזה', subtitle: 'מקפיאות דברים שזזים, בלי שעון', cover: '❄️', color: '#d4e7ef', pages: [
-    { id: 'freeze-garden', kind: 'freeze', instruction: 'הקפיאי את כל הדברים בגן הקסום', speech: 'בואי נעשה קסם כמו אלזה! לחצי על הדברים שזזים והקפיאי אותם. אין צורך למהר.', audioId: 'play.freeze.instructions' },
+  { id: 'play-freeze', theme: 'play', locale: 'he', title: 'קסם הקרח של אלזה', subtitle: 'מקפיאות בועות ובונות ארמון קרח', cover: '❄️', color: '#d4e7ef', pages: [
+    { id: 'freeze-garden', kind: 'freeze', instruction: 'הקפיאי את הבועות ובני ארמון קרח', speech: 'בואי נבנה ארמון קרח עם אלזה! לחצי על הבועות או החליקי עליהן באצבע. כל בועה שתַּקְפִּיאִי תוסיף מגדל לארמון. אין צורך למהר.', audioId: 'play.freeze.instructions' },
   ] },
   { id: 'play-puzzle', theme: 'play', locale: 'he', title: 'פאזל', subtitle: 'דמויות אהובות, 20 עד 60 חלקים', cover: '🧩', color: '#ead6e9', pages: [
     { id: 'picture-puzzle', kind: 'puzzle', instruction: 'בואי נחבר את התמונה', speech: 'בחרי תמונה וכמה חלקים תרצי. גררי כל חלק צבעוני למקום שלו בתמונה. אם הוא לא מתאים, הוא יחזור למגש.', audioId: 'play.puzzle.instructions' },
   ] },
-  { id: 'play-keybash', theme: 'play', locale: 'he', title: 'מקלדת של הפתעות', subtitle: 'מקישות, נוגעות ומגלות קסמים', cover: '🫧', color: '#d8e9df', pages: [
-    { id: 'surprises', kind: 'keybash', instruction: 'כל מקש הוא הפתעה קטנה', speech: 'לחצי על משטח המשחק. עכשיו אפשר להקיש על המקלדת, או לגעת במסך, ולגלות הפתעות!', audioId: 'play.keybash.instructions' },
+  { id: 'play-keybash', theme: 'play', locale: 'he', title: 'מי בביצה?', subtitle: 'מקישות על הביצים ומגלות אפרוחים', cover: '🐣', color: '#d8e9df', pages: [
+    { id: 'surprises', kind: 'keybash', instruction: 'געי בביצים או הקישי על מקשים כדי לעזור לאפרוחים לבקוע', speech: 'מי מתחבא בביצים? געי בביצה כמה פעמים או הקישי על המקלדת. עזרי לכל האפרוחים לבקוע!', audioId: 'play.keybash.instructions' },
   ] },
 ];
 

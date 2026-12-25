@@ -252,13 +252,6 @@ function withWordPool(lesson: Lesson, page: Exercise): Exercise {
 export const lessons: Lesson[] = [...starterLessons, ...playLessons, ...typingLessons].map(lesson => ({
  ...lesson,
  pages: lesson.pages.flatMap((page): Exercise[] => {
-  if(page.kind==='trace' && page.target && page.strokes){
-   const cell={target:page.target,strokes:page.strokes};
-   return [page,{id:`${page.id}-practice`,kind:'trace-practice',target:page.target,
-    instruction:`כתבי ${page.target} חמש פעמים`,
-    speech:lesson.locale==='en'?`Trace the letter ${page.target} five times.`:'עקבי אחרי הצורה חמש פעמים. בכל פעם יהיו קצת פחות סימנים.',
-    traceCells:Array.from({length:5},()=>cell)}];
-  }
   if(page.kind==='build' && page.target && wordBuildingPrerequisites[lesson.id]){
    const word=page.target;
    const strokes=lesson.locale==='he'?heStrokes:englishStrokes;

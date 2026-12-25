@@ -4,6 +4,8 @@ import {assetUrl, sound} from '../audio';
 const characters = [
  {id:'bluey',name:'בלואי'}, {id:'bingo',name:'בינגו'}, {id:'elsa',name:'אלזה'},
  {id:'anna',name:'אנה'}, {id:'moana',name:'מואנה'}, {id:'rapunzel',name:'רפונזל'},
+ {id:'maui',name:'מאווי'}, {id:'pua',name:'פואה'}, {id:'heihei',name:'היי היי'},
+ {id:'shrek',name:'שרק'}, {id:'donkey',name:'חמור'},
 ];
 type Player = 0 | 1;
 
@@ -64,8 +66,8 @@ export default function LineGame({drop,onComplete,onRestart,effects}:{
 
  return <div className="tic-tac-toe">
   <div className="tic-pickers">{players.map((player,index)=><label key={index}>
-   {index===0?'ראשונה':'שנייה'}
-   <select value={player.id} disabled={playing} onChange={e=>{
+   {piece(index as Player)}
+   <select aria-label={index===0?'דמות לשחקנית הראשונה':'דמות לשחקנית השנייה'} value={player.id} disabled={playing} onChange={e=>{
     const choice=characters.find(character=>character.id===e.target.value);
     if(!choice)return;
     reset();setPlayers(current=>current.map((character,i)=>i===index?choice:character));

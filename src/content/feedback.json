@@ -1,18 +1,106 @@
 {
   "success": [
-    {"id":"feedback.success.he","text":"כל הכבוד! הצלחת!","lang":"he"},
-    {"id":"feedback.success.he.magic","text":"איזה קסם! הצלחת!","lang":"he"},
-    {"id":"feedback.success.he.hooray","text":"יש! עשית את זה!","lang":"he"},
-    {"id":"feedback.success.en","text":"Well done! You did it!","lang":"en"},
-    {"id":"feedback.success.en.hooray","text":"Hooray! You did it!","lang":"en"},
-    {"id":"feedback.success.en.wow","text":"Wow! Great job!","lang":"en"}
+    {
+      "id": "feedback.success.he",
+      "text": "כל הכבוד! הצלחת!",
+      "lang": "he"
+    },
+    {
+      "id": "feedback.success.he.magic",
+      "text": "איזה קסם! הצלחת!",
+      "lang": "he"
+    },
+    {
+      "id": "feedback.success.he.hooray",
+      "text": "יש! עשית את זה!",
+      "lang": "he"
+    },
+    {
+      "id": "feedback.success.en",
+      "text": "Well done! You did it!",
+      "lang": "en"
+    },
+    {
+      "id": "feedback.success.en.hooray",
+      "text": "Hooray! You did it!",
+      "lang": "en"
+    },
+    {
+      "id": "feedback.success.en.wow",
+      "text": "Wow! Great job!",
+      "lang": "en"
+    },
+    {
+      "id": "feedback.success.he.confetti",
+      "text": "פוף! גשם של קונפטי!",
+      "lang": "he"
+    },
+    {
+      "id": "feedback.success.he.penguin",
+      "text": "אפילו הפינגווין מוחא כפיים!",
+      "lang": "he"
+    },
+    {
+      "id": "feedback.success.he.potato",
+      "text": "הצלחת! תפוח האדמה רוקד!",
+      "lang": "he"
+    },
+    {
+      "id": "feedback.success.he.giggle",
+      "text": "הי הי! הצלחת!",
+      "lang": "he"
+    },
+    {
+      "id": "feedback.success.en.banana",
+      "text": "Amazing! The bananas are dancing!",
+      "lang": "en"
+    },
+    {
+      "id": "feedback.success.en.duck",
+      "text": "Quack, quack! You did it!",
+      "lang": "en"
+    },
+    {
+      "id": "feedback.success.he.chick",
+      "text": "כל הכבוד! אפילו האפרוח מצייץ!",
+      "lang": "he"
+    },
+    {
+      "id": "feedback.success.en.pop",
+      "text": "Pop, pop! You did it!",
+      "lang": "en"
+    }
   ],
   "retry": [
-    {"id":"feedback.retry.he","text":"בואי ננסה שוב, לאט לאט.","lang":"he"},
-    {"id":"feedback.retry.he.together","text":"ננסה שוב, ביחד.","lang":"he"},
-    {"id":"feedback.retry.he.look","text":"בואי נסתכל עוד פעם.","lang":"he"},
-    {"id":"feedback.retry.en","text":"Let’s try again, slowly.","lang":"en"},
-    {"id":"feedback.retry.en.together","text":"Let’s try again, together.","lang":"en"},
-    {"id":"feedback.retry.en.look","text":"Let’s take another look.","lang":"en"}
+    {
+      "id": "feedback.retry.he",
+      "text": "בואי ננסה שוב, לאט לאט.",
+      "lang": "he"
+    },
+    {
+      "id": "feedback.retry.he.together",
+      "text": "ננסה שוב, ביחד.",
+      "lang": "he"
+    },
+    {
+      "id": "feedback.retry.he.look",
+      "text": "בואי נסתכל עוד פעם.",
+      "lang": "he"
+    },
+    {
+      "id": "feedback.retry.en",
+      "text": "Let’s try again, slowly.",
+      "lang": "en"
+    },
+    {
+      "id": "feedback.retry.en.together",
+      "text": "Let’s try again, together.",
+      "lang": "en"
+    },
+    {
+      "id": "feedback.retry.en.look",
+      "text": "Let’s take another look.",
+      "lang": "en"
+    }
   ]
 }

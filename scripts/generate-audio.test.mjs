@@ -117,7 +117,7 @@ test('Gemini explicit blocks stop immediately; an empty transient response can r
 });
 test('feedback catalog contains bilingual variations without changing the original recording text',()=>{
  const catalog=collectCatalog([]);
- assert.equal(catalog.filter(c=>c.id.startsWith('feedback.success.')).length,6);
+ assert.equal(catalog.filter(c=>c.id.startsWith('feedback.success.')).length,14);
  assert.equal(catalog.filter(c=>c.id.startsWith('feedback.retry.')).length,6);
  assert.equal(catalog.find(c=>c.id==='feedback.success.he').text,'כל הכבוד! הצלחת!');
  assert.equal(catalog.find(c=>c.id==='feedback.retry.en').text,'Let’s try again, slowly.');

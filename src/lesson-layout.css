@@ -6,14 +6,6 @@
   overflow: hidden;
 }
 .in-lesson .topbar { display: none; }
-.in-lesson .audio-status-banner {
-  position: fixed;
-  inset: auto .5rem .5rem;
-  z-index: 8;
-  margin: 0 auto;
-  padding: 4px 10px;
-  font-size: .8rem;
-}
 .lesson-layout {
   width: 100%;
   height: 100%;
@@ -158,3 +150,6 @@
 .drop-board span { display: grid; place-items: center; min-height: 0; background: #fff9ff; border-radius: 35%; }
 .drop-board span.winning-cell { background: #c3ebd1; box-shadow: inset 0 0 0 2px #82b496; }
 .drop-board img { display: block; width: 100%; height: 100%; object-fit: contain; padding: 2px; pointer-events: none; }
+
+.tic-pickers label > img { width: 32px; height: 32px; object-fit: contain; border-radius: 7px; }
+.tic-pickers label { min-width: 0; }

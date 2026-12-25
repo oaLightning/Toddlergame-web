@@ -78,3 +78,11 @@ The initial catalog includes 56 Bluey entries and all eight specifically request
 | `unicorse` | Unicorse | bluey | [Page](https://www.bluey.tv/characters/unicorse/) | [Image](https://www.bluey.tv/wp-content/uploads/2023/09/UNEw.png) |
 | `wendy` | Wendy | bluey | [Page](https://www.bluey.tv/characters/wendy/) | [Image](https://www.bluey.tv/wp-content/uploads/2023/09/Wendy-fixed-1.png) |
 | `winton` | Winton | bluey | [Page](https://www.bluey.tv/characters/winton/) | [Image](https://www.bluey.tv/wp-content/uploads/2023/09/Winton-Fixed-1.png) |
+
+### Line game portraits
+
+- Maui. Cropped from [existing character artwork](https://impact.disney.com/app/uploads/2022/01/Moana-Educators-Guide.pdf). Artwork © Disney.
+- Heihei. Cropped from [existing character artwork](https://impact.disney.com/app/uploads/2022/01/Moana-Educators-Guide.pdf). Artwork © Disney.
+- Pua. Cropped from [existing character artwork](https://i.pinimg.com/originals/09/54/ce/0954ce2ea5462ea682a5726e26324ac8.png). Artwork © Disney.
+- Shrek. Cropped from [existing character artwork](https://www.vhv.rs/dpng/d/546-5464966_shrek-forever-after-hd-png-download.png). Artwork © DreamWorks Animation.
+- Donkey. Cropped from [existing character artwork](https://www.vhv.rs/dpng/d/331-3310246_donkey-shrek-transparent-background-hd-png-download.png). Artwork © DreamWorks Animation.

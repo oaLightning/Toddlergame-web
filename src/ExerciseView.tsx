@@ -37,7 +37,7 @@ export default function ExerciseView({page,lesson,onSuccess,onWrong,onRestart,na
  const [exampleOrder]=useState(()=>shuffled((page.examples??[]).map((_,index)=>index)));
  const font=(i=0)=>recognitionClass(`${lesson.id}/${page.id}`,i);
  if(page.kind==='tic-tac-toe'||page.kind==='four-in-a-row')return <LineGame drop={page.kind==='four-in-a-row'} onComplete={onSuccess} onRestart={onRestart} effects={effects}/>;
- if(page.traceCells)return <TraceRow cells={page.traceCells} practice={page.kind==='trace-practice'} rtl={lesson.theme==='hebrew'} onSuccess={onSuccess}/>;
+ if(page.traceCells)return <TraceRow cells={page.traceCells} rtl={lesson.theme==='hebrew'} onSuccess={onSuccess}/>;
  if(page.kind==='number-shape')return <NumberShapeGame target={page.target} letters={page.letters} onSuccess={onSuccess} onWrong={onWrong}/>;
  if(page.kind==='handwrite')return <>{page.count!==undefined&&<div className="objects">{Array.from({length:Math.min(20,page.count)},(_,i)=><span className="object" key={i}>{page.emoji??'🍎'}</span>)}</div>}<HandwriteNumber answer={answerFor(page)} onSuccess={onSuccess} onWrong={onWrong}/></>;
  if(page.kind==='paint')return <PaintGame target={page.target} onComplete={onSuccess} onRestart={onRestart} narration={narration} effects={effects}/>;
@@ -54,7 +54,7 @@ export default function ExerciseView({page,lesson,onSuccess,onWrong,onRestart,na
   const hero=<span className={`hero-letter ${font()}`}>{page.target}</span>;
   return <>{examples.length?hero:<button onClick={()=>onSuccess(false)} aria-label={page.target}>{hero}</button>}
    <div className="examples">{exampleOrder.map(i=>{const example=examples[i];return <button key={i} className="example" aria-pressed={found.includes(i)} onClick={()=>{
-    speak(example.word,lesson.locale,`${lesson.id}.${page.id}.example.${i}`,narration);
+    speak(example.word,lesson.locale,example.audioId??`${lesson.id}.${page.id}.example.${i}`,narration);
     if(found.includes(i))return;
     const next=[...found,i];setFound(next);
     if(next.length===examples.length)onSuccess(false);

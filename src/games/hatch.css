@@ -1,0 +1,60 @@
+.exercise-content .keybash-game {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.hatch-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: bold;
+  font-size: clamp(14px, 4cqw, 20px);
+}
+.hatch-toolbar button.quiet { min-height: 44px; padding: 5px 10px; }
+.exercise-content .keybash-game .hatch-field {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  border-radius: 22px;
+  overflow: hidden;
+  background: radial-gradient(circle at 16% 17%, #ffdf8e 0 6%, #fff7ce 6% 7%, transparent 7.2%),
+              linear-gradient(#bae5f8, #fff6e7 70%);
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  cursor: pointer;
+  container-type: size;
+}
+.hatch-field:focus-visible { outline: 3px solid #ad90c7; outline-offset: -3px; }
+.hatch-hills { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.hatch-rainbow {
+  position: absolute;
+  top: 5%;
+  width: 90%;
+  left: 5%;
+  height: 64%;
+  background: radial-gradient(ellipse at 50% 100%, transparent 53%, #b6abeb 54% 61%, #86d9d2 62% 69%, #ffe285 70% 77%, #fba4bb 78% 85%, transparent 86%);
+}
+.hatch-field .hatch-egg {
+  position: relative;
+  width: 33.333%;
+  height: 100%;
+  padding: 0;
+  touch-action: manipulation;
+}
+.hatch-egg:focus-visible { outline-offset: -5px; border-radius: 18px; }
+.hatch-egg svg { display: block; width: 100%; height: min(37cqw, 90cqh); position: absolute; left: 0; top: calc(65% - min(23cqw, 55cqh)); }
+@media (prefers-reduced-motion: no-preference) {
+  .hatch-egg svg { animation: hatch-hop .36s ease-out; transform-origin: center 80%; }
+  @keyframes hatch-hop {
+    30% { transform: translateY(-6%) rotate(-6deg); }
+    70% { transform: rotate(4deg); }
+  }
+}
+@container (aspect-ratio < 4/5) {
+  .hatch-egg svg { top: 57%; width: 106%; left: -3%; height: 39cqw; pointer-events: none; }
+  .hatch-egg:nth-last-child(2) svg { top: calc(57% - 24cqw); }
+}
