@@ -1,0 +1,25 @@
+.egg-match-game {
+  display:grid; grid-template-rows:auto minmax(0,1fr) auto; height:100%; width:min(100%,660px);
+  gap:5px; background:linear-gradient(#eff7ff,#fff5ea); border-radius:16px; padding:5px;
+}
+.egg-match-clue { display:flex; align-items:center; justify-content:center; gap:10px; min-height:49px; }
+.egg-match-clue svg { display:block; width:clamp(46px,16cqh,90px); }
+.egg-match-clue strong { display:block; font-size:clamp(15px,4.7cqw,22px); }
+.egg-match-clue span { font-size:.85em; color:#6a577a; }
+.egg-match-choices {
+  display:grid; grid-template: repeat(2,minmax(0,1fr))/repeat(2,minmax(0,1fr));
+  gap:5px; width:100%; min-height:0;
+}
+.egg-match-choices.six { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.egg-match-choices button {
+  display:grid; place-items:center; padding:3px; min-width:0; min-height:0;
+  border-radius:16px; border:2px solid transparent; background:#ffffffad;
+}
+.egg-match-choices button:disabled { opacity:1; }
+.egg-match-choices svg,.egg-match-guest { display:block; width:100%; height:100%; max-width:125px; min-height:0; object-fit:contain; }
+.egg-match-choices .egg-try-again { border-color:#b99dcc; }
+.egg-match-hint { margin:0; min-height:1.25em; font-size:.82rem; color:#705785; }
+@container (height < 270px) {
+  .egg-match-choices,.egg-match-choices.six { grid-template: minmax(0,1fr) / repeat(4,minmax(0,1fr)); }
+  .egg-match-choices.six { grid-template-columns:repeat(6,minmax(0,1fr)); }
+}

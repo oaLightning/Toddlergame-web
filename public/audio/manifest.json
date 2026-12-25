@@ -16783,6 +16783,16 @@
     "creditCost": 98,
     "creditCostEstimated": false
   },
+  "play-freeze.defend-castle": {
+    "text": "לחצי על הארמון כדי להתחיל. הקפיאי את כדורי השלג לפני שיגיעו לחברים. אפשר להפשיר חבר שקפא, ולהיעזר בארמון ובחברים שעוזרים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "9cca8d77e04701132c02c1adfa11de6f619892257728b03c7daecc6b0acb0775",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "play.puzzle.instructions": {
     "text": "בחרי תמונה וכמה חלקים תרצי. גררי כל חלק צבעוני למקום שלו בתמונה. אם הוא לא מתאים, הוא יחזור למגש.",
     "lang": "he",
@@ -16810,6 +16820,16 @@
     "generatedAt": "2026-12-25T17:22:12.230Z",
     "creditCost": 65,
     "creditCostEstimated": false
+  },
+  "play-keybash.match-eggs": {
+    "text": "הסתכלי על ביצת הדוגמה ומצאי ביצה מתאימה. לפעמים מחפשים צבע, לפעמים צורה, ולפעמים גם את הציור. מי מתחבא בפנים?",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "f8464d92f3885a570305bffb8336fccd52d0eb04fe42d6c5182f13c0a65de8e2",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "typing.he.find": {
     "text": "מצאי את האות הגדולה במקלדת ולחצי עליה. אפשר גם לגעת במקלדת שעל המסך.",

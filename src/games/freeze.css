@@ -103,3 +103,13 @@
   .exercise-content .freeze-game .freeze-stage {display:grid}
   .freeze-game .freeze-stage .freeze-object {position:static;transform:none}
 }
+.ice-gate {
+  position:absolute; inset:auto 0 5%; margin:auto; width:max-content; min-height:44px; z-index:6;
+  border-radius:12px; padding:4px 12px; background:#ecf5ff; color:#53417a; font-weight:bold;
+}
+.ice-guests {
+  position:absolute; inset:auto 6% calc(5% + 48px); z-index:5;
+  display:flex; align-items:center; justify-content:center; gap:4px;
+  padding:5px; border-radius:14px; background:#eff9fdea;
+  font-size:clamp(16px, 6cqw, 30px); pointer-events:none;
+}

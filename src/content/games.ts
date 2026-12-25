@@ -10,12 +10,18 @@ export const playLessons: Lesson[] = [
   ] },
   { id: 'play-freeze', theme: 'play', locale: 'he', title: 'קסם הקרח של אלזה', subtitle: 'מקפיאות בועות ובונות ארמון קרח', cover: '❄️', color: '#d4e7ef', pages: [
     { id: 'freeze-garden', kind: 'freeze', instruction: 'הקפיאי את הבועות ובני ארמון קרח', speech: 'בואי נבנה ארמון קרח עם אלזה! לחצי על הבועות או החליקי עליהן באצבע. כל בועה שתַּקְפִּיאִי תוסיף מגדל לארמון. אין צורך למהר.', audioId: 'play.freeze.instructions' },
+    { id: 'defend-castle', kind: 'castle-defense', instruction: 'שמרי על ארמון הקרח ועל החברים',
+      speech: 'לחצי על הארמון כדי להתחיל. הקפיאי את כדורי השלג לפני שיגיעו לחברים. אפשר להפשיר חבר שקפא, ולהיעזר בארמון ובחברים שעוזרים.',
+    },
   ] },
   { id: 'play-puzzle', theme: 'play', locale: 'he', title: 'פאזל', subtitle: 'דמויות אהובות, 20 עד 60 חלקים', cover: '🧩', color: '#ead6e9', pages: [
     { id: 'picture-puzzle', kind: 'puzzle', instruction: 'בואי נחבר את התמונה', speech: 'בחרי תמונה וכמה חלקים תרצי. גררי כל חלק צבעוני למקום שלו בתמונה. אם הוא לא מתאים, הוא יחזור למגש.', audioId: 'play.puzzle.instructions' },
   ] },
   { id: 'play-keybash', theme: 'play', locale: 'he', title: 'מי בביצה?', subtitle: 'מקישות על הביצים ומגלות אפרוחים', cover: '🐣', color: '#d8e9df', pages: [
     { id: 'surprises', kind: 'keybash', instruction: 'געי בביצים או הקישי על מקשים כדי לעזור לאפרוחים לבקוע', speech: 'מי מתחבא בביצים? געי בביצה כמה פעמים או הקישי על המקלדת. עזרי לכל האפרוחים לבקוע!', audioId: 'play.keybash.instructions' },
+    { id: 'match-eggs', kind: 'egg-match', instruction: 'מצאי את הביצה המתאימה',
+      speech: 'הסתכלי על ביצת הדוגמה ומצאי ביצה מתאימה. לפעמים מחפשים צבע, לפעמים צורה, ולפעמים גם את הציור. מי מתחבא בפנים?',
+    },
   ] },
 ];
 

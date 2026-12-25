@@ -1,3 +1,5 @@
+import CastleDefense from './games/CastleDefense';
+import EggMatchGame from './games/EggMatchGame';
 import { useState } from 'react';
 import type { Choice, Exercise, Lesson } from './types';
 import { answerFor, graphemes, numberChoices, plain, shuffled } from './learning';
@@ -41,6 +43,8 @@ export default function ExerciseView({page,lesson,onSuccess,onWrong,onRestart,na
  if(page.kind==='number-shape')return <NumberShapeGame target={page.target} letters={page.letters} onSuccess={onSuccess} onWrong={onWrong}/>;
  if(page.kind==='handwrite')return <>{page.count!==undefined&&<div className="objects">{Array.from({length:Math.min(20,page.count)},(_,i)=><span className="object" key={i}>{page.emoji??'🍎'}</span>)}</div>}<HandwriteNumber answer={answerFor(page)} onSuccess={onSuccess} onWrong={onWrong}/></>;
  if(page.kind==='paint')return <PaintGame target={page.target} onComplete={onSuccess} onRestart={onRestart} narration={narration} effects={effects}/>;
+ if(page.kind==='castle-defense')return <CastleDefense onComplete={onSuccess} onRestart={onRestart} effects={effects}/>;
+ if(page.kind==='egg-match')return <EggMatchGame onComplete={onSuccess} onRestart={onRestart} effects={effects}/>;
  if(page.kind==='freeze')return <FreezeGame onComplete={onSuccess} onRestart={onRestart} narration={narration} effects={effects}/>;
  if(page.kind==='puzzle')return <PuzzleGame onComplete={onSuccess} onRestart={onRestart} narration={narration} effects={effects}/>;
  if(page.kind==='keybash')return <KeyBashGame onComplete={onSuccess} onRestart={onRestart} narration={narration} effects={effects}/>;

@@ -22,6 +22,7 @@ export default function FreezeGame({ onComplete, onRestart, narration, effects }
   const motion = useRef(startPositions());
   const caught = useRef(new Set<number>());
   const [round,setRound] = useState(0);
+  const [gateOpen,setGateOpen] = useState(false);
   const [collection,setCollection] = useState<number[]>([]);
   const [beam,setBeam] = useState<{x:number;y:number}|null>(null);
   const objects = gardens[round % gardens.length];
@@ -96,6 +97,7 @@ export default function FreezeGame({ onComplete, onRestart, narration, effects }
     motion.current=startPositions();
     setCollection([]);
     setBeam(null);
+    setGateOpen(false);
     setRound(value=>value+1);
   }
 
@@ -126,7 +128,16 @@ export default function FreezeGame({ onComplete, onRestart, narration, effects }
           onClick={event=>{if(event.detail===0)freeze(i);}} aria-label={`הקפיאי ${name}`}>
           <span className="freeze-item-icon" aria-hidden="true">{icon}</span>
         </button>)}
-      {won&&<button className="primary freeze-replay" onClick={replay}>נשחק שוב ❄️</button>}
+      {won&&<>
+        <button className="primary freeze-replay" onClick={replay}>נשחק שוב ❄️</button>
+        <button className="ice-gate" aria-expanded={gateOpen} onClick={()=>{
+          setGateOpen(open=>!open);
+          if(effects)sound(true);
+        }}>{gateOpen?'סגרי את השער':'פתחי את הארמון 🚪'}</button>
+        {gateOpen&&<div className="ice-guests" aria-label="אוצרות הארמון">
+          {objects.map(([icon,name])=><span key={name} role="img" aria-label={name}>{icon}</span>)}
+        </div>}
+      </>}
     </div>
     <div className="ice-hint">{won?'✨ בנית ארמון קרח!': 'לחצי על הבועות או החליקי עליהן באצבע'}</div>
   </div>;
