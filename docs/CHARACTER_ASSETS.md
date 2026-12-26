@@ -86,3 +86,17 @@ The initial catalog includes 56 Bluey entries and all eight specifically request
 - Pua. Cropped from [existing character artwork](https://i.pinimg.com/originals/09/54/ce/0954ce2ea5462ea682a5726e26324ac8.png). Artwork © Disney.
 - Shrek. Cropped from [existing character artwork](https://www.vhv.rs/dpng/d/546-5464966_shrek-forever-after-hd-png-download.png). Artwork © DreamWorks Animation.
 - Donkey. Cropped from [existing character artwork](https://www.vhv.rs/dpng/d/331-3310246_donkey-shrek-transparent-background-hd-png-download.png). Artwork © DreamWorks Animation.
+
+## Castle defense portraits
+
+The game uses cropped WebP portraits from these film stills. The opponents rotate by wave, and Bluey, the Earth Giant and Dragon appear as helpers.
+
+| ID | Character | Rights holder | Source | Original image |
+| --- | --- | --- | --- | --- |
+| `kakamora` | Kakamora | Disney | [Page](https://princess.disney.com/watch/moana-2-kakamora-61eb6b85d5053deb74251fcd?_host=video.disney.com) | [Image](https://lumiere-a.akamaihd.net/v1/images/image_04f72857.jpeg) |
+| `duloc-guard` | Duloc guard | DreamWorks | [Page](https://clip.cafe/shrek-2001/indeed-knights-new-plan/) | [Image](https://clip.cafe/clipimg/indeed-knights-new-plan.jpg) |
+| `frozen-wolf` | Frozen wolf | Disney | [Page](https://listium.com/@DisneyLove/79449/characters-of-disneys-frozen/31/wolves) | [Image](https://images.listium.com/cdn-cgi/image/width%3D1200%2Cheight%3D630%2Cfit%3Dcover%2Cgravity%3Dauto%2Cformat%3Dauto/l/q2gbe1hmlkhi3ofxtp60.webp) |
+| `marshmallow` | Marshmallow | Disney | [Page](https://www.inverse.com/article/61116-frozen-2-post-credits-after-ending-spoilers-set-up-frozen-3-for-marshmallow) | [Image](https://imgix.bustle.com/inverse/2d/c2/48/ae/1f5c/44e4/93a5/85ae7229f7ac/marshmallow-in-frozen.jpeg) |
+| `farquaad` | Lord Farquaad | DreamWorks | [Page](https://parade.com/movies/will-lord-farquaad-return-for-shrek-5) | [Image](https://parade.com/.image/c_fill%2Cw_1200%2Ch_1200%2Cg_faces%3Acenter/MjEwMTcwNTA5MjE0NjIyOTU5/lord-farquaad-in-shrek.jpg) |
+| `earth-giant` | Earth Giant | Disney | [Page](https://www.sidefx.com/community/frozen-ii/) | [Image](https://media.sidefx.com/uploads/article/frozen-ii/giants2.jpg) |
+| `dragon` | Dragon | DreamWorks | [Page](https://www.aztecajalisco.com/tendenciayviral/la-dragona-shrek-es-una-princesa-hechizada-esto-dicen-las-teorias-en-redes) | [Image](https://tvazteca.brightspotcdn.com/dims4/default/a78b67e/2147483647/strip/true/crop/1751x1080%2B77%2B0/resize/1200x740%21/format/jpg/quality/90/?url=http%3A%2F%2Ftv-azteca-brightspot.s3.amazonaws.com%2F29%2F19%2F90ead9894fc3ab20505c05975036%2Fdragona-x-alcoronag.png) |
