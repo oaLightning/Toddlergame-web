@@ -85,7 +85,11 @@ export function speak(text: string, locale: string, id?: string, enabled = true)
 }
 /** Bundled media clips are independent of Web Audio and device speech support. */
 export function sound(success: boolean): void {
-  playbackSession(); const choices=success?['success','sparkle','bubble','boing']:['bump'];const available=choices.filter(key=>key!==previousEffect);const key=available[Math.floor(Math.random()*available.length)]??choices[0];previousEffect=key;
+  const choices=success?['success','sparkle','bubble','boing']:['bump'];const available=choices.filter(key=>key!==previousEffect);const key=available[Math.floor(Math.random()*available.length)]??choices[0];previousEffect=key;
+  playEffect(key);
+}
+export function playEffect(key:string): void {
+  playbackSession();
   try {
     const pool = effectPools[key] ??= Array.from({ length: 3 }, () => player(`audio/effects/${key}.wav`));
     const audio = pool[effectIndex++ % pool.length];

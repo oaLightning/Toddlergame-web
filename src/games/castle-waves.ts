@@ -7,9 +7,9 @@ export const opponents = [
   {id:'farquaad', name:'לורד פארקוואד', scene:'castle'},
 ] as const;
 export const powers = [
-  {id:'bubble', name:'בלואי מאטה עם בועות!', image:'bluey', symbol:'🫧'},
-  {id:'stone', name:'ענק האבן בונה מגן!', image:'earth-giant', symbol:'🪨'},
-  {id:'warm', name:'הדרקונית מפזרת את הקרח!', image:'dragon', symbol:'🔥'},
+  {id:'bubble', label:'בועות', name:'בלואי מאטה עם בועות!', image:'bluey', symbol:'🫧', effect:'castle-bubbles'},
+  {id:'stone', label:'מגן אבן', name:'ענק האבן בונה מגן!', image:'earth-giant', symbol:'🪨', effect:'castle-shield'},
+  {id:'warm', label:'נשיפת חום', name:'הדרקונית מפזרת את הקרח!', image:'dragon', symbol:'🔥', effect:'castle-warm'},
 ] as const;
 
 export const waves=Array.from({length:20},(_,level)=>({
@@ -34,10 +34,26 @@ export function waveCleared(state:WaveState,level:number) {
   return state.spawned===waves[level].count&&state.balls.length===0&&state.frozen.every(time=>time===0)&&state.powerShown===0;
 }
 
+export function canCastPower(state:WaveState,level:number) {
+  if(state.powerUsed||state.spawned===0||waveCleared(state,level))return false;
+  return waves[level].power===1||state.balls.length>0||state.frozen.some(time=>time>0);
+}
+
+export function castPower(state:WaveState,level:number):WaveState {
+  if(!canCastPower(state,level))return state;
+  const next={...state,powerUsed:true,powerShown:1.5};
+  switch(powers[waves[level].power].id){
+    case 'bubble': return {...next,slow:3.2};
+    case 'stone': return {...next,shield:3};
+    // Let the warming sweep cross the stage before clearing the ice.
+    case 'warm': return {...next,slow:.48};
+  }
+}
+
 export function advance(state:WaveState, level:number, dt:number, offset:number, reducedMotion:boolean):WaveState {
   const wave=waves[level];
-  let {spawned, untilNext, shield, powerUsed}=state;
-  let slow=Math.max(0,state.slow-dt), powerShown=Math.max(0,state.powerShown-dt);
+  let {spawned, untilNext, shield}=state;
+  const slow=Math.max(0,state.slow-dt), powerShown=Math.max(0,state.powerShown-dt);
   let frozen=state.frozen.map(value=>Math.max(0,value-dt));
   let balls:Opponent[]=[];
   for(const ball of state.balls){
@@ -55,20 +71,10 @@ export function advance(state:WaveState, level:number, dt:number, offset:number,
     balls.push({id:spawned,lane,y:0,portrait});
     spawned++;
     untilNext=wave.gap;
-    if(!powerUsed&&spawned>=Math.ceil(wave.count/2)){
-      powerUsed=true;
-      powerShown=1.5;
-      if(wave.power===0)slow=3.2;
-      if(wave.power===1)shield=3;
-      if(wave.power===2){
-        // Let the warming sweep cross the stage before clearing the snow.
-        slow=.48;
-      }
-    }
   }
   if(wave.power===2&&state.powerShown>1.05&&powerShown<=1.05){
     balls=[];
     frozen=guests.map(()=>0);
   }
-  return {...state,balls,spawned,untilNext,frozen,shield,slow,powerUsed,powerShown};
+  return {...state,balls,spawned,untilNext,frozen,shield,slow,powerShown};
 }

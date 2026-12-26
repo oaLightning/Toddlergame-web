@@ -6,6 +6,12 @@
   display:flex; justify-content:space-between; align-items:center; gap:6px;
   min-height:34px; font-weight:650; font-size:clamp(12px,4cqw,17px);
 }
+.castle-parent-controls { display:flex; align-items:center; gap:3px; margin-inline-start:auto; flex:none; }
+.castle-parent-controls select,.castle-parent-controls button {
+  font:inherit; font-size:.82rem; color:#645873; min-height:38px; min-width:40px;
+  background:#f5f1f8; border:1px solid #ded4e8; border-radius:10px; padding:2px 5px;
+}
+.castle-parent-controls .castle-pause { font-size:1rem; }
 .castle-opponent { display:flex; align-items:center; gap:6px; }
 .castle-opponent img,.castle-power-caption img {
   width:30px; height:30px; object-fit:cover; border-radius:50%; border:2px solid white;
@@ -40,8 +46,22 @@
 }
 .castle-dwellers span { display:block; font-size:clamp(21px,9cqh,34px); min-height:31px; }
 .castle-dwellers span[data-frozen=true] { background:#ade2f4; border-radius:14px; }
-.castle-keep { display:flex; justify-content:center; align-items:center; gap:5px; font-size:clamp(22px,10cqh,38px); }
+.castle-keep { display:flex; justify-content:center; align-items:center; gap:5px; font-size:clamp(22px,10cqh,38px); min-height:44px; }
 .castle-keep img { width:30px; height:30px; border-radius:45%; object-fit:contain; }
+.castle-keep .castle-helper {
+  display:flex; align-items:center; gap:5px; min-height:44px; padding:2px 8px;
+  font-weight:700; font-size:clamp(12px,4cqw,16px); color:#483b78;
+  background:#fbf4d8; border:2px solid #fff; border-radius:16px;
+  box-shadow:0 2px 6px #6858a060;
+}
+.castle-helper:disabled { opacity:.55; }
+.castle-paused {
+  position:absolute; inset:0; z-index:5; display:grid; place-items:center;
+  border-radius:inherit; background:#3e306444; pointer-events:none;
+  font-size:clamp(18px,6cqw,28px); font-weight:700;
+}
+.castle-paused span { background:white; color:#493a6b; padding:10px 22px; border-radius:20px; }
+.castle-stage[data-paused=true] :is(.castle-spark,.castle-power-sweep,.castle-power-sweep span) { animation-play-state:paused; }
 .castle-start { z-index:4; position:absolute; top:36%; inset-inline:0; margin:auto; width:max-content; min-height:44px; }
 .castle-wave-break { position:absolute; top:35%; inset-inline:0; font-size:clamp(24px,10cqh,46px); pointer-events:none; }
 .castle-power { position:absolute; inset:0; z-index:3; overflow:hidden; border-radius:inherit; pointer-events:none; }
