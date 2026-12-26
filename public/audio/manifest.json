@@ -16783,12 +16783,12 @@
     "creditCost": 98,
     "creditCostEstimated": false
   },
-  "play-freeze.defend-castle": {
-    "text": "לחצי על הארמון כדי להתחיל. הקפיאי את כדורי השלג לפני שיגיעו לחברים. אפשר להפשיר חבר שקפא, ולהיעזר בארמון ובחברים שעוזרים.",
+  "play.castle-defense.instructions": {
+    "text": "לחצי על מתחילות, ואז געי במי שמתקרב לארמון כדי להקפיא אותו. בלואי והחברים יבואו לעזור. כשגל אחד נגמר, מגיע גל חדש.",
     "lang": "he",
     "status": "pending",
     "src": null,
-    "fingerprint": "9cca8d77e04701132c02c1adfa11de6f619892257728b03c7daecc6b0acb0775",
+    "fingerprint": "8f0c40c6ffaa3170d69c025f32671bb05160b5cdf55b0503af3d17871631f554",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -16805,20 +16805,6 @@
     "fingerprint": "e391485a3a00d48adce97852fc9320aad51304692dd53711b936168f5857d8ee",
     "generatedAt": "2026-11-16T03:23:52.350Z",
     "creditCost": 78,
-    "creditCostEstimated": false
-  },
-  "play.keybash.instructions": {
-    "text": "מי מתחבא בביצים? געי בביצה כמה פעמים או הקישי על המקלדת. עזרי לכל האפרוחים לבקוע!",
-    "lang": "he",
-    "status": "ready",
-    "src": "audio/play.keybash.instructions.elevenlabs.mp3",
-    "engine": "elevenlabs",
-    "model": "eleven_v4",
-    "voice": "cgSgspJ2msm6clMCkdW9",
-    "voiceName": "Jessica",
-    "fingerprint": "b680e430411051eebcc8d0a25e64d6151d4e8d1ace1177eedb82345988b90270",
-    "generatedAt": "2026-12-25T17:22:12.230Z",
-    "creditCost": 65,
     "creditCostEstimated": false
   },
   "play-keybash.match-eggs": {
