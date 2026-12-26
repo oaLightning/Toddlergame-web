@@ -104,12 +104,19 @@
   .freeze-game .freeze-stage .freeze-object {position:static;transform:none}
 }
 .ice-gate {
-  position:absolute; inset:auto 0 5%; margin:auto; width:max-content; min-height:44px; z-index:6;
-  border-radius:12px; padding:4px 12px; background:#ecf5ff; color:#53417a; font-weight:bold;
+  position:absolute; inset:auto 0 14%; margin:auto; width:clamp(29px,12cqh,60px); aspect-ratio:.68; z-index:3;
+  border:3px solid #e3f9ff; border-radius:50% 50% 2px 2px; background:#6949a5;
+  box-shadow:0 0 14px #f3e2ff; perspective:130px; pointer-events:none;
 }
+.ice-gate span {display:block;height:100%;background:#9ddcf3;border-radius:inherit;transform-origin:left;transform:rotateY(-80deg)}
 .ice-guests {
-  position:absolute; inset:auto 6% calc(5% + 48px); z-index:5;
+  position:absolute; inset:auto 6% 4%; z-index:5;
   display:flex; align-items:center; justify-content:center; gap:4px;
   padding:5px; border-radius:14px; background:#eff9fdea;
   font-size:clamp(16px, 6cqw, 30px); pointer-events:none;
 }
+@media(prefers-reduced-motion:no-preference){
+  .ice-gate span {animation:ice-gate-open .6s .15s ease-out both}
+  .ice-guests {animation:ice-grow .45s .56s ease-out both}
+}
+@keyframes ice-gate-open {from{transform:rotateY(0)} to{transform:rotateY(-80deg)}}

@@ -23,3 +23,4 @@
   .egg-match-choices,.egg-match-choices.six { grid-template: minmax(0,1fr) / repeat(4,minmax(0,1fr)); }
   .egg-match-choices.six { grid-template-columns:repeat(6,minmax(0,1fr)); }
 }
+.egg-match-choices.three { grid-template: minmax(0,1fr) / repeat(3,minmax(0,1fr)); }
