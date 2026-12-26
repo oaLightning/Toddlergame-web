@@ -16784,11 +16784,11 @@
     "creditCostEstimated": false
   },
   "play.castle-defense.instructions": {
-    "text": "לחצי על מתחילות, ואז געי במי שמתקרב לארמון כדי להקפיא אותו. בלואי והחברים יבואו לעזור. כשגל אחד נגמר, מגיע גל חדש.",
+    "text": "לחצי על מתחילות. געי במי שמתקרב לארמון כדי להקפיא אותו. כשהחברה ליד הארמון מוכנה, לחצי עליה כדי להפעיל את הכוח שלה. בכל גל אפשר להשתמש בכוח פעם אחת.",
     "lang": "he",
     "status": "pending",
     "src": null,
-    "fingerprint": "8f0c40c6ffaa3170d69c025f32671bb05160b5cdf55b0503af3d17871631f554",
+    "fingerprint": "4cc0022f9928c23683c47b0e6cc9e43e6664a255cf4494a2ac91496e559090cd",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -16807,7 +16807,7 @@
     "creditCost": 78,
     "creditCostEstimated": false
   },
-  "play-keybash.match-eggs": {
+  "play.egg-match.instructions": {
     "text": "הסתכלי על ביצת הדוגמה ומצאי ביצה מתאימה. לפעמים מחפשים צבע, לפעמים צורה, ולפעמים גם את הציור. מי מתחבא בפנים?",
     "lang": "he",
     "status": "pending",
