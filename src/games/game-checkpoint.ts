@@ -1,6 +1,5 @@
 export const gameCheckpoints={
   eggMatch:'toddlergame.egg-match.level',
-  castleDefense:'toddlergame.castle-defense.level',
 };
 
 export function readCheckpoint(key:string, levels:number) {

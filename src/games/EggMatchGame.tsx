@@ -1,5 +1,5 @@
 import {useEffect,useId,useRef,useState} from 'react';
-import {assetUrl,sound} from '../audio';
+import {assetUrl,playEffect,sound} from '../audio';
 import {shuffled} from '../learning';
 import {eggColors,eggMatches,eggPatterns,eggShapes,makeEggLevels,eggLevelCount} from './egg-match';
 import type {Egg} from './egg-match';
@@ -84,8 +84,8 @@ export default function EggMatchGame({onComplete,onRestart,effects}:{
     setOpened(index);
     const finished=level===rounds.length-1;
     saveCheckpoint(checkpoint,finished?0:level+1);
+    if(effects)playEffect('egg-hatch');
     if(finished){setWon(true);onComplete();return;}
-    if(effects)sound(true);
     timer.current=window.setTimeout(()=>{setLevel(level+1);setOpened(null);},1400);
   }
 
