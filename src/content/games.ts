@@ -13,14 +13,14 @@ export const playLessons: Lesson[] = [
   ] },
   { id: 'play-castle-defense', theme: 'play', locale: 'he', title: 'מגינות על הארמון', subtitle: 'מקפיאות את מי שמתקרב. החברים באים לעזור!', cover: '🏰', color: '#dddaf2', pages: [
     { id: 'defend-castle', kind: 'castle-defense', instruction: 'שמרי על ארמון הקרח ועל החברים',
-      audioId: 'play.castle-defense.instructions', speech: 'לחצי על מתחילות, ואז געי במי שמתקרב לארמון כדי להקפיא אותו. בלואי והחברים יבואו לעזור. כשגל אחד נגמר, מגיע גל חדש.',
+      audioId: 'play.castle-defense.instructions', speech: 'לחצי על מתחילות. געי במי שמתקרב לארמון כדי להקפיא אותו. כשהחברה ליד הארמון מוכנה, לחצי עליה כדי להפעיל את הכוח שלה. בכל גל אפשר להשתמש בכוח פעם אחת.',
     },
   ] },
   { id: 'play-puzzle', theme: 'play', locale: 'he', title: 'פאזל', subtitle: 'דמויות אהובות, 20 עד 60 חלקים', cover: '🧩', color: '#ead6e9', pages: [
     { id: 'picture-puzzle', kind: 'puzzle', instruction: 'בואי נחבר את התמונה', speech: 'בחרי תמונה וכמה חלקים תרצי. גררי כל חלק צבעוני למקום שלו בתמונה. אם הוא לא מתאים, הוא יחזור למגש.', audioId: 'play.puzzle.instructions' },
   ] },
   { id: 'play-keybash', theme: 'play', locale: 'he', title: 'מי בביצה?', subtitle: 'מתאימות ביצים לפי צבע, צורה וציור', cover: '🐣', color: '#d8e9df', pages: [
-    { id: 'match-eggs', kind: 'egg-match', instruction: 'מצאי את הביצה המתאימה',
+    { id: 'match-eggs', kind: 'egg-match', audioId: 'play.egg-match.instructions', instruction: 'מצאי את הביצה המתאימה',
       speech: 'הסתכלי על ביצת הדוגמה ומצאי ביצה מתאימה. לפעמים מחפשים צבע, לפעמים צורה, ולפעמים גם את הציור. מי מתחבא בפנים?',
     },
   ] },
