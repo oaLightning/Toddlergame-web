@@ -16786,12 +16786,13 @@
   "play.castle-defense.instructions": {
     "text": "לחצי על מתחילות. געי במי שמתקרב לארמון כדי להקפיא אותו. כשהחברה ליד הארמון מוכנה, לחצי עליה כדי להפעיל את הכוח שלה. בכל גל אפשר להשתמש בכוח פעם אחת.",
     "lang": "he",
-    "status": "pending",
-    "src": null,
+    "status": "ready",
+    "src": "audio/play.castle-defense.instructions.wav",
     "fingerprint": "4cc0022f9928c23683c47b0e6cc9e43e6664a255cf4494a2ac91496e559090cd",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
-    "voice": "Kore"
+    "voice": "Kore",
+    "generatedAt": "2026-12-26T05:33:00.773Z"
   },
   "play.puzzle.instructions": {
     "text": "בחרי תמונה וכמה חלקים תרצי. גררי כל חלק צבעוני למקום שלו בתמונה. אם הוא לא מתאים, הוא יחזור למגש.",
@@ -16810,12 +16811,13 @@
   "play.egg-match.instructions": {
     "text": "הסתכלי על ביצת הדוגמה ומצאי ביצה מתאימה. לפעמים מחפשים צבע, לפעמים צורה, ולפעמים גם את הציור. מי מתחבא בפנים?",
     "lang": "he",
-    "status": "pending",
-    "src": null,
+    "status": "ready",
+    "src": "audio/play.egg-match.instructions.wav",
     "fingerprint": "f8464d92f3885a570305bffb8336fccd52d0eb04fe42d6c5182f13c0a65de8e2",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
-    "voice": "Kore"
+    "voice": "Kore",
+    "generatedAt": "2026-12-26T05:33:19.142Z"
   },
   "typing.he.find": {
     "text": "מצאי את האות הגדולה במקלדת ולחצי עליה. אפשר גם לגעת במקלדת שעל המסך.",
