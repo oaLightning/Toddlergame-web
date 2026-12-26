@@ -826,5 +826,89 @@
     "width": 256,
     "height": 256,
     "transparent": false
+  },
+  {
+    "id": "kakamora",
+    "name": "Kakamora",
+    "downloadUrl": "https://lumiere-a.akamaihd.net/v1/images/image_04f72857.jpeg",
+    "sourceUrl": "https://princess.disney.com/watch/moana-2-kakamora-61eb6b85d5053deb74251fcd?_host=video.disney.com",
+    "group": "defense-opponents",
+    "attribution": "Character artwork © Disney. Cropped film still.",
+    "src": "./characters/kakamora.webp",
+    "width": 144,
+    "height": 144,
+    "transparent": false
+  },
+  {
+    "id": "duloc-guard",
+    "name": "Duloc guard",
+    "downloadUrl": "https://clip.cafe/clipimg/indeed-knights-new-plan.jpg",
+    "sourceUrl": "https://clip.cafe/shrek-2001/indeed-knights-new-plan/",
+    "group": "defense-opponents",
+    "attribution": "Character artwork © DreamWorks. Cropped film still.",
+    "src": "./characters/duloc-guard.webp",
+    "width": 144,
+    "height": 144,
+    "transparent": false
+  },
+  {
+    "id": "frozen-wolf",
+    "name": "Frozen wolf",
+    "downloadUrl": "https://images.listium.com/cdn-cgi/image/width%3D1200%2Cheight%3D630%2Cfit%3Dcover%2Cgravity%3Dauto%2Cformat%3Dauto/l/q2gbe1hmlkhi3ofxtp60.webp",
+    "sourceUrl": "https://listium.com/@DisneyLove/79449/characters-of-disneys-frozen/31/wolves",
+    "group": "defense-opponents",
+    "attribution": "Character artwork © Disney. Cropped film still.",
+    "src": "./characters/frozen-wolf.webp",
+    "width": 144,
+    "height": 144,
+    "transparent": false
+  },
+  {
+    "id": "marshmallow",
+    "name": "Marshmallow",
+    "downloadUrl": "https://imgix.bustle.com/inverse/2d/c2/48/ae/1f5c/44e4/93a5/85ae7229f7ac/marshmallow-in-frozen.jpeg",
+    "sourceUrl": "https://www.inverse.com/article/61116-frozen-2-post-credits-after-ending-spoilers-set-up-frozen-3-for-marshmallow",
+    "group": "defense-opponents",
+    "attribution": "Character artwork © Disney. Cropped film still.",
+    "src": "./characters/marshmallow.webp",
+    "width": 144,
+    "height": 144,
+    "transparent": false
+  },
+  {
+    "id": "farquaad",
+    "name": "Lord Farquaad",
+    "downloadUrl": "https://parade.com/.image/c_fill%2Cw_1200%2Ch_1200%2Cg_faces%3Acenter/MjEwMTcwNTA5MjE0NjIyOTU5/lord-farquaad-in-shrek.jpg",
+    "sourceUrl": "https://parade.com/movies/will-lord-farquaad-return-for-shrek-5",
+    "group": "defense-opponents",
+    "attribution": "Character artwork © DreamWorks. Cropped film still.",
+    "src": "./characters/farquaad.webp",
+    "width": 144,
+    "height": 144,
+    "transparent": false
+  },
+  {
+    "id": "earth-giant",
+    "name": "Earth Giant",
+    "downloadUrl": "https://media.sidefx.com/uploads/article/frozen-ii/giants2.jpg",
+    "sourceUrl": "https://www.sidefx.com/community/frozen-ii/",
+    "group": "defense-helpers",
+    "attribution": "Character artwork © Disney. Cropped film still.",
+    "src": "./characters/earth-giant.webp",
+    "width": 144,
+    "height": 144,
+    "transparent": false
+  },
+  {
+    "id": "dragon",
+    "name": "Dragon",
+    "downloadUrl": "https://tvazteca.brightspotcdn.com/dims4/default/a78b67e/2147483647/strip/true/crop/1751x1080%2B77%2B0/resize/1200x740%21/format/jpg/quality/90/?url=http%3A%2F%2Ftv-azteca-brightspot.s3.amazonaws.com%2F29%2F19%2F90ead9894fc3ab20505c05975036%2Fdragona-x-alcoronag.png",
+    "sourceUrl": "https://www.aztecajalisco.com/tendenciayviral/la-dragona-shrek-es-una-princesa-hechizada-esto-dicen-las-teorias-en-redes",
+    "group": "defense-helpers",
+    "attribution": "Character artwork © DreamWorks. Cropped film still.",
+    "src": "./characters/dragon.webp",
+    "width": 144,
+    "height": 144,
+    "transparent": false
   }
 ]

@@ -20,12 +20,17 @@ export const eggPatterns = [
 ];
 
 export type Egg = {color:number;shape:number;pattern:number;angle:number};
-export type Rule = 'color' | 'shape' | 'combo' | 'rotate';
+export type Rule = 'color' | 'shape' | 'pattern' | 'combo' | 'colorShape' | 'rotate' | 'rotateShape' | 'all';
 export type Round = {rule:Rule;target:Egg;choices:Egg[]};
-export const rules:Rule[]=['color','shape','combo','rotate'];
+export const rules:Rule[]=['color','shape','pattern','combo','colorShape','rotate','rotateShape','all'];
 
 const shapes=eggColors.flatMap((_,color)=>eggShapes.flatMap((_,shape)=>eggPatterns.map((_,pattern)=>({color,shape,pattern,angle:0}))));
-const features = {color:['color'],shape:['shape'],combo:['color','pattern'],rotate:['pattern']} as const;
+const features = {
+  color:['color'], shape:['shape'], pattern:['pattern'], combo:['color','pattern'],
+  colorShape:['color','shape'], rotate:['pattern'], rotateShape:['shape','pattern'],
+  all:['color','shape','pattern'],
+} as const;
+
 export function eggMatches(candidate:Egg, target:Egg, rule:Rule) {
   return features[rule].every(key=>candidate[key]===target[key]);
 }
@@ -43,25 +48,33 @@ function shuffle<T>(items:readonly T[], random:()=>number) {
   return result;
 }
 
-export function makeEggRound(rule:Rule,random=Math.random):Round {
-  const seed=sample(shapes,random);
-  const easy=rule==='color'||rule==='shape';
-  const target=easy?{...seed,pattern:-1}:seed;
-  const candidates=easy?shapes.filter(candidate=>candidate.pattern===0).map(candidate=>({...candidate,pattern:-1})):shapes;
-  const matching=candidates.filter(candidate=>eggMatches(candidate,target,rule));
-  const answer=sample(matching,random);
-  const other=candidates.filter(candidate=>!eggMatches(candidate,target,rule));
-  let distractors:Egg[];
-  if(rule==='combo'){
-    // A child must check both clues. Each clue alone has a tempting match.
-    const sameColor=sample(other.filter(egg=>egg.color===target.color),random);
-    const samePattern=sample(other.filter(egg=>egg.pattern===target.pattern),random);
-    distractors=[sameColor,samePattern,...shuffle(other.filter(egg=>egg!==sameColor&&egg!==samePattern),random).slice(0,3)];
-  }else if(rule==='rotate'){
-    distractors=shuffle(other,random).slice(0,5);
-  }else{
-    distractors=shuffle(other,random).slice(0,3);
-  }
-  const choices=shuffle([answer,...distractors],random);
-  return {rule,target,choices:choices.map(egg=>rule==='rotate'?{...egg,angle:sample([90,180,270],random)}:egg)};
+export function makeEggRound(rule:Rule,random=Math.random,size=rules.indexOf(rule)<3?4:6,previous?:Egg):Round {
+  const keys=features[rule];
+  const seeds=previous?shapes.filter(egg=>!eggMatches(egg,previous,rule)):shapes;
+  const target=sample(seeds,random);
+  const plain=rule==='color'||rule==='shape'||rule==='colorShape';
+  const rotated=rule==='rotate'||rule==='rotateShape'||rule==='all';
+  const candidates=plain?shapes.filter(egg=>egg.pattern===0):shapes;
+  // Aim for one distractor per clue that comes close but misses that clue.
+  const almost=keys.length>1?keys.map(key=>sample(candidates.filter(egg=>
+    keys.every(feature=>feature===key?egg[feature]!==target[feature]:egg[feature]===target[feature])),random)):[];
+  const other=candidates.filter(egg=>!almost.includes(egg)&&!eggMatches(egg,target,rule));
+  const answer=sample(candidates.filter(egg=>eggMatches(egg,target,rule)),random);
+  const choices=shuffle([answer,...almost,...shuffle(other,random).slice(0,size-almost.length-1)],random);
+  const display=(egg:Egg,angle:number)=>({...egg,pattern:plain?-1:egg.pattern,angle});
+  return {rule,target:display(target,0),choices:choices.map(egg=>display(egg,rotated?sample([90,180,270],random):0))};
 }
+
+export function makeEggLevels(random=Math.random):Round[]{
+  const levels:Round[]=[];
+  for(const rule of rules){
+    for(let difficulty=0;difficulty<3;difficulty++){
+      const previous=levels.at(-1);
+      const size=rules.indexOf(rule)<3?(difficulty===0?3:4):6;
+      levels.push(makeEggRound(rule,random,size,previous?.rule===rule?previous.target:undefined));
+    }
+  }
+  return levels;
+}
+
+export const eggLevelCount=rules.length*3;

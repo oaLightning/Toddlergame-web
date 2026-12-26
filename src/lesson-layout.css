@@ -88,7 +88,7 @@
 .exercise-content .paint-paper { width: min(100%, 495px, 83cqh); margin: auto; }
 .exercise-content .paint-bottom,.exercise-content .paint-finish { margin-top: 4px; }
 .exercise-content .play-footer,.exercise-content .freeze-progress,.exercise-content .freeze-miss { margin: 3px 0; min-height: 0; }
-.exercise-content :is(.freeze-stage,.keybash-stage) { height: max(150px, calc(100cqh - 108px)); min-height: 0; aspect-ratio: auto; }
+.exercise-content .freeze-stage { height: max(150px, calc(100cqh - 108px)); min-height: 0; aspect-ratio: auto; }
 .exercise-content :is(.typing-sequence,.typing-prompt,.typing-hint,.typing-notice) { margin: 4px 0; }
 .exercise-content .typing-target { height: clamp(46px, 15cqh, 80px); width: clamp(44px, 15cqh, 80px); font-size: clamp(24px, 8cqh, 44px); }
 

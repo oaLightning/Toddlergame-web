@@ -11,7 +11,6 @@ import HandwriteNumber from './games/HandwriteNumber';
 import NumberShapeGame from './games/NumberShapeGame';
 import FreezeGame from './games/FreezeGame';
 import PuzzleGame from './games/PuzzleGame';
-import KeyBashGame from './games/KeyBashGame';
 import TypingGame from './games/TypingGame';
 import { recognitionClass } from './recognition';
 export default function ExerciseView({page,lesson,onSuccess,onWrong,onRestart,narration,effects}: {page:Exercise;lesson:Lesson;onSuccess:(playPraise?:boolean)=>void;onWrong:()=>void;onRestart:()=>void;narration:boolean;effects:boolean}) {
@@ -43,11 +42,10 @@ export default function ExerciseView({page,lesson,onSuccess,onWrong,onRestart,na
  if(page.kind==='number-shape')return <NumberShapeGame target={page.target} letters={page.letters} onSuccess={onSuccess} onWrong={onWrong}/>;
  if(page.kind==='handwrite')return <>{page.count!==undefined&&<div className="objects">{Array.from({length:Math.min(20,page.count)},(_,i)=><span className="object" key={i}>{page.emoji??'🍎'}</span>)}</div>}<HandwriteNumber answer={answerFor(page)} onSuccess={onSuccess} onWrong={onWrong}/></>;
  if(page.kind==='paint')return <PaintGame target={page.target} onComplete={onSuccess} onRestart={onRestart} narration={narration} effects={effects}/>;
- if(page.kind==='castle-defense')return <CastleDefense onComplete={onSuccess} onRestart={onRestart} effects={effects}/>;
+ if(page.kind==='castle-defense')return <CastleDefense onComplete={onSuccess} effects={effects}/>;
  if(page.kind==='egg-match')return <EggMatchGame onComplete={onSuccess} onRestart={onRestart} effects={effects}/>;
  if(page.kind==='freeze')return <FreezeGame onComplete={onSuccess} onRestart={onRestart} narration={narration} effects={effects}/>;
  if(page.kind==='puzzle')return <PuzzleGame onComplete={onSuccess} onRestart={onRestart} narration={narration} effects={effects}/>;
- if(page.kind==='keybash')return <KeyBashGame onComplete={onSuccess} onRestart={onRestart} narration={narration} effects={effects}/>;
  if(page.kind==='typing')return <TypingGame mode={page.typingMode??'find'} locale={page.keyboardLocale??lesson.locale} targets={page.targets} sequences={page.sequences} onComplete={onSuccess} onRestart={onRestart} narration={narration} effects={effects}/>;
  const answer=answerFor(page); const choose=(correct:boolean)=>correct?onSuccess():onWrong();
  const objects=(count:number,clickable=false)=><div className="objects">{Array.from({length:Math.max(0,Math.min(count,20))},(_,i)=><button key={i} className={`object ${selected.includes(String(i))?'counted':''}`} aria-label={`${page.emoji??'פריט'} ${i+1}`} onClick={()=>{if(!clickable)return;setSelected(v=>v.includes(String(i))?v:[...v,String(i)]);speak(String(selected.includes(String(i))?selected.indexOf(String(i))+1:selected.length+1),'he',undefined,narration);}}>{page.emoji??'🍎'}{clickable&&selected.includes(String(i))&&<small>{selected.indexOf(String(i))+1}</small>}</button>)}</div>;

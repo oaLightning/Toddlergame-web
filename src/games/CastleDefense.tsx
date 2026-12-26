@@ -1,55 +1,25 @@
 import {useEffect, useRef, useState} from 'react';
 import {assetUrl, sound} from '../audio';
+import {advance,emptyWave,guests,opponents,powers,waveCleared,waves} from './castle-waves';
+import {gameCheckpoints,readCheckpoint,saveCheckpoint} from './game-checkpoint';
 import './castle-defense.css';
 
-const waves = [
-  {count:4, pace:11, gap:1.8, helper:'בועות של בלואי', icon:'🫧'},
-  {count:5, pace:16, gap:1.5, helper:'מגן של ענק האבן', icon:'🪨'},
-  {count:7, pace:21, gap:1.2, helper:'חום של הדרקונית', icon:'🐉'},
-];
+const checkpoint=gameCheckpoints.castleDefense;
+const portrait=(id:string)=>assetUrl(`characters/${id}.webp`);
 
-type Snowball = {id:number; lane:number; y:number};
-type Wave = {
-  balls:Snowball[]; spawned:number; untilNext:number; frozen:number[];
-  shield:number; slow:number; gateUsed:boolean; helperUsed:boolean;
-};
-
-const emptyWave = ():Wave => ({
-  balls:[], spawned:0, untilNext:.4, frozen:[], shield:0, slow:0, gateUsed:false, helperUsed:false,
-});
-
-function advance(state:Wave, level:number, dt:number, offset:number, reducedMotion:boolean):Wave {
-  const wave=waves[level];
-  let {spawned, untilNext, shield}=state;
-  const frozen=[...state.frozen];
-  const balls:Snowball[]=[];
-  for(const ball of state.balls){
-    const y=ball.y+dt*wave.pace*(state.slow>0?.38:1)*(reducedMotion?.7:1);
-    if(y<91){balls.push({...ball,y});continue;}
-    if(shield>0)shield--;
-    else if(!frozen.includes(ball.lane))frozen.push(ball.lane);
-  }
-
-  untilNext-=dt;
-  if(untilNext<=0&&spawned<wave.count){
-    const lane=(offset+spawned*2+Math.floor(spawned/3))%3;
-    balls.push({id:spawned,lane,y:0});
-    spawned++;
-    untilNext=wave.gap;
-  }
-  return {...state,balls,spawned,untilNext,frozen,shield,slow:Math.max(0,state.slow-dt)};
-}
-
-export default function CastleDefense({onComplete,onRestart,effects}:{
-  onComplete:()=>void; onRestart?:()=>void; effects:boolean;
+export default function CastleDefense({onComplete,effects}:{
+  onComplete:()=>void; effects:boolean;
 }){
-  const [level,setLevel]=useState(0);
+  const [level,setLevel]=useState(()=>readCheckpoint(checkpoint,waves.length));
   const [state,setState]=useState(emptyWave);
   const [started,setStarted]=useState(false);
-  const [offset,setOffset]=useState(()=>Math.floor(Math.random()*3));
+  const [offset,setOffset]=useState(()=>Math.floor(Math.random()*5));
+  const [spark,setSpark]=useState<{id:number; x:number; y:number}|null>(null);
   const announced=useRef(false);
   const wave=waves[level];
-  const cleared=started&&state.spawned===wave.count&&state.balls.length===0&&state.frozen.length===0;
+  const power=powers[wave.power];
+  const opponent=opponents[wave.baseOpponent];
+  const cleared=started&&waveCleared(state,level);
   const won=cleared&&level===waves.length-1;
 
   useEffect(()=>{
@@ -67,71 +37,68 @@ export default function CastleDefense({onComplete,onRestart,effects}:{
   },[started,cleared,level,offset]);
 
   useEffect(()=>{
+    if(!cleared||won)return;
+    saveCheckpoint(checkpoint,level+1);
+    const timer=window.setTimeout(()=>{
+      setOffset(Math.floor(Math.random()*5));
+      setState(emptyWave());
+      setSpark(null);
+      setLevel(level+1);
+    },1350);
+    return ()=>window.clearTimeout(timer);
+  },[cleared,level,won]);
+
+  useEffect(()=>{
     if(!won||announced.current)return;
     announced.current=true;
+    saveCheckpoint(checkpoint,0);
     onComplete();
   },[won,onComplete]);
 
-  function playSound(){if(effects)sound(true);}
-  function castle(){
-    if(started&&!cleared){
-      if(state.gateUsed)return;
-      setState(previous=>({...previous,gateUsed:true,shield:previous.shield+1}));
-    }else{
-      if(won){onRestart?.();announced.current=false;setLevel(0);}
-      else if(cleared)setLevel(level+1);
-      setOffset(Math.floor(Math.random()*3));
-      setState(emptyWave());
-      setStarted(true);
-    }
-    playSound();
-  }
-
-  function help(){
-    if(!started||cleared||state.helperUsed)return;
-    setState(previous=>{
-      const next={...previous,helperUsed:true};
-      if(level===0)return {...next,slow:4};
-      if(level===1)return {...next,shield:previous.shield+3};
-      return {...next,balls:[],frozen:[]};
-    });
-    playSound();
-  }
-
-  function pop(id:number){
+  function freeze(id:number){
+    const ball=state.balls.find(ball=>ball.id===id);
+    if(!ball)return;
+    setSpark({id,x:(ball.lane+.5)*100/wave.lanes,y:ball.y});
     setState(previous=>({...previous,balls:previous.balls.filter(ball=>ball.id!==id)}));
-    playSound();
+    if(effects)sound(true);
   }
 
-  function uncover(lane:number){
-    setState(previous=>({...previous,frozen:previous.frozen.filter(value=>value!==lane)}));
-    playSound();
-  }
-
-  const gateLabel=won?'שוב מהתחלה':cleared?'גל הבא':started?'מגן הארמון':'מתחילות!';
-  const message=won?'הכוכבים חזרו הביתה!':cleared?'הארמון מוגן!':state.frozen.length?'געי בכוכב הקפוא להפשיר אותו':'גל '+(level+1)+' מתוך '+waves.length;
-  const shield=state.shield>0||state.slow>0;
+  const message=won?'כל החברים בטוחים!':cleared?'הארמון מוגן!':`גל ${level+1} מתוך ${waves.length}`;
   return <div className="castle-defense">
     <div className="castle-toolbar">
       <span role="status">{message}</span>
-      <button className="castle-helper" onClick={help} disabled={!started||cleared||state.helperUsed||(level===2&&state.balls.length+state.frozen.length===0)} aria-label={wave.helper} title={wave.helper}>
-        {level===0?<img src={assetUrl('characters/bluey.webp')} alt=""/>:wave.icon}
-        <span>{wave.helper}</span>
-      </button>
+      <span className="castle-opponent"><img src={portrait(opponent.id)} alt=""/>{opponent.name}</span>
     </div>
-    <div className="castle-stage" data-level={level+1} data-shield={shield} aria-label="הגנה על ארמון הקרח">
-      <div className="castle-lanes">
-        {state.balls.map(ball=><button key={ball.id} className="castle-ball" aria-label="הקפיאי כדור שלג"
-          onClick={()=>pop(ball.id)} style={{left:`${(ball.lane+.5)*100/3}%`,top:`${ball.y}%`}}>❄️</button>)}
+    <div className="castle-stage" data-level={level+1} data-scene={opponent.scene} data-shield={state.shield>0} aria-label="הגנה על ארמון הקרח">
+      <div className="castle-lanes" style={{backgroundSize:`${100/wave.lanes}% 100%`}}>
+        {spark&&<span key={spark.id} className="castle-spark" aria-hidden="true"
+          style={{left:`${spark.x}%`,top:`${spark.y}%`}}>❄️</span>}
+        {state.balls.map(ball=>{
+          const visitor=opponents[ball.portrait];
+          return <button key={ball.id} className="castle-ball" aria-label={`הקפיאי: ${visitor.name}`}
+            onClick={()=>freeze(ball.id)} style={{left:`${(ball.lane+.5)*100/wave.lanes}%`,top:`${ball.y}%`}}>
+            <img src={portrait(visitor.id)} alt="" draggable={false}/>
+            {state.slow>0&&wave.power===0&&<span className="castle-bubble-ring" aria-hidden="true">🫧</span>}
+          </button>;
+        })}
       </div>
-      <div className="castle-dwellers">{['🦋','🌟','🐧'].map((star,lane)=>
-        <button key={lane} disabled={!state.frozen.includes(lane)} onClick={()=>uncover(lane)}
-          aria-label={state.frozen.includes(lane)?`הפשירי את חבר ${lane+1}`:`חבר מוגן ${lane+1}`}>
-          {state.frozen.includes(lane)?'🧊':star}
-        </button>)}</div>
-      <button className="castle-gate" onClick={castle} disabled={started&&!cleared&&state.gateUsed} aria-label={gateLabel}>
-        <span aria-hidden="true">🏰</span><span>{gateLabel}</span>
-      </button>
+      <div className="castle-dwellers" style={{gridTemplateColumns:`repeat(${wave.lanes},minmax(0,1fr))`}}>
+        {guests.slice(0,wave.lanes).map((guest,lane)=>
+          <span key={lane} data-frozen={state.frozen[lane]>0} aria-label={state.frozen[lane]>0?'חבר מפשיר':'חבר מוגן'}>
+            {state.frozen[lane]>0?'🧊':guest}
+          </span>)}
+      </div>
+      <div className="castle-keep">
+        <img src={portrait('elsa')} alt="אלזה"/><span aria-hidden="true">🏰</span>
+      </div>
+      {state.powerShown>0&&<div className={`castle-power power-${power.id}`}>
+        <div className="castle-power-caption" role="status"><img src={portrait(power.image)} alt=""/>{power.name}</div>
+        <div className="castle-power-sweep" aria-hidden="true">
+          {Array.from({length:5},(_,index)=><span key={index} style={{animationDelay:`${index*.065}s`}}>{power.symbol}</span>)}
+        </div>
+      </div>}
+      {!started&&<button className="primary castle-start" onClick={()=>setStarted(true)}>{level?'ממשיכות!':'מתחילות!'}</button>}
+      {cleared&&<div className="castle-wave-break" aria-hidden="true">{won?'✨ 🏆 ✨':'❄️ ✦ ❄️'}</div>}
     </div>
   </div>;
 }

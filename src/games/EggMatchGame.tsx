@@ -1,20 +1,34 @@
 import {useEffect,useId,useRef,useState} from 'react';
 import {assetUrl,sound} from '../audio';
 import {shuffled} from '../learning';
-import {eggColors,eggMatches,eggPatterns,eggShapes,makeEggRound,rules} from './egg-match';
+import {eggColors,eggMatches,eggPatterns,eggShapes,makeEggLevels,eggLevelCount} from './egg-match';
 import type {Egg} from './egg-match';
+import {gameCheckpoints,readCheckpoint,saveCheckpoint} from './game-checkpoint';
 import './egg-match.css';
 
 const clues={
   color:'אותו צבע',
   shape:'אותה צורה',
+  pattern:'אותו ציור',
   combo:'אותו צבע ואותו ציור',
+  colorShape:'אותו צבע ואותה צורה',
   rotate:'אותו ציור, גם אם הוא מסובב',
+  rotateShape:'אותה צורה ואותו ציור מסובב',
+  all:'אותו צבע, צורה וציור',
 };
 const characters=[
   ['bluey','בלואי'],['bingo','בינגו'],['elsa','אלזה'],['olaf','אולף'],
   ['moana','מואנה'],['pua','פואה'],['heihei','היי היי'],['donkey','חמור'],
+  ['shrek','שרק'],['maui','מאווי'],['ariel','אריאל'],['rapunzel','רפונזל'],
+  ['muffin','מאפין'],['socks','סוקס'],['anna','אנה'],['sven','סוון'],
 ];
+
+const checkpoint=gameCheckpoints.eggMatch;
+function dealGuests(){
+  const first=shuffled(characters);
+  const next=shuffled(characters.filter(guest=>guest!==first.at(-1)));
+  return [...first,...next].slice(0,eggLevelCount);
+}
 
 function name(egg:Egg){
   const pattern=eggPatterns[egg.pattern]?.name;
@@ -38,9 +52,9 @@ function EggDrawing({egg,plain=false}:{egg:Egg;plain?:boolean}){
 export default function EggMatchGame({onComplete,onRestart,effects}:{
   onComplete:()=>void; onRestart?:()=>void; effects:boolean;
 }){
-  const [rounds,setRounds]=useState(()=>rules.map(rule=>makeEggRound(rule)));
-  const [guests,setGuests]=useState(()=>shuffled(characters).slice(0,rules.length));
-  const [level,setLevel]=useState(0);
+  const [rounds,setRounds]=useState(makeEggLevels);
+  const [guests,setGuests]=useState(dealGuests);
+  const [level,setLevel]=useState(()=>readCheckpoint(checkpoint,eggLevelCount));
   const [opened,setOpened]=useState<number|null>(null);
   const [wrong,setWrong]=useState<number|null>(null);
   const [won,setWon]=useState(false);
@@ -53,8 +67,9 @@ export default function EggMatchGame({onComplete,onRestart,effects}:{
   function restart(){
     onRestart?.();
     window.clearTimeout(timer.current);
-    setRounds(rules.map(rule=>makeEggRound(rule)));
-    setGuests(shuffled(characters).slice(0,rules.length));
+    setRounds(makeEggLevels());
+    setGuests(dealGuests());
+    saveCheckpoint(checkpoint,0);
     setLevel(0);setOpened(null);setWrong(null);setWon(false);
   }
 
@@ -67,7 +82,9 @@ export default function EggMatchGame({onComplete,onRestart,effects}:{
     }
     setWrong(null);
     setOpened(index);
-    if(level===rounds.length-1){setWon(true);onComplete();return;}
+    const finished=level===rounds.length-1;
+    saveCheckpoint(checkpoint,finished?0:level+1);
+    if(finished){setWon(true);onComplete();return;}
     if(effects)sound(true);
     timer.current=window.setTimeout(()=>{setLevel(level+1);setOpened(null);},1400);
   }
@@ -79,7 +96,7 @@ export default function EggMatchGame({onComplete,onRestart,effects}:{
         <span>{level+1} מתוך {rounds.length}</span></div>
       {won&&<button className="quiet" onClick={restart}>ביצים חדשות ↻</button>}
     </div>
-    <div className={`egg-match-choices ${round.choices.length===6?'six':''}`} aria-label="ביצים לבחירה">
+    <div className={`egg-match-choices ${round.choices.length===6?'six':round.choices.length===3?'three':''}`} aria-label="ביצים לבחירה">
       {round.choices.map((egg,i)=><button key={`${level}-${i}`} onClick={()=>guess(i)}
         className={wrong===i?'egg-try-again':''} disabled={opened!==null}
         aria-label={opened===i?guest[1]:name(egg)}>
