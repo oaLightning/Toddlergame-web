@@ -3,8 +3,8 @@ export type Theme = 'hebrew' | 'english' | 'numbers' | 'play';
 export interface Choice { id: string; label: string; emoji?: string; image?: string; correct?: boolean }
 export interface WordExample { audioId?: string; word: string; highlight: string; emoji?: string; image?: string }
 export type ExerciseKind = 'introduce' | 'trace' | 'find' | 'match' | 'color' | 'select' | 'paint' | 'count' | 'arithmetic' | 'keypad' | 'build' | 'freeze' | 'puzzle' | 'typing' | 'handwrite' | 'number-shape' | 'trace-word' | 'tic-tac-toe' | 'four-in-a-row' | 'castle-defense' | 'egg-match' | 'logic';
-export type LogicMode = 'pattern' | 'odd' | 'matrix';
-export interface RoundSpeech { id: string; text: string }
+export type LogicMode = 'pattern' | 'odd' | 'matrix' | 'transform' | 'order';
+export interface RoundSpeech { id?: string; text: string }
 export interface Exercise {
   id: string;
   kind: ExerciseKind;
