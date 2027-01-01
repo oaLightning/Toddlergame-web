@@ -27,7 +27,7 @@ try {
       assert(!pageIds.has(p.id), `Duplicate page ID: ${label}`); pageIds.add(p.id);
       assert(kinds.has(p.kind), `Unsupported kind: ${label}`);
       assert(p.instruction?.trim(), `Missing instruction: ${label}`);
-      if (p.kind === 'logic') assert(['pattern', 'odd', 'matrix'].includes(p.logicMode), `Invalid logic activity: ${label}`);
+      if (p.kind === 'logic') assert(['pattern', 'odd', 'matrix', 'transform', 'order'].includes(p.logicMode), `Invalid logic activity: ${label}`);
       if (p.kind === 'trace') {
         assert(p.target && p.strokes?.length, `Missing explicit trace strokes: ${label}`);
         for (const stroke of p.strokes) assert(/^M[\d .,-]+/i.test(stroke) && !/NaN|undefined/.test(stroke), `Invalid trace path: ${label}`);
