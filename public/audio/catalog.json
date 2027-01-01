@@ -110,6 +110,101 @@
     "lang": "he"
   },
   {
+    "id": "play.egg-match.clue.color",
+    "text": "בחרי ביצה בצבע של ביצת הדוגמה.",
+    "lang": "he"
+  },
+  {
+    "id": "play.egg-match.clue.shape",
+    "text": "בחרי ביצה בצורה של ביצת הדוגמה.",
+    "lang": "he"
+  },
+  {
+    "id": "play.egg-match.clue.pattern",
+    "text": "בחרי ביצה שיש עליה אותו ציור כמו בביצת הדוגמה.",
+    "lang": "he"
+  },
+  {
+    "id": "play.egg-match.clue.combo",
+    "text": "בחרי ביצה שיש לה גם אותו צבע וגם אותו ציור.",
+    "lang": "he"
+  },
+  {
+    "id": "play.egg-match.clue.colorShape",
+    "text": "בחרי ביצה שיש לה גם אותו צבע וגם אותה צורה.",
+    "lang": "he"
+  },
+  {
+    "id": "play.egg-match.clue.rotate",
+    "text": "בחרי ביצה עם אותו ציור, אפילו אם הציור מסובב לצד אחר.",
+    "lang": "he"
+  },
+  {
+    "id": "play.egg-match.clue.rotateShape",
+    "text": "חפשי אותה צורה של ביצה ואת אותו ציור. הציור יכול להיות מסובב.",
+    "lang": "he"
+  },
+  {
+    "id": "play.egg-match.clue.all",
+    "text": "בחרי ביצה עם אותו צבע, אותה צורה ואותו ציור. הציור יכול להיות מסובב.",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.pattern-color",
+    "text": "הסתכלי על סדר הצבעים. איזה צבע יבוא עכשיו?",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.pattern-figure",
+    "text": "הסתכלי על סדר הציורים. איזה ציור יבוא עכשיו?",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.pattern-both",
+    "text": "הסתכלי על סדר הצבעים והציורים. מה מתאים בסוף?",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.pattern-two",
+    "text": "לצבעים יש סדר משלהם, ולציורים יש סדר משלהם. איזה צבע ואיזה ציור יבואו עכשיו?",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.odd-color",
+    "text": "אחד מהכרטיסים בצבע שונה. לחצי עליו.",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.odd-figure",
+    "text": "באחד הכרטיסים יש ציור אחר. לחצי עליו.",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.odd-dots",
+    "text": "חפשי את הכרטיס שיש בו מספר אחר של נקודות.",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.odd-secret",
+    "text": "הסתכלי על הצבעים, הציורים והנקודות. כרטיס אחד יוצא דופן. איזה כרטיס זה?",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.matrix-basic",
+    "text": "הסתכלי על הצבעים בשורות ועל הציורים בטורים. איזה כרטיס משלים את המשבצת הריקה?",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.matrix-swap",
+    "text": "חפשי את הציור שחוזר באותה שורה ואת הצבע שחוזר באותו טור.",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.matrix-dots",
+    "text": "השלימי את הצבע והציור, ואז חפשי את מספר הנקודות שחסר בשורה ובטור.",
+    "lang": "he"
+  },
+  {
     "id": "number.he.0",
     "text": "אפס",
     "lang": "he"
@@ -6247,6 +6342,21 @@
   {
     "id": "play.egg-match.instructions",
     "text": "הסתכלי על ביצת הדוגמה ומצאי ביצה מתאימה. לפעמים מחפשים צבע, לפעמים צורה, ולפעמים גם את הציור. מי מתחבא בפנים?",
+    "lang": "he"
+  },
+  {
+    "id": "play-logic-pattern.patterns",
+    "text": "איזה כרטיס בא עכשיו?",
+    "lang": "he"
+  },
+  {
+    "id": "play-logic-odd.odd-one-out",
+    "text": "מצאי את הכרטיס השונה",
+    "lang": "he"
+  },
+  {
+    "id": "play-logic-matrix.missing-tile",
+    "text": "מה מתאים במשבצת הריקה?",
     "lang": "he"
   },
   {
