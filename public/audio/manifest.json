@@ -406,6 +406,26 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "play.logic.clue.pattern-gap": {
+    "text": "הסתכלי על שני הצדדים של המשבצת הריקה. איזה צבע ואיזה ציור ממשיכים את הרצף?",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "dae069247cdf7a97debc17bdcb62cdfad2be6121b5fb4aede4b5e760a1ec0913",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.pattern-gap-dots": {
+    "text": "לצבעים, לציורים ולנקודות יש סדר. איזה כרטיס חסר באמצע?",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "08b9946488d71506f0d338267922b5569eb55c789ba8706f95ddfbf06a1a1f58",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "play.logic.clue.odd-color": {
     "text": "אחד מהכרטיסים בצבע שונה. לחצי עליו.",
     "lang": "he",
@@ -446,6 +466,36 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
+  "play.logic.clue.odd-pair-color": {
+    "text": "ברוב הזוגות שני הכרטיסים באותו צבע. מצאי את הזוג שהצבעים שלו שונים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "f30904ce6e87601fa0514f9358a83bb1407343b29be4165e27ef937315d6d0ea",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.odd-pair-figure": {
+    "text": "ברוב הזוגות מופיע אותו ציור פעמיים. מצאי את הזוג עם שני ציורים שונים.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "8cb1db5d910717c3fee42f6e96d604748581f8719c2a4f3dd7447dc0e9323318",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.odd-pair-two": {
+    "text": "ברוב הזוגות יש אותו צבע ואותו מספר נקודות. איזה זוג לא מתאים לכלל?",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "e2eeef3549786fc01e86822a2b75d0ba7e634ffb8940c77f6c333d67b0c6ada4",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "play.logic.clue.matrix-basic": {
     "text": "הסתכלי על הצבעים בשורות ועל הציורים בטורים. איזה כרטיס משלים את המשבצת הריקה?",
     "lang": "he",
@@ -472,6 +522,86 @@
     "status": "pending",
     "src": null,
     "fingerprint": "749730b3f02695eaf75246919c11ce7faaf3df13125833ae5cdeb9fe2817f239",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.matrix-cycle-color": {
+    "text": "בכל שורה ובכל טור כל צבע מופיע פעם אחת. השלימי גם את הציור של הטור.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "130b5d6540788141cf7db573a0fb9202b78728b2e216fd777dd30394804b5887",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.matrix-cycle-two": {
+    "text": "בכל שורה ובכל טור מופיעים שלושה צבעים ושלושה ציורים שונים. איזה שילוב חסר?",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "dbf735884ca43a733ecbed358ee1dc83c834d2e89cc6ea8749698691db01c47d",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.matrix-cycle-dots": {
+    "text": "חפשי איזה צבע ואיזה ציור חסרים בשורה ובטור. ספרי את הנקודות שחוזרות בטור.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "8fda70933bba46a6f83f55d644d1c520df8141a5bd02bb22737743885bf1a484",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.transform-color": {
+    "text": "זאת מכונת קסמים. הסתכלי איך הצבע השתנה למעלה. עשי אותו שינוי למטה.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "194e758bd7a92c82eeecca3c6f71066cec6c13d477635730d162cfe77fe38c0e",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.transform-figure": {
+    "text": "הסתכלי איך הציור השתנה למעלה. איזה כרטיס מתאים אם המכונה עושה אותו קסם למטה?",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "abad8c0f1ef9129f3d5233b2f424657a4b178002f817877767afa550d7860d4f",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.transform-dots": {
+    "text": "המכונה שינתה את מספר הנקודות למעלה ושמרה על הצבע והציור. מה ייצא למטה?",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "a7d2d23af0fa879cf14d5c332cebd2ac98e83fe8410c7affd5c252243fb6d34f",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.transform-rule": {
+    "text": "הסתכלי על שני הכרטיסים למעלה. מה השתנה ומה נשאר אותו דבר? עשי אותו שינוי למטה.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "0863ad1131fb1dcb5c4726b0b9a8e530b9660c78935aa99ceab149503f8726e3",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.transform-two": {
+    "text": "המכונה משנה שני דברים ומשאירה דבר אחד כמו שהיה. הסתכלי בדוגמה ובחרי מה ייצא למטה.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "ead99ac59bf3f2eb51986e6766368d041cd40e65c4096cedaf74165c56adaa9a",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -17010,21 +17140,21 @@
     "generatedAt": "2026-12-26T05:33:19.142Z"
   },
   "play-logic-pattern.patterns": {
-    "text": "איזה כרטיס בא עכשיו?",
+    "text": "השלימי את רצף הכרטיסים",
     "lang": "he",
     "status": "pending",
     "src": null,
-    "fingerprint": "2c2ff3e24f25862fbd61235eeead551d98ee4d8679e54ef87207d648c78b0e6b",
+    "fingerprint": "cee44324122b500d2a976d36e35e62455ce6775af4fb8c092ba405a5b398863d",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
   },
   "play-logic-odd.odd-one-out": {
-    "text": "מצאי את הכרטיס השונה",
+    "text": "מה שונה מהשאר?",
     "lang": "he",
     "status": "pending",
     "src": null,
-    "fingerprint": "478029208d0fe2596a8451ed44aae7ab50ae260156553ca481c0965f9396a854",
+    "fingerprint": "f8a340a8c567894b811789b0d16201366bf2142ceec0af44e23cd7c54315c444",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
@@ -17035,6 +17165,26 @@
     "status": "pending",
     "src": null,
     "fingerprint": "3a8c13c15ca845686ff89d645fc94b675cf0b92ae3c727eb766b18399cb6256a",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play-logic-transform.magic-machine": {
+    "text": "מה ייצא ממכונת הקסמים?",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "8d8261af75fc1a2b26bbed5e9f2622d439202915f6aee6a7811abaa5445e7734",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play-logic-order.seating": {
+    "text": "איך החברים צריכים לשבת?",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "26585d1183acadaf1d993ac53b998ecf2ea184df5c213717abd51dc33cfe076a",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
