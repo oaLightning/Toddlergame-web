@@ -24,6 +24,15 @@ export const playLessons: Lesson[] = [
       speech: 'הסתכלי על ביצת הדוגמה ומצאי ביצה מתאימה. לפעמים מחפשים צבע, לפעמים צורה, ולפעמים גם את הציור. מי מתחבא בפנים?',
     },
   ] },
+  { id: 'play-logic-pattern', theme: 'play', locale: 'he', title: 'מה בא אחר כך?', subtitle: 'מגלות את הדפוס ומשלימות את הרצף', cover: '🔮', color: '#f5dcf0', pages: [
+    { id: 'patterns', kind: 'logic', logicMode: 'pattern', instruction: 'איזה כרטיס בא עכשיו?' },
+  ] },
+  { id: 'play-logic-odd', theme: 'play', locale: 'he', title: 'מי יוצא דופן?', subtitle: 'מוצאות את הכרטיס ששונה מהשאר', cover: '🦄', color: '#d6ebdc', pages: [
+    { id: 'odd-one-out', kind: 'logic', logicMode: 'odd', instruction: 'מצאי את הכרטיס השונה' },
+  ] },
+  { id: 'play-logic-matrix', theme: 'play', locale: 'he', title: 'מה חסר במשבצת?', subtitle: 'בודקות את השורה ואת הטור', cover: '🟪', color: '#dddff8', pages: [
+    { id: 'missing-tile', kind: 'logic', logicMode: 'matrix', instruction: 'מה מתאים במשבצת הריקה?' },
+  ] },
 ];
 
 export const typingLessons: Lesson[] = [

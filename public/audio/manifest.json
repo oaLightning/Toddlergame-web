@@ -286,6 +286,196 @@
     "voice": "Kore",
     "generatedAt": "2026-11-15T14:21:45.361Z"
   },
+  "play.egg-match.clue.color": {
+    "text": "בחרי ביצה בצבע של ביצת הדוגמה.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "7dc8e3915fac076ba0ba853ce612db9f271f5a4712825f51144306ecd54710e4",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.egg-match.clue.shape": {
+    "text": "בחרי ביצה בצורה של ביצת הדוגמה.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "a8734e19a8d0769331f2b8ae043045e0813a2b56b139aeaa0681f7e7d9fe02fa",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.egg-match.clue.pattern": {
+    "text": "בחרי ביצה שיש עליה אותו ציור כמו בביצת הדוגמה.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "ae8dff46a02fe37f6b6765ab05583fbae3386a2c86401e953e017b265af89a71",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.egg-match.clue.combo": {
+    "text": "בחרי ביצה שיש לה גם אותו צבע וגם אותו ציור.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "b050eb879f13a5e8a16ff02c29cfb38edaa53276c8f3184da3362cda4997d69c",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.egg-match.clue.colorShape": {
+    "text": "בחרי ביצה שיש לה גם אותו צבע וגם אותה צורה.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "a25af17a9b04fbba326398f5e835d83e74ed960ed1abeaf8e024aa9b81259efe",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.egg-match.clue.rotate": {
+    "text": "בחרי ביצה עם אותו ציור, אפילו אם הציור מסובב לצד אחר.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "977a43d73ebac36fe47d4275a12b41b3017d9b8675c9bf3293fc7acfe071cb9e",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.egg-match.clue.rotateShape": {
+    "text": "חפשי אותה צורה של ביצה ואת אותו ציור. הציור יכול להיות מסובב.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "1693010c574e3a227d218490268aebf8ca9a99f4a7a93a96a75529212c969b7a",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.egg-match.clue.all": {
+    "text": "בחרי ביצה עם אותו צבע, אותה צורה ואותו ציור. הציור יכול להיות מסובב.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "6ba83d192d86b2ceb926c9938359346019154409d43c63ff11fe4ba0d898e17b",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.pattern-color": {
+    "text": "הסתכלי על סדר הצבעים. איזה צבע יבוא עכשיו?",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "aa9cc78a772ffb5864c2b60ebf23da7c3aec81587a595c47fde039ef41c7b9b4",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.pattern-figure": {
+    "text": "הסתכלי על סדר הציורים. איזה ציור יבוא עכשיו?",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "ca4bc3aac46ca0fd5d7670754476fa47ea912dd543977c12f3e4409798aa22cc",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.pattern-both": {
+    "text": "הסתכלי על סדר הצבעים והציורים. מה מתאים בסוף?",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "83919a1b5ddcdd12934c0adcbc8110594e48b475bed7e6667c57e42ad1d705e2",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.pattern-two": {
+    "text": "לצבעים יש סדר משלהם, ולציורים יש סדר משלהם. איזה צבע ואיזה ציור יבואו עכשיו?",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "639f90c18c7379f9e0c32cc011f9710ee2fb91a84a94d53614d65c8996121e58",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.odd-color": {
+    "text": "אחד מהכרטיסים בצבע שונה. לחצי עליו.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "e80888aaff67fa4dcb93399ba843ddd4b156cd9e45eee8de792c31fa77d4a980",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.odd-figure": {
+    "text": "באחד הכרטיסים יש ציור אחר. לחצי עליו.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "02ffe9a6e9b8242ca62e932bb9de6f5fad43e72e1b920db4fbac9d4d5281f36a",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.odd-dots": {
+    "text": "חפשי את הכרטיס שיש בו מספר אחר של נקודות.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "202a09c668efffdcae65064dc98683e71b9eea9494f01bc10473a6c3aab0e966",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.odd-secret": {
+    "text": "הסתכלי על הצבעים, הציורים והנקודות. כרטיס אחד יוצא דופן. איזה כרטיס זה?",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "8f4e87a9bf3c04b2d4902252066faf538cedc8c22e6ba97a2ffe01aaefa92921",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.matrix-basic": {
+    "text": "הסתכלי על הצבעים בשורות ועל הציורים בטורים. איזה כרטיס משלים את המשבצת הריקה?",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "d4ed26ff24032db43a49accb91054745574ac0bf38e9e0bf4aac124aaad8ec60",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.matrix-swap": {
+    "text": "חפשי את הציור שחוזר באותה שורה ואת הצבע שחוזר באותו טור.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "2cf0d496221fee800d7da873664aebcd192736aa4b3c8c05ea9a1c5991f62cfc",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play.logic.clue.matrix-dots": {
+    "text": "השלימי את הצבע והציור, ואז חפשי את מספר הנקודות שחסר בשורה ובטור.",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "749730b3f02695eaf75246919c11ce7faaf3df13125833ae5cdeb9fe2817f239",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "number.he.0": {
     "text": "אפס",
     "lang": "he",
@@ -16818,6 +17008,36 @@
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore",
     "generatedAt": "2026-12-26T05:33:19.142Z"
+  },
+  "play-logic-pattern.patterns": {
+    "text": "איזה כרטיס בא עכשיו?",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "2c2ff3e24f25862fbd61235eeead551d98ee4d8679e54ef87207d648c78b0e6b",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play-logic-odd.odd-one-out": {
+    "text": "מצאי את הכרטיס השונה",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "478029208d0fe2596a8451ed44aae7ab50ae260156553ca481c0965f9396a854",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
+  "play-logic-matrix.missing-tile": {
+    "text": "מה מתאים במשבצת הריקה?",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "3a8c13c15ca845686ff89d645fc94b675cf0b92ae3c727eb766b18399cb6256a",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
   },
   "typing.he.find": {
     "text": "מצאי את האות הגדולה במקלדת ולחצי עליה. אפשר גם לגעת במקלדת שעל המסך.",
