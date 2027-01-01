@@ -1,7 +1,8 @@
 import CastleDefense from './games/CastleDefense';
 import EggMatchGame from './games/EggMatchGame';
+import LogicGame from './games/LogicGame';
 import { useState } from 'react';
-import type { Choice, Exercise, Lesson } from './types';
+import type { Choice, Exercise, Lesson, RoundSpeech } from './types';
 import { answerFor, graphemes, numberChoices, plain, shuffled } from './learning';
 import { assetUrl, speak } from './audio';
 import Trace, { TraceRow } from './Trace';
@@ -13,7 +14,7 @@ import FreezeGame from './games/FreezeGame';
 import PuzzleGame from './games/PuzzleGame';
 import TypingGame from './games/TypingGame';
 import { recognitionClass } from './recognition';
-export default function ExerciseView({page,lesson,onSuccess,onWrong,onRestart,narration,effects}: {page:Exercise;lesson:Lesson;onSuccess:(playPraise?:boolean)=>void;onWrong:()=>void;onRestart:()=>void;narration:boolean;effects:boolean}) {
+export default function ExerciseView({page,lesson,onSuccess,onWrong,onRestart,onRoundSpeech,narration,effects}: {page:Exercise;lesson:Lesson;onSuccess:(playPraise?:boolean)=>void;onWrong:()=>void;onRestart:()=>void;onRoundSpeech:(prompt:RoundSpeech|null)=>void;narration:boolean;effects:boolean}) {
  const [selected,setSelected]=useState<string[]>([]); const [found,setFound]=useState<number[]>([]); const [built,setBuilt]=useState<number[]>([]);const [entry,setEntry]=useState('');const [revealed,setRevealed]=useState(false);
  const [items]=useState<Choice[]>(()=>{
   const answer=answerFor(page);
@@ -43,7 +44,8 @@ export default function ExerciseView({page,lesson,onSuccess,onWrong,onRestart,na
  if(page.kind==='handwrite')return <>{page.count!==undefined&&<div className="objects">{Array.from({length:Math.min(20,page.count)},(_,i)=><span className="object" key={i}>{page.emoji??'🍎'}</span>)}</div>}<HandwriteNumber answer={answerFor(page)} onSuccess={onSuccess} onWrong={onWrong}/></>;
  if(page.kind==='paint')return <PaintGame target={page.target} onComplete={onSuccess} onRestart={onRestart} narration={narration} effects={effects}/>;
  if(page.kind==='castle-defense')return <CastleDefense onComplete={onSuccess} onRestart={onRestart} effects={effects}/>;
- if(page.kind==='egg-match')return <EggMatchGame onComplete={onSuccess} onRestart={onRestart} effects={effects}/>;
+ if(page.kind==='egg-match')return <EggMatchGame onComplete={onSuccess} onRestart={onRestart} onRoundSpeech={onRoundSpeech} effects={effects}/>;
+ if(page.kind==='logic'&&page.logicMode)return <LogicGame mode={page.logicMode} onComplete={onSuccess} onRestart={onRestart} onRoundSpeech={onRoundSpeech} effects={effects}/>;
  if(page.kind==='freeze')return <FreezeGame onComplete={onSuccess} onRestart={onRestart} narration={narration} effects={effects}/>;
  if(page.kind==='puzzle')return <PuzzleGame onComplete={onSuccess} onRestart={onRestart} narration={narration} effects={effects}/>;
  if(page.kind==='typing')return <TypingGame mode={page.typingMode??'find'} locale={page.keyboardLocale??lesson.locale} targets={page.targets} sequences={page.sequences} onComplete={onSuccess} onRestart={onRestart} narration={narration} effects={effects}/>;
