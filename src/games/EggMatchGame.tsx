@@ -1,21 +1,13 @@
 import {useEffect,useId,useRef,useState} from 'react';
-import {assetUrl,playEffect,sound} from '../audio';
+import {assetUrl,playEffect,sound,stopSpeech} from '../audio';
+import prompts from '../content/puzzle-prompts.json';
 import {shuffled} from '../learning';
+import type {RoundSpeech} from '../types';
 import {eggColors,eggMatches,eggPatterns,eggShapes,makeEggLevels,eggLevelCount} from './egg-match';
 import type {Egg} from './egg-match';
 import {gameCheckpoints,readCheckpoint,saveCheckpoint} from './game-checkpoint';
 import './egg-match.css';
 
-const clues={
-  color:'אותו צבע',
-  shape:'אותה צורה',
-  pattern:'אותו ציור',
-  combo:'אותו צבע ואותו ציור',
-  colorShape:'אותו צבע ואותה צורה',
-  rotate:'אותו ציור, גם אם הוא מסובב',
-  rotateShape:'אותה צורה ואותו ציור מסובב',
-  all:'אותו צבע, צורה וציור',
-};
 const characters=[
   ['bluey','בלואי'],['bingo','בינגו'],['elsa','אלזה'],['olaf','אולף'],
   ['moana','מואנה'],['pua','פואה'],['heihei','היי היי'],['donkey','חמור'],
@@ -49,8 +41,8 @@ function EggDrawing({egg,plain=false}:{egg:Egg;plain?:boolean}){
   </svg>;
 }
 
-export default function EggMatchGame({onComplete,onRestart,effects}:{
-  onComplete:()=>void; onRestart?:()=>void; effects:boolean;
+export default function EggMatchGame({onComplete,onRestart,onRoundSpeech,effects}:{
+  onComplete:()=>void; onRestart?:()=>void; onRoundSpeech:(prompt:RoundSpeech|null)=>void; effects:boolean;
 }){
   const [rounds,setRounds]=useState(makeEggLevels);
   const [guests,setGuests]=useState(dealGuests);
@@ -61,8 +53,13 @@ export default function EggMatchGame({onComplete,onRestart,effects}:{
   const timer=useRef<number|undefined>(undefined);
   const round=rounds[level];
   const guest=guests[level];
+  const prompt=prompts.egg[round.rule];
 
   useEffect(()=>()=>window.clearTimeout(timer.current),[]);
+  useEffect(()=>{
+    if(!won)onRoundSpeech({id:`play.egg-match.clue.${round.rule}`,text:prompt.text});
+    return ()=>onRoundSpeech(null);
+  },[level,onRoundSpeech,prompt,round,won]);
 
   function restart(){
     onRestart?.();
@@ -81,6 +78,7 @@ export default function EggMatchGame({onComplete,onRestart,effects}:{
       return;
     }
     setWrong(null);
+    stopSpeech();
     setOpened(index);
     const finished=level===rounds.length-1;
     saveCheckpoint(checkpoint,finished?0:level+1);
@@ -92,7 +90,7 @@ export default function EggMatchGame({onComplete,onRestart,effects}:{
   return <div className="egg-match-game">
     <div className="egg-match-clue">
       {!won&&<div role="img" aria-label={name(round.target)}><EggDrawing egg={round.target} plain={round.rule==='shape'}/></div>}
-      <div aria-live="polite"><strong>{won?'מצאת את כל החברים!':opened!==null?guest[1]+' בקע!':clues[round.rule]}</strong>
+      <div aria-live="polite"><strong>{won?'מצאת את כל החברים!':opened!==null?guest[1]+' בקע!':prompt.label}</strong>
         <span>{level+1} מתוך {rounds.length}</span></div>
       {won&&<button className="quiet" onClick={restart}>ביצים חדשות ↻</button>}
     </div>
