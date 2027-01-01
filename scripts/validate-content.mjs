@@ -9,7 +9,7 @@ const server = await createServer({ root, server: { middlewareMode: true }, appT
 try {
   const { lessons, wordBuildingPrerequisites = {} } = await server.ssrLoadModule('/src/content/index.ts');
   const ids = new Set();
-  const kinds = new Set(['introduce', 'trace', 'find', 'match', 'color', 'select', 'paint', 'count', 'arithmetic', 'keypad', 'handwrite', 'number-shape', 'build', 'freeze', 'puzzle', 'typing', 'trace-word', 'tic-tac-toe', 'four-in-a-row', 'castle-defense', 'egg-match']);
+  const kinds = new Set(['introduce', 'trace', 'find', 'match', 'color', 'select', 'paint', 'count', 'arithmetic', 'keypad', 'handwrite', 'number-shape', 'build', 'freeze', 'puzzle', 'typing', 'trace-word', 'tic-tac-toe', 'four-in-a-row', 'castle-defense', 'egg-match', 'logic']);
   const plain = s => s.normalize('NFD').replace(/[\u0591-\u05C7]/g, '');
   const asset = path => assert(existsSync(resolve(root, 'public', path.replace(/^\.\//, ''))), `Missing asset: ${path}`);
   let pages = 0;
@@ -27,6 +27,7 @@ try {
       assert(!pageIds.has(p.id), `Duplicate page ID: ${label}`); pageIds.add(p.id);
       assert(kinds.has(p.kind), `Unsupported kind: ${label}`);
       assert(p.instruction?.trim(), `Missing instruction: ${label}`);
+      if (p.kind === 'logic') assert(['pattern', 'odd', 'matrix'].includes(p.logicMode), `Invalid logic activity: ${label}`);
       if (p.kind === 'trace') {
         assert(p.target && p.strokes?.length, `Missing explicit trace strokes: ${label}`);
         for (const stroke of p.strokes) assert(/^M[\d .,-]+/i.test(stroke) && !/NaN|undefined/.test(stroke), `Invalid trace path: ${label}`);

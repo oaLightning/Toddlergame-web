@@ -5,6 +5,7 @@ import { resolve, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createHash } from 'node:crypto';
 import feedback from '../src/content/feedback.json' with {type:'json'};
+import puzzlePrompts from '../src/content/puzzle-prompts.json' with {type:'json'};
 
 import {narrationKey,reusableSource,requestEstimate} from './audio-reuse.mjs';
 
@@ -52,6 +53,8 @@ export function collectCatalog(lessons) {
   add('audio.activation.he', 'הקול מופעל. בואי נשחק!', 'he');
   for (const clip of [...feedback.success, ...feedback.retry]) add(clip.id,clip.text,clip.lang);
   add('game.freeze.win', 'איזה קסם! הכול קפוא. הצלחת!', 'he');
+  for (const [rule, prompt] of Object.entries(puzzlePrompts.egg)) add(`play.egg-match.clue.${rule}`, prompt.text, 'he');
+  for (const [rule, prompt] of Object.entries(puzzlePrompts.logic)) add(`play.logic.clue.${rule}`, prompt.text, 'he');
   const hebrewNumbers = ['אפס', 'אחת', 'שתיים', 'שלוש', 'ארבע', 'חמש', 'שש', 'שבע', 'שמונה', 'תשע', 'עשר', 'אחת עשרה', 'שתים עשרה', 'שלוש עשרה', 'ארבע עשרה', 'חמש עשרה', 'שש עשרה', 'שבע עשרה', 'שמונה עשרה', 'תשע עשרה', 'עשרים'];
   const englishNumbers = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
   hebrewNumbers.forEach((word,n) => add(`number.he.${n}`, word, 'he'));
