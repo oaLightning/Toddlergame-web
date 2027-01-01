@@ -170,6 +170,16 @@
     "lang": "he"
   },
   {
+    "id": "play.logic.clue.pattern-gap",
+    "text": "הסתכלי על שני הצדדים של המשבצת הריקה. איזה צבע ואיזה ציור ממשיכים את הרצף?",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.pattern-gap-dots",
+    "text": "לצבעים, לציורים ולנקודות יש סדר. איזה כרטיס חסר באמצע?",
+    "lang": "he"
+  },
+  {
     "id": "play.logic.clue.odd-color",
     "text": "אחד מהכרטיסים בצבע שונה. לחצי עליו.",
     "lang": "he"
@@ -190,6 +200,21 @@
     "lang": "he"
   },
   {
+    "id": "play.logic.clue.odd-pair-color",
+    "text": "ברוב הזוגות שני הכרטיסים באותו צבע. מצאי את הזוג שהצבעים שלו שונים.",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.odd-pair-figure",
+    "text": "ברוב הזוגות מופיע אותו ציור פעמיים. מצאי את הזוג עם שני ציורים שונים.",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.odd-pair-two",
+    "text": "ברוב הזוגות יש אותו צבע ואותו מספר נקודות. איזה זוג לא מתאים לכלל?",
+    "lang": "he"
+  },
+  {
     "id": "play.logic.clue.matrix-basic",
     "text": "הסתכלי על הצבעים בשורות ועל הציורים בטורים. איזה כרטיס משלים את המשבצת הריקה?",
     "lang": "he"
@@ -202,6 +227,46 @@
   {
     "id": "play.logic.clue.matrix-dots",
     "text": "השלימי את הצבע והציור, ואז חפשי את מספר הנקודות שחסר בשורה ובטור.",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.matrix-cycle-color",
+    "text": "בכל שורה ובכל טור כל צבע מופיע פעם אחת. השלימי גם את הציור של הטור.",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.matrix-cycle-two",
+    "text": "בכל שורה ובכל טור מופיעים שלושה צבעים ושלושה ציורים שונים. איזה שילוב חסר?",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.matrix-cycle-dots",
+    "text": "חפשי איזה צבע ואיזה ציור חסרים בשורה ובטור. ספרי את הנקודות שחוזרות בטור.",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.transform-color",
+    "text": "זאת מכונת קסמים. הסתכלי איך הצבע השתנה למעלה. עשי אותו שינוי למטה.",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.transform-figure",
+    "text": "הסתכלי איך הציור השתנה למעלה. איזה כרטיס מתאים אם המכונה עושה אותו קסם למטה?",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.transform-dots",
+    "text": "המכונה שינתה את מספר הנקודות למעלה ושמרה על הצבע והציור. מה ייצא למטה?",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.transform-rule",
+    "text": "הסתכלי על שני הכרטיסים למעלה. מה השתנה ומה נשאר אותו דבר? עשי אותו שינוי למטה.",
+    "lang": "he"
+  },
+  {
+    "id": "play.logic.clue.transform-two",
+    "text": "המכונה משנה שני דברים ומשאירה דבר אחד כמו שהיה. הסתכלי בדוגמה ובחרי מה ייצא למטה.",
     "lang": "he"
   },
   {
@@ -6346,17 +6411,27 @@
   },
   {
     "id": "play-logic-pattern.patterns",
-    "text": "איזה כרטיס בא עכשיו?",
+    "text": "השלימי את רצף הכרטיסים",
     "lang": "he"
   },
   {
     "id": "play-logic-odd.odd-one-out",
-    "text": "מצאי את הכרטיס השונה",
+    "text": "מה שונה מהשאר?",
     "lang": "he"
   },
   {
     "id": "play-logic-matrix.missing-tile",
     "text": "מה מתאים במשבצת הריקה?",
+    "lang": "he"
+  },
+  {
+    "id": "play-logic-transform.magic-machine",
+    "text": "מה ייצא ממכונת הקסמים?",
+    "lang": "he"
+  },
+  {
+    "id": "play-logic-order.seating",
+    "text": "איך החברים צריכים לשבת?",
     "lang": "he"
   },
   {

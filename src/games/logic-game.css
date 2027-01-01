@@ -9,25 +9,33 @@
   grid-template:"heading" auto "answers" minmax(0,1fr) "status" auto / minmax(0,1fr);
 }
 .logic-matrix { background:linear-gradient(160deg,#edf0ff,#eee2f8); }
+.logic-transform { background:linear-gradient(155deg,#fbe7f2,#ebe8ff); }
+.logic-order { background:linear-gradient(155deg,#fff0db,#e8f5ef); }
 .logic-heading {
-  grid-area:heading; display:flex; align-items:center; justify-content:center; gap:10px; min-height:27px;
+  grid-area:heading; display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:3px 8px; min-height:27px;
 }
 .logic-heading strong { color:#49345e; font-size:clamp(14px,4.7cqw,21px); line-height:1.18; }
 .logic-heading>span { color:#665075; font-size:clamp(10px,3.3cqw,14px); white-space:nowrap; }
 .logic-heading .logic-replay { white-space:nowrap; padding:5px 7px; }
+.logic-heading .logic-tier {
+  background:#fff8; color:#59446e; border:1px solid #987cac65;
+  padding:3px 7px; border-radius:12px; font-size:.75rem; min-height:34px; white-space:nowrap;
+}
 .logic-board {
   grid-area:board; display:grid; grid-template-columns:repeat(var(--logic-columns),minmax(0,1fr));
   gap:clamp(3px,1cqw,8px); width:100%; min-width:0; align-content:center;
 }
-.logic-matrix .logic-board {
+.logic-matrix .logic-board,.logic-transform .logic-board {
   width:max-content; max-width:100%;
   grid-template-columns:repeat(var(--logic-columns),minmax(0,1fr));
 }
+.logic-transform .logic-board { grid-template-columns:auto auto auto; align-items:center; }
+.logic-transform-arrow { color:#76548f; font-size:clamp(18px,6cqw,32px); }
 .logic-cell {
   display:grid; place-items:center; box-sizing:border-box; min-width:0; aspect-ratio:1;
   border:2px solid transparent; border-radius:12px; padding:2px;
 }
-.logic-matrix .logic-cell { width:clamp(28px,min(17cqh,19cqw),82px); }
+.logic-matrix .logic-cell,.logic-transform .logic-cell { width:clamp(28px,min(17cqh,19cqw),82px); }
 .logic-missing { border-color:#a887bd; border-style:dashed; color:#6e5085; background:#ffffffb8; }
 .logic-missing>span:not(.logic-tile) { font-size:clamp(18px,6cqw,34px); font-weight:700; }
 .logic-answers {
@@ -44,6 +52,10 @@
   background:#ffffffbf; color:#503c62; box-shadow:0 2px 6px #67447d20; touch-action:manipulation;
 }
 .logic-odd .logic-choice { width:min(100%,clamp(46px,min(27cqw,28cqh),112px)); }
+.logic-game .logic-choice-pair {
+  width:min(100%,clamp(94px,min(40cqw,45cqh),172px)); aspect-ratio:2.05; min-height:44px;
+  grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-rows:minmax(0,1fr); gap:4px;
+}
 .logic-game .logic-choice:disabled { opacity:1; }
 .logic-choice[data-result=correct] { outline:2px solid #39826c; }
 .logic-choice[data-result=retry] { outline:2px dashed #9467ae; }
@@ -68,10 +80,42 @@
 .logic-dots { display:flex; gap:3px; padding:1px 0; }
 .logic-dots i { display:block; width:clamp(3px,1.4cqw,8px); aspect-ratio:1; border-radius:50%; background:currentColor; }
 
-@container (width > 410px) and (height < 250px) {
-  .logic-matrix {
+.logic-order-clues {
+  grid-area:board; display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:5px; width:min(100%,480px); align-content:center;
+}
+.logic-order-clues:has(> :only-child) { grid-template-columns:minmax(0,1fr); max-width:240px; }
+.logic-order-clue {
+  display:grid; place-items:center; background:#ffffffb5; border:1px solid #fff;
+  padding:4px; border-radius:10px; min-width:0;
+}
+.logic-clue-relation,.logic-clue-seats,.logic-friend-line {
+  display:flex; align-items:center; justify-content:center; gap:3px; min-width:0;
+}
+.logic-clue-relation>span:not(.logic-friend) { font-size:clamp(10px,3.3cqw,14px); color:#5e4676; }
+.logic-clue-relation b { display:block; font-size:1.1em; line-height:1; }
+.logic-friend,.logic-seat {
+  display:grid; place-items:center; width:clamp(24px,min(8cqw,14cqh),50px); aspect-ratio:1;
+  border-radius:8px; min-width:0; flex:none; box-sizing:border-box;
+}
+.logic-friend { background:var(--friend-color); }
+.logic-friend img { display:block; width:100%; height:100%; min-height:0; object-fit:contain; }
+.logic-seat { background:#eee8f1; }
+.logic-seat:has(.logic-friend) { outline:2px solid #694978; outline-offset:-1px; }
+.logic-order .logic-answers {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); width:min(100%,450px);
+}
+.logic-order .logic-choice {
+  width:100%; aspect-ratio:auto; align-items:center; padding:5px 3px; min-height:46px;
+}
+
+@container (width > 410px) and (height < 310px) {
+  .logic-matrix,.logic-transform,.logic-order {
     grid-template:"heading heading" auto "board answers" minmax(0,1fr) "status status" auto / 1fr 1fr;
   }
-  .logic-matrix .logic-answers { flex-wrap:wrap; max-width:185px; }
-  .logic-matrix .logic-cell { width:clamp(27px,19cqh,52px); }
+  .logic-matrix .logic-answers,.logic-transform .logic-answers { flex-wrap:wrap; max-width:185px; }
+  .logic-matrix .logic-cell,.logic-transform .logic-cell { width:clamp(27px,19cqh,52px); }
+  .logic-order-clues,.logic-order .logic-answers { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .logic-order .logic-friend,.logic-order .logic-seat { width:clamp(18px,11cqh,30px); }
+  .logic-odd-pairs .logic-answers { grid-template-columns:repeat(3,minmax(0,1fr)); }
 }

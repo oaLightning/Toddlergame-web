@@ -25,13 +25,19 @@ export const playLessons: Lesson[] = [
     },
   ] },
   { id: 'play-logic-pattern', theme: 'play', locale: 'he', title: 'מה בא אחר כך?', subtitle: 'מגלות את הדפוס ומשלימות את הרצף', cover: '🔮', color: '#f5dcf0', pages: [
-    { id: 'patterns', kind: 'logic', logicMode: 'pattern', instruction: 'איזה כרטיס בא עכשיו?' },
+    { id: 'patterns', kind: 'logic', logicMode: 'pattern', instruction: 'השלימי את רצף הכרטיסים' },
   ] },
   { id: 'play-logic-odd', theme: 'play', locale: 'he', title: 'מי יוצא דופן?', subtitle: 'מוצאות את הכרטיס ששונה מהשאר', cover: '🦄', color: '#d6ebdc', pages: [
-    { id: 'odd-one-out', kind: 'logic', logicMode: 'odd', instruction: 'מצאי את הכרטיס השונה' },
+    { id: 'odd-one-out', kind: 'logic', logicMode: 'odd', instruction: 'מה שונה מהשאר?' },
   ] },
   { id: 'play-logic-matrix', theme: 'play', locale: 'he', title: 'מה חסר במשבצת?', subtitle: 'בודקות את השורה ואת הטור', cover: '🟪', color: '#dddff8', pages: [
     { id: 'missing-tile', kind: 'logic', logicMode: 'matrix', instruction: 'מה מתאים במשבצת הריקה?' },
+  ] },
+  { id: 'play-logic-transform', theme: 'play', locale: 'he', title: 'מכונת הקסמים', subtitle: 'מגלות מה המכונה משנה בכרטיס', cover: '🪄', color: '#f1def7', pages: [
+    { id: 'magic-machine', kind: 'logic', logicMode: 'transform', instruction: 'מה ייצא ממכונת הקסמים?' },
+  ] },
+  { id: 'play-logic-order', theme: 'play', locale: 'he', title: 'מי יושב איפה?', subtitle: 'מסדרות את החברים לפי הרמזים', cover: '🪑', color: '#f5e6cc', pages: [
+    { id: 'seating', kind: 'logic', logicMode: 'order', instruction: 'איך החברים צריכים לשבת?' },
   ] },
 ];
 
