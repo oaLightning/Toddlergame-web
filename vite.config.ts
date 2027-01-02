@@ -15,7 +15,7 @@ export default defineConfig(({ mode, command }) => {
       name: 'copy-public-only-media',
       closeBundle() {
         if (privatePhotos || command !== 'build') return;
-        for (const folder of ['characters', 'audio', 'fonts']) {
+        for (const folder of ['characters', 'audio', 'fonts', 'kitchen', 'puzzle-scenes']) {
           const source = resolve('public', folder);
           if (existsSync(source)) cpSync(source, resolve('dist', folder), { recursive: true });
         }
