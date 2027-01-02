@@ -1,6 +1,7 @@
 import CastleDefense from './games/CastleDefense';
 import EggMatchGame from './games/EggMatchGame';
 import LogicGame from './games/LogicGame';
+import KitchenGame from './games/KitchenGame';
 import { useState } from 'react';
 import type { Choice, Exercise, Lesson, RoundSpeech } from './types';
 import { answerFor, graphemes, numberChoices, plain, shuffled } from './learning';
@@ -46,6 +47,7 @@ export default function ExerciseView({page,lesson,onSuccess,onWrong,onRestart,on
  if(page.kind==='castle-defense')return <CastleDefense onComplete={onSuccess} onRestart={onRestart} effects={effects}/>;
  if(page.kind==='egg-match')return <EggMatchGame onComplete={onSuccess} onRestart={onRestart} onRoundSpeech={onRoundSpeech} effects={effects}/>;
  if(page.kind==='logic'&&page.logicMode)return <LogicGame mode={page.logicMode} onComplete={onSuccess} onRestart={onRestart} onRoundSpeech={onRoundSpeech} effects={effects}/>;
+ if(page.kind==='kitchen')return <KitchenGame onComplete={onSuccess} onRestart={onRestart} onRoundSpeech={onRoundSpeech} effects={effects}/>;
  if(page.kind==='freeze')return <FreezeGame onComplete={onSuccess} onRestart={onRestart} narration={narration} effects={effects}/>;
  if(page.kind==='puzzle')return <PuzzleGame onComplete={onSuccess} onRestart={onRestart} narration={narration} effects={effects}/>;
  if(page.kind==='typing')return <TypingGame mode={page.typingMode??'find'} locale={page.keyboardLocale??lesson.locale} targets={page.targets} sequences={page.sequences} onComplete={onSuccess} onRestart={onRestart} narration={narration} effects={effects}/>;

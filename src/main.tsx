@@ -1,7 +1,10 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App';
+import { preventPullToRefresh } from './touch-scroll';
 import './styles.css';
 import './lesson-layout.css';
 import './recognition-fonts.css';
-createRoot(document.getElementById('root')!).render(<React.StrictMode><App /></React.StrictMode>);
+const root=document.getElementById('root')!;
+preventPullToRefresh(root);
+createRoot(root).render(<React.StrictMode><App /></React.StrictMode>);
