@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {logicChallengeStart,logicRoundCount,makeLogicRounds,orderClueMatches} from '../src/games/logic-puzzles.ts';
+import {logicChallengeStart,logicRoundCount,makeLogicRounds} from '../src/games/logic-puzzles.ts';
 
 const features=['color','figure','dots'] as const;
-const modes=['pattern','odd','matrix','transform','order'] as const;
+const modes=['pattern','odd','matrix','transform'] as const;
 
 function randomFrom(seed:number){
   return ()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/2**32);
@@ -102,35 +102,13 @@ test('the magic machine applies only the demonstrated changes',()=>{
   }
 });
 
-test('even outside the answer list, exactly one seating order fits every clue',()=>{
-  function permutations(people:number[]):number[][]{
-    return people.length===0?[[]]:people.flatMap(person=>
-      permutations(people.filter(other=>other!==person)).map(rest=>[person,...rest]));
-  }
-  for(let seed=1;seed<=40;seed++){
-    const rounds=makeLogicRounds('order',randomFrom(seed));
-    assert.equal(rounds.length,18);
-    for(const [level,round] of rounds.entries()){
-      const answer=round.choices[round.correct];
-      assert.equal(answer.length,level>=logicChallengeStart?4:level<3?2:3);
-      assert.equal(new Set(answer).size,answer.length);
-      for(const choice of round.choices)assert.deepEqual([...choice].sort(),[...answer].sort());
-      const solutions=permutations(answer).filter(lineup=>round.clues.every(clue=>orderClueMatches(lineup,clue)));
-      assert.deepEqual(solutions,[answer]);
-      assert.equal(new Set(round.choices.map(choice=>choice.join(','))).size,round.choices.length);
-    }
-  }
-});
-
 test('replaying each game reshuffles the cards and the answer order',()=>{
   for(const mode of modes){
     const first=makeLogicRounds(mode,randomFrom(1));
     const second=makeLogicRounds(mode,randomFrom(2));
     assert.notDeepEqual(first,second);
-    if(mode!=='order'){
-      assert(first.some(round=>round.figures==='friends'));
-      assert(first.some(round=>round.figures==='shapes'));
-    }
+    assert(first.some(round=>round.figures==='friends'));
+    assert(first.some(round=>round.figures==='shapes'));
     assert(new Set(first.map(round=>round.correct)).size>=2);
   }
 });

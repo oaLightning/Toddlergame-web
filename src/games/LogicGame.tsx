@@ -5,7 +5,6 @@ import prompts from '../content/puzzle-prompts.json';
 import type { LogicMode, RoundSpeech } from '../types';
 import { logicChallengeStart, logicColors, logicFriends, logicShapes, makeLogicRounds } from './logic-puzzles';
 import type { LogicTileRound, LogicToken } from './logic-puzzles';
-import { lineupName, OrderClues, OrderLineup, orderSpeech } from './LogicOrder';
 import './logic-game.css';
 
 function tileName(token:LogicToken,figures:LogicTileRound['figures']){
@@ -54,9 +53,8 @@ export default function LogicGame({mode,onComplete,onRestart,onRoundSpeech,effec
   const [wrong,setWrong]=useState<number|null>(null);
   const timer=useRef<number|undefined>(undefined);
   const round=rounds[level];
-  const label=round.mode==='order'?'מושיבים לפי הרמזים':prompts.logic[round.prompt].label;
-  const spoken=round.mode==='order'?orderSpeech(round):prompts.logic[round.prompt].text;
-  const audioId=round.mode==='order'?undefined:`play.logic.clue.${round.prompt}`;
+  const {label,text:spoken}=prompts.logic[round.prompt];
+  const audioId=`play.logic.clue.${round.prompt}`;
   const challenge=level>=logicChallengeStart;
   const finished=solved&&level===rounds.length-1;
 
@@ -95,8 +93,8 @@ export default function LogicGame({mode,onComplete,onRestart,onRoundSpeech,effec
     setWrong(null);
   }
 
-  const paired=round.mode!=='order'&&!!round.companions;
-  const columns=round.mode==='order'?undefined:{'--logic-columns':round.columns} as CSSProperties;
+  const paired=!!round.companions;
+  const columns={'--logic-columns':round.columns} as CSSProperties;
   return <div className={`logic-game logic-${mode}${paired?' logic-odd-pairs':''}`} data-round={level+1}>
     <div className="logic-heading">
       <strong>{finished?(entry?'סיימת את האתגר!':'פתרת את כל החידות!'):label}</strong>
@@ -107,19 +105,17 @@ export default function LogicGame({mode,onComplete,onRestart,onRoundSpeech,effec
             {challenge?'להתחלה':'לאתגר'}
           </button></>}
     </div>
-    {round.mode==='order'?<OrderClues round={round}/>:round.mode!=='odd'&&<TileBoard round={round} solved={solved}/>}
-    <div className="logic-answers" style={columns} role="group" aria-label={round.mode==='order'?'שורות לבחירה':'כרטיסים לבחירה'}>
+    {round.mode!=='odd'&&<TileBoard round={round} solved={solved}/>}
+    <div className="logic-answers" style={columns} role="group" aria-label="כרטיסים לבחירה">
       {Array.from({length:round.choices.length},(_,index)=>{
-        const name=round.mode==='order'?lineupName(round.choices[index]):[round.choices[index],round.companions?.[index]]
+        const name=[round.choices[index],round.companions?.[index]]
           .filter((tile):tile is LogicToken=>tile!==undefined).map(tile=>tileName(tile,round.figures)).join(' | ');
         return <button key={`${level}-${index}`} type="button"
           className={`logic-choice${paired?' logic-choice-pair':''}`} aria-label={name} disabled={solved}
           data-result={solved&&index===round.correct?'correct':wrong===index?'retry':undefined}
           onClick={()=>choose(index)}>
-          {round.mode==='order'?<OrderLineup people={round.choices[index]}/>:<>
-            <Tile token={round.choices[index]} figures={round.figures}/>
-            {round.companions&&<Tile token={round.companions[index]} figures={round.figures}/>}
-          </>}
+          <Tile token={round.choices[index]} figures={round.figures}/>
+          {round.companions&&<Tile token={round.companions[index]} figures={round.figures}/>}
           {solved&&index===round.correct&&<span className="logic-check" aria-hidden="true">✓</span>}
         </button>;
       })}

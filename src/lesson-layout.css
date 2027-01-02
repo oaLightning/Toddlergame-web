@@ -1,3 +1,4 @@
+html, body { overscroll-behavior-y: none; }
 .in-lesson {
   height: 100dvh;
   min-height: 0;

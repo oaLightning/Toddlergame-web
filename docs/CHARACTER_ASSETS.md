@@ -1,5 +1,7 @@
 # Character artwork catalog
 
+The picture puzzles combine these existing portraits with original illustrated environments in `public/puzzle-scenes`. The dish illustrations in `public/kitchen` were generated for the cooking game.
+
 The app loads `public/characters/manifest.json`. Each entry has a stable `id`, `name`, relative `src`, `sourceUrl`, `downloadUrl`, `group`, `attribution`, pixel dimensions, and `transparent` flag. All runtime images are local optimized WebP files; gameplay needs no remote image request.
 
 ## Sources and processing

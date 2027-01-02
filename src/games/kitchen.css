@@ -1,0 +1,186 @@
+.kitchen-menu,.kitchen-finish,.kitchen-game {
+  width:min(100%,690px); height:100%; min-height:0; border-radius:20px;
+  background:#fff1e5; color:#57374a; padding:clamp(5px,2cqw,15px);
+}
+.kitchen-menu {
+  display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); align-items:center;
+  gap:clamp(5px,2.5cqw,18px);
+  background:linear-gradient(160deg,#ffe9dc 0%,#faf4e6 55%,#e7f4e8 100%);
+}
+.kitchen-menu button {
+  display:grid; place-items:center; gap:6px; padding:6px; min-width:0; min-height:44px;
+  background:#fffdf4; border:2px solid #fff; border-radius:clamp(12px,3.5cqw,22px);
+  box-shadow:0 5px 0 #d7a78a45; color:#604451;
+  font-size:clamp(13px,4.2cqw,19px); line-height:1.15;
+}
+.kitchen-dish {
+  display:block; width:100%; aspect-ratio:1; object-fit:contain; border-radius:12px;
+  max-height:min(40cqh,180px);
+}
+.kitchen-dish-icon { font-size:clamp(37px,14cqw,105px); line-height:1.3; }
+.kitchen-finish {
+  display:grid; place-content:center; justify-items:center; gap:8px;
+  background:radial-gradient(ellipse at center,#fff9e4,#f9e1ed);
+}
+.kitchen-finish h2 { margin:0; font-size:clamp(20px,6cqw,28px); }
+.kitchen-finish .kitchen-dish { width:min(40cqw,48cqh,230px); max-height:none; }
+.kitchen-finish .primary { padding:7px 18px; min-height:42px; }
+.kitchen-game {
+  display:grid; grid-template-rows:auto minmax(0,1fr) auto; gap:5px;
+  background:linear-gradient(135deg,#fae4ed,#ffefd6);
+}
+.kitchen-step {
+  display:flex; align-items:center; justify-content:space-between; gap:5px; padding:0 3px;
+}
+.kitchen-step h2 { margin:0; font-size:clamp(14px,4.4cqw,22px); line-height:1.2; }
+.kitchen-step .quiet { color:#6e5276; flex:none; padding:3px 5px; min-height:34px; }
+.kitchen-counter {
+  direction:ltr; position:relative; isolation:isolate; overflow:hidden; border-radius:16px;
+  border:2px solid #fffc;
+  background:linear-gradient(#fff4e8 0 50%,#f1c79f 50% 53%,#f9dcc3 53% 100%);
+  --target-x:50%;
+  --item-x:50%;
+  --item-y:51%;
+  --tool-size:clamp(76px,min(34cqw,42cqh),168px);
+  --vessel-width:clamp(86px,min(49cqw,55cqh),215px);
+  user-select:none;
+  -webkit-user-select:none;
+}
+.kitchen-counter[data-transfer=true] { --target-x:28%; --item-x:75%; --item-y:59%; --vessel-width:clamp(82px,min(37cqw,51cqh),196px); }
+.kitchen-counter::before {
+  content:''; position:absolute; inset:0 0 48%; z-index:-1;
+  background:
+    linear-gradient(90deg,#db97782e 1px,transparent 1px) 0 0/34px 34px,
+    linear-gradient(#db97782e 1px,transparent 1px) 0 0/34px 34px,
+    linear-gradient(155deg,#fff5e7,#ffe0d7);
+}
+.kitchen-counter::after {
+  content:''; position:absolute; inset:58% 0 0; z-index:-1; opacity:.5;
+  background:repeating-linear-gradient(0deg,#c7876d24 0 1px,transparent 1px 23px);
+}
+.kitchen-target {
+  position:absolute; z-index:1; left:var(--target-x); top:67%; transform:translate(-50%,-50%);
+  display:grid; place-items:center; width:var(--vessel-width); height:min(35cqh,115px); min-height:54px;
+}
+.kitchen-vessel {
+  position:relative; display:block; width:100%; height:76%;
+  border-radius:11% 11% 43% 43% / 17% 17% 66% 66%;
+  background:linear-gradient(115deg,#f4959d,#dc6d82 70%,#ad4e69);
+  box-shadow:inset 0 -8px #7b3b582b,0 7px 0 #8b5a4433;
+}
+.kitchen-vessel-edge,.kitchen-liquid {
+  position:absolute; display:block; inset:-10% 0 auto; height:36%; border-radius:50%; background:#ffcfbd;
+}
+.kitchen-liquid { inset:-6% 5% auto; height:25%; background:var(--food,#ffdbb4); z-index:1; }
+.kitchen-vessel-edge { box-shadow:inset 0 0 0 3px #fff5; }
+.kitchen-vessel[data-vessel=pot] { background:linear-gradient(115deg,#8fd3cf,#5ca5a9 72%,#46818b); }
+.kitchen-vessel[data-vessel=pot]::before,.kitchen-vessel[data-vessel=pot]::after,
+.kitchen-vessel[data-vessel=pan]::after {
+  content:''; position:absolute; left:-12%; top:19%; width:17%; height:17%; border-radius:12px;
+  background:#4b7a82; box-shadow:inset 0 3px #fff4;
+}
+.kitchen-vessel[data-vessel=pot]::after { left:auto; right:-12%; }
+.kitchen-vessel[data-vessel=pan] { height:52%; background:linear-gradient(130deg,#9fa5bf,#66718d); }
+.kitchen-vessel[data-vessel=pan]::after { left:auto; right:-23%; top:18%; width:25%; background:#5d586f; }
+.kitchen-vessel[data-vessel=pan] .kitchen-vessel-edge,.kitchen-vessel[data-vessel=pot] .kitchen-vessel-edge { background:#d5e6e7; }
+.kitchen-vessel[data-vessel=plate],.kitchen-vessel[data-vessel=board] {
+  height:48%; border-radius:50%; background:#c2e9d2; border:3px solid #f4f8d9;
+}
+.kitchen-vessel[data-vessel=board] { background:#d8aa7d; border-color:#ebc89d; border-radius:14px; }
+.kitchen-vessel:is([data-vessel=plate],[data-vessel=board]) .kitchen-vessel-edge { inset:8%; height:78%; background:#f6e2c1; }
+.kitchen-vessel:is([data-vessel=plate],[data-vessel=board]) .kitchen-liquid { inset:16%; height:63%; }
+.kitchen-noodles { position:absolute; inset:3% 0; z-index:2; color:#c8832b; font-size:clamp(20px,7cqh,37px); font-style:normal; }
+.kitchen-vessel[data-vessel=juicer] { height:48%; background:linear-gradient(#cde8f8,#8bc9e5); }
+.kitchen-vessel[data-vessel=juicer] .kitchen-vessel-edge { background:#e4f5fa; }
+.kitchen-juicer-top { position:absolute; width:31%; height:73%; left:34.5%; top:-56%; z-index:3;
+  clip-path:polygon(50% 0,100% 100%,0 100%); background:repeating-linear-gradient(90deg,#98b5d2 0 5px,#eefafe 5px 10px); }
+.kitchen-vessel[data-vessel=glass] {
+  width:61%; height:105%; background:linear-gradient(115deg,#faffff90,#acd6e491 65%,#72abc5ad);
+  clip-path:polygon(0 0,100% 0,86% 100%,14% 100%); border-radius:0 0 18% 18%;
+  box-shadow:inset 3px 0 white,inset -4px 0 #7fa6bd6b;
+}
+.kitchen-vessel[data-vessel=glass] .kitchen-vessel-edge { inset:0 0 auto; height:12%; background:#f6fbff80; }
+.kitchen-vessel[data-vessel=glass] .kitchen-liquid {
+  inset:auto 8% 0; height:0; border-radius:30% 30% 10% 10% / 9% 9% 10% 10%;
+  transition:height .62s ease;
+}
+
+.kitchen-counter .kitchen-action {
+  position:absolute; z-index:3; top:var(--item-y); left:var(--item-x);
+  display:grid; place-items:center; width:var(--tool-size); height:var(--tool-size);
+  padding:0; touch-action:none; cursor:grab; opacity:1; transition:none;
+  transform:translate(-50%,-50%) translate(var(--drag-x),var(--drag-y)) rotate(var(--tilt));
+}
+.kitchen-counter .kitchen-action:hover:not(:disabled) {
+  transform:translate(-50%,-50%) translate(var(--drag-x),var(--drag-y)) rotate(var(--tilt));
+}
+.kitchen-counter[data-transfer=false] .kitchen-action { width:min(69cqw,52cqh,240px); min-width:105px; }
+.kitchen-item {
+  display:block; font-size:clamp(43px,min(22cqw,29cqh),97px); line-height:1;
+  filter:drop-shadow(0 6px 4px #69452e36); pointer-events:none;
+}
+.kitchen-counter[data-motion=stir] .kitchen-item {
+  transform:rotate(calc(var(--mix-progress) * 400deg)); transform-origin:50% 78%;
+}
+.kitchen-counter[data-motion=roll] .kitchen-item { transform:rotate(calc(var(--mix-progress) * 400deg)); }
+.kitchen-counter[data-motion=pour] .kitchen-item {
+  width:50%; height:64%; background:linear-gradient(to bottom,#f5fbffaf 30%,var(--added) 31%);
+  border:3px solid #e6f8ff; border-radius:10% 28% 24% 24%; font-size:0; position:relative;
+  box-shadow:inset -5px 0 #8cb6bc44;
+}
+.kitchen-counter[data-motion=pour] .kitchen-item::before {
+  content:''; position:absolute; left:-13%; top:-3%; width:22%; height:23%;
+  background:#f4fdff; clip-path:polygon(0 0,100% 22%,100% 100%);
+}
+.kitchen-counter[data-motion=pour] .kitchen-item::after {
+  content:''; position:absolute; right:-42%; top:16%; width:44%; height:54%;
+  border:4px solid #e6f8ff; border-radius:0 50% 50% 0; box-shadow:2px 2px #83666d2a;
+}
+.kitchen-gesture-hint {
+  position:absolute; z-index:4; top:8%; left:50%; transform:translateX(-50%); display:grid; justify-items:center;
+  gap:0; color:#663879; pointer-events:none; text-align:center; white-space:nowrap;
+}
+.kitchen-gesture-hint strong {
+  font-family:Heebo,Arial,sans-serif; font-size:clamp(47px,min(20cqw,31cqh),90px);
+  line-height:.92; text-shadow:0 2px #fff,0 0 5px #fff; animation:kitchen-guide 1.15s ease-in-out infinite alternate;
+}
+.kitchen-gesture-hint span {
+  border-radius:15px; padding:1px 7px; background:#fff6ee; color:#674178;
+  font-size:clamp(11px,3.6cqw,16px); font-weight:700;
+}
+.kitchen-counter[data-motion=press] .kitchen-gesture-hint { top:4%; }
+.kitchen-counter[data-transfer=true] .kitchen-gesture-hint { top:20%; left:51%; }
+.kitchen-motion-progress {
+  position:absolute; z-index:4; width:min(35%,170px); left:50%; bottom:5%; transform:translateX(-50%);
+  height:7px; border-radius:10px; background:#fff8ed; overflow:hidden;
+}
+.kitchen-motion-progress span { display:block; width:calc(100% * var(--mix-progress)); height:100%; background:#9a68bb; }
+.kitchen-steps { display:flex; gap:6px; align-items:center; justify-content:center; min-height:13px; }
+.kitchen-steps i { width:10px; height:10px; border-radius:50%; background:#e2c4c6; }
+.kitchen-steps i[data-state=current] { background:#9265ae; box-shadow:0 0 0 2px #fff; }
+.kitchen-steps i[data-state=done] { background:#609b79; }
+
+.kitchen-counter[data-done=true] .kitchen-action { animation:kitchen-celebrate .72s ease-out both; }
+.kitchen-counter[data-motion=drop][data-done=true] .kitchen-action { animation:kitchen-drop .7s ease-in-out both; }
+.kitchen-counter[data-motion=pour][data-done=true] .kitchen-action { animation:kitchen-pour .8s ease-in-out both; }
+.kitchen-counter[data-motion=pour][data-done=true] .kitchen-action::after {
+  content:''; position:absolute; top:46%; left:11%; height:72%; width:10%; background:var(--added);
+  border-radius:12px; transform-origin:top; animation:kitchen-stream .67s .12s both;
+}
+.kitchen-counter[data-motion=drop][data-done=true] .kitchen-liquid { background:var(--added); }
+.kitchen-counter[data-motion=pour][data-done=true] .kitchen-vessel[data-vessel=glass] .kitchen-liquid { height:72%; }
+.kitchen-counter[data-motion=pour][data-done=true] .kitchen-vessel[data-vessel=plate] .kitchen-liquid { background:var(--added); }
+.kitchen-sparks { position:absolute; z-index:4; left:var(--target-x); top:49%; pointer-events:none; }
+.kitchen-sparks span { position:absolute; font-size:clamp(19px,10cqh,35px); color:#f4ad4e; text-shadow:0 1px #fff; animation:kitchen-spark .72s both; }
+.kitchen-sparks span:nth-child(2) { left:-27px; color:#b47bd9; animation-delay:80ms; }
+.kitchen-sparks span:nth-child(3) { left:21px; color:#8bd0a2; animation-delay:120ms; }
+@keyframes kitchen-guide { to { transform:translateY(-5px) scale(1.09); } }
+@keyframes kitchen-celebrate { 55% { transform:translate(-50%,-62%) scale(1.11); } }
+@keyframes kitchen-drop { 60%,100% { left:var(--target-x); top:61%; transform:translate(-50%,-50%) scale(.55); opacity:0; } }
+@keyframes kitchen-pour { 30%,84% { left:calc(var(--target-x) + 15%); top:33%; transform:translate(-50%,-50%) rotate(-56deg); } 100% { opacity:0; } }
+@keyframes kitchen-stream { 0%,12% { opacity:0;transform:rotate(56deg) scaleY(.1); } 40%,88% { opacity:1;transform:rotate(56deg) scaleY(1); } 100% { opacity:0; } }
+@keyframes kitchen-spark { from { transform:translate(0,8px) scale(.4); opacity:.1; } 35% {opacity:1;} to { transform:translate(-5px,-36px) scale(1.1); opacity:0; } }
+@media (prefers-reduced-motion:reduce) {
+  .kitchen-game *,.kitchen-game *::after { animation:none!important; transition:none!important; }
+  .kitchen-counter[data-done=true][data-transfer=true] .kitchen-action { opacity:0; }
+}

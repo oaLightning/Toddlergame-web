@@ -19,6 +19,9 @@ export const playLessons: Lesson[] = [
   { id: 'play-puzzle', theme: 'play', locale: 'he', title: 'פאזל', subtitle: 'דמויות אהובות, 20 עד 60 חלקים', cover: '🧩', color: '#ead6e9', pages: [
     { id: 'picture-puzzle', kind: 'puzzle', instruction: 'בואי נחבר את התמונה', speech: 'בחרי תמונה וכמה חלקים תרצי. גררי כל חלק צבעוני למקום שלו בתמונה. אם הוא לא מתאים, הוא יחזור למגש.', audioId: 'play.puzzle.instructions' },
   ] },
+  { id: 'play-kitchen', theme: 'play', locale: 'he', title: 'המטבח הקטן', subtitle: 'מערבבות, סוחטות ומכינות משהו טעים', cover: '🥣', color: '#f4ddc4', pages: [
+    { id: 'recipes', kind: 'kitchen', instruction: 'מה נכין היום?' },
+  ] },
   { id: 'play-keybash', theme: 'play', locale: 'he', title: 'מי בביצה?', subtitle: 'מתאימות ביצים לפי צבע, צורה וציור', cover: '🐣', color: '#d8e9df', pages: [
     { id: 'match-eggs', kind: 'egg-match', audioId: 'play.egg-match.instructions', instruction: 'מצאי את הביצה המתאימה',
       speech: 'הסתכלי על ביצת הדוגמה ומצאי ביצה מתאימה. לפעמים מחפשים צבע, לפעמים צורה, ולפעמים גם את הציור. מי מתחבא בפנים?',
@@ -35,9 +38,6 @@ export const playLessons: Lesson[] = [
   ] },
   { id: 'play-logic-transform', theme: 'play', locale: 'he', title: 'מכונת הקסמים', subtitle: 'מגלות מה המכונה משנה בכרטיס', cover: '🪄', color: '#f1def7', pages: [
     { id: 'magic-machine', kind: 'logic', logicMode: 'transform', instruction: 'מה ייצא ממכונת הקסמים?' },
-  ] },
-  { id: 'play-logic-order', theme: 'play', locale: 'he', title: 'מי יושב איפה?', subtitle: 'מסדרות את החברים לפי הרמזים', cover: '🪑', color: '#f5e6cc', pages: [
-    { id: 'seating', kind: 'logic', logicMode: 'order', instruction: 'איך החברים צריכים לשבת?' },
   ] },
 ];
 

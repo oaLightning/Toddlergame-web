@@ -11,7 +11,7 @@ const privateHashes=new Set(tracked.filter(p=>p.startsWith('public/portraits/')&
 let count=0;
 for(const path of tracked){
   if(path.startsWith('public/portraits/')||path.startsWith('.env')||/\.(pdf|log)$/i.test(path)||/^docs\/.*\.(png|jpe?g|webp)$/i.test(path))continue;
-  if(!/^(src\/|scripts\/|tests\/|docs\/|public\/(characters|audio|fonts)\/|\.github\/|(?:AGENTS|README)\.md$|\.gitignore$|(?:package(?:-lock)?|tsconfig)\.json$|vite\.config\.ts$|index\.html$)/.test(path))continue;
+  if(!/^(src\/|scripts\/|tests\/|docs\/|public\/(characters|audio|fonts|kitchen|puzzle-scenes)\/|\.github\/|(?:AGENTS|README)\.md$|\.gitignore$|(?:package(?:-lock)?|tsconfig)\.json$|vite\.config\.ts$|index\.html$)/.test(path))continue;
   const bytes=readFileSync(path);
   if(privateHashes.has(hash(bytes)))throw Error(`Private photo under another name: ${path}`);
   if(/\.(?:[cm]?[jt]sx?|json|md|html|css|yml|yaml|txt)$/i.test(path)&&/(?:ghp_[A-Za-z0-9]{20,}|sk-proj-[A-Za-z0-9_-]{20,})/.test(bytes.toString()))throw Error(`Credential pattern: ${path}`);
