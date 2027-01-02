@@ -6405,6 +6405,11 @@
     "lang": "he"
   },
   {
+    "id": "play-kitchen.recipes",
+    "text": "מה נכין היום?",
+    "lang": "he"
+  },
+  {
     "id": "play.egg-match.instructions",
     "text": "הסתכלי על ביצת הדוגמה ומצאי ביצה מתאימה. לפעמים מחפשים צבע, לפעמים צורה, ולפעמים גם את הציור. מי מתחבא בפנים?",
     "lang": "he"
@@ -6427,11 +6432,6 @@
   {
     "id": "play-logic-transform.magic-machine",
     "text": "מה ייצא ממכונת הקסמים?",
-    "lang": "he"
-  },
-  {
-    "id": "play-logic-order.seating",
-    "text": "איך החברים צריכים לשבת?",
     "lang": "he"
   },
   {

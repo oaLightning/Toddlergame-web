@@ -17128,6 +17128,16 @@
     "creditCost": 78,
     "creditCostEstimated": false
   },
+  "play-kitchen.recipes": {
+    "text": "מה נכין היום?",
+    "lang": "he",
+    "status": "pending",
+    "src": null,
+    "fingerprint": "4bded2194e146d6c0d9fd28d96c7c1c43822816015dd30454b4fff88fb7295e2",
+    "engine": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice": "Kore"
+  },
   "play.egg-match.instructions": {
     "text": "הסתכלי על ביצת הדוגמה ומצאי ביצה מתאימה. לפעמים מחפשים צבע, לפעמים צורה, ולפעמים גם את הציור. מי מתחבא בפנים?",
     "lang": "he",
@@ -17175,16 +17185,6 @@
     "status": "pending",
     "src": null,
     "fingerprint": "8d8261af75fc1a2b26bbed5e9f2622d439202915f6aee6a7811abaa5445e7734",
-    "engine": "gemini",
-    "model": "gemini-2.5-flash-preview-tts",
-    "voice": "Kore"
-  },
-  "play-logic-order.seating": {
-    "text": "איך החברים צריכים לשבת?",
-    "lang": "he",
-    "status": "pending",
-    "src": null,
-    "fingerprint": "26585d1183acadaf1d993ac53b998ecf2ea184df5c213717abd51dc33cfe076a",
     "engine": "gemini",
     "model": "gemini-2.5-flash-preview-tts",
     "voice": "Kore"
