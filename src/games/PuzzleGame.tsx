@@ -1,18 +1,11 @@
 import {useEffect,useRef,useState} from 'react';
 import type {CSSProperties,PointerEvent} from 'react';
 import {assetUrl,sound} from '../audio';
+import {puzzlePictures as pictures} from '../content/puzzle-pictures';
 import {drawPuzzleScene,pieceCanSnap,puzzleGrid,PUZZLE_SIZES,shuffledPieces} from './puzzle';
 import './puzzle.css';
 
 export interface PuzzleGameProps {onComplete:()=>void;onRestart?:()=>void;narration:boolean;effects:boolean;image?:string}
-const pictures=[
- {id:'elsa',name:'אלזה',src:'characters/elsa.webp'},
- {id:'anna',name:'אנה',src:'characters/anna.webp'},
- {id:'bluey',name:'בלואי',src:'characters/bluey.webp'},
- {id:'bingo',name:'בינגו',src:'characters/bingo.webp'},
- {id:'moana',name:'מואנה',src:'characters/moana.webp'},
- {id:'rapunzel',name:'רפונזל',src:'characters/rapunzel.webp'},
-];
 type Rect={left:number;top:number;width:number;height:number};
 type Drag={pointerId:number;id:number;x:number;y:number;rx:number;ry:number;width:number;height:number;startX:number;startY:number;home:Rect};
 type ReturnPiece={id:number;from:Rect;to:Rect};
@@ -33,31 +26,37 @@ export default function PuzzleGame({onComplete,onRestart,effects,image}:PuzzleGa
  const [note,setNote]=useState('');
  const complete=useRef(false);
  const {columns,rows}=puzzleGrid(count);
- const src=image??picture.src;
+ const src=image??`characters/${picture.id}.webp`;
 
  useEffect(()=>{
   let cancelled=false;setArt('');setError('');
-  const img=new Image();
-  img.onload=()=>{
+  function load(path:string){
+   return new Promise<HTMLImageElement>((resolve,reject)=>{
+    const img=new Image();
+    img.onload=()=>resolve(img);
+    img.onerror=reject;
+    img.src=assetUrl(path);
+   });
+  }
+  Promise.all([load(src),load(`puzzle-scenes/${picture.scene}.webp`).catch(()=>null)]).then(([img,background])=>{
+   if(cancelled)return;
    const canvas=document.createElement('canvas');canvas.width=600;canvas.height=800;
    const ctx=canvas.getContext('2d');
-   if(!ctx){setError('לא הצלחנו להכין את התמונה. נסי תמונה אחרת.');return;}
-   drawPuzzleScene(ctx,picture.id);
-   // A smaller portrait preserves the surrounding story scene across all puzzle rows.
-   const frame={x:173,y:240,w:254,h:340};
-   ctx.save();ctx.shadowColor='#77638a44';ctx.shadowBlur=14;ctx.fillStyle='#fff9ed';
-   ctx.beginPath();ctx.roundRect(frame.x-9,frame.y-9,frame.w+18,frame.h+18,90);ctx.fill();ctx.restore();
-   ctx.save();ctx.beginPath();ctx.roundRect(frame.x,frame.y,frame.w,frame.h,82);ctx.clip();
-   const scale=Math.max(frame.w/img.naturalWidth,frame.h/img.naturalHeight);
+   if(!ctx)throw Error('Canvas is unavailable');
+   if(background)ctx.drawImage(background,0,0,600,800);
+   else drawPuzzleScene(ctx,picture.id);
+   const frame={x:181,y:260,w:238,h:288};
+   ctx.save();ctx.shadowColor='#4e364466';ctx.shadowBlur=16;ctx.fillStyle='#fff9ed';
+   ctx.beginPath();ctx.roundRect(frame.x-8,frame.y-8,frame.w+16,frame.h+16,80);ctx.fill();ctx.restore();
+   ctx.save();ctx.beginPath();ctx.roundRect(frame.x,frame.y,frame.w,frame.h,72);ctx.clip();
+   const scale=Math.min(frame.w/img.naturalWidth,frame.h/img.naturalHeight);
    const w=img.naturalWidth*scale,h=img.naturalHeight*scale;
-   ctx.fillStyle='#e7d8eb';ctx.fillRect(frame.x,frame.y,frame.w,frame.h);
+   ctx.fillStyle=picture.accent;ctx.fillRect(frame.x,frame.y,frame.w,frame.h);
    ctx.drawImage(img,frame.x+(frame.w-w)/2,frame.y+(frame.h-h)/2,w,h);ctx.restore();
-   ctx.strokeStyle='#fff8ec';ctx.lineWidth=6;ctx.beginPath();ctx.roundRect(frame.x,frame.y,frame.w,frame.h,82);ctx.stroke();
-   if(!cancelled)setArt(canvas.toDataURL('image/webp',.92));
-  };
-  img.onerror=()=>{if(!cancelled)setError('התמונה לא נטענה. בחרי תמונה אחרת.');};
-  img.src=assetUrl(src);return()=>{cancelled=true;};
- },[src,picture.id]);
+   setArt(canvas.toDataURL('image/webp',.91));
+  }).catch(()=>{if(!cancelled)setError('התמונה לא נטענה. בחרי תמונה אחרת.');});
+  return()=>{cancelled=true;};
+ },[src,picture]);
 
  useEffect(()=>{
   if(!returning||!returnRef.current)return;

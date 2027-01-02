@@ -27,7 +27,7 @@ type Feature = keyof LogicToken;
 type Random = ()=>number;
 type Palette = Record<Feature,number[]>;
 export type LogicTileRound = {
-  mode:Exclude<LogicMode,'order'>;
+  mode:LogicMode;
   prompt:LogicPrompt;
   figures:'shapes'|'friends';
   board:(LogicToken|null)[];
@@ -36,14 +36,6 @@ export type LogicTileRound = {
   companions?:LogicToken[];
   correct:number;
 };
-export type OrderClue =
-  | {kind:'seat'; friend:number; seat:number}
-  | {kind:'left'|'next'|'just-left'; first:number; second:number};
-export type OrderRound = {
-  mode:'order'; size:number; clues:OrderClue[]; choices:number[][]; correct:number;
-};
-export type LogicRound = LogicTileRound|OrderRound;
-
 const indices=(length:number)=>Array.from({length},(_,index)=>index);
 const pick=<T>(items:readonly T[],random:Random)=>items[Math.floor(random()*items.length)];
 function shuffled<T>(items:readonly T[],random:Random):T[]{
@@ -180,50 +172,10 @@ function transform(level:number,palette:Palette,random:Random){
     ...options(answer,[...features],palette,level<6?3:4,random)};
 }
 
-export function orderClueMatches(lineup:readonly number[],clue:OrderClue){
-  if(clue.kind==='seat')return lineup[clue.seat]===clue.friend;
-  const left=lineup.indexOf(clue.first),right=lineup.indexOf(clue.second);
-  if(clue.kind==='left')return left<right;
-  if(clue.kind==='next')return Math.abs(left-right)===1;
-  return right-left===1;
-}
-
-function arrangements(people:number[]):number[][]{
-  if(people.length<2)return [people];
-  return people.flatMap(person=>arrangements(people.filter(other=>other!==person)).map(rest=>[person,...rest]));
-}
-
-function orderPuzzle(level:number,random:Random):OrderRound{
-  const size=level<3?2:level<logicChallengeStart?3:4;
-  const answer=shuffled(indices(logicFriends.length),random).slice(0,size);
-  const [a,b,c,d]=answer;
-  const left=(first:number,second:number):OrderClue=>({kind:'left',first,second});
-  const next=(first:number,second:number):OrderClue=>({kind:'next',first,second});
-  const seat=(friend:number,position:number):OrderClue=>({kind:'seat',friend,seat:position});
-  let plan:OrderClue[];
-  switch(Math.floor(level/3)){
-    case 0: plan=[left(a,b)]; break;
-    case 1: plan=[seat(b,1),left(a,c)]; break;
-    case 2: plan=[left(a,b),left(b,c)]; break;
-    case 3: plan=[seat(a,0),next(a,b)]; break;
-    case 4: plan=pick([[seat(a,0),next(a,b),left(c,d)],[seat(d,3),next(c,d),left(a,b)]],random); break;
-    default: plan=[seat(b,1),left(a,c),left(b,d),{kind:'just-left',first:c,second:d}];
-  }
-  const clues=shuffled(plan,random);
-  const distractors=shuffled(arrangements(answer),random)
-    .filter(lineup=>!clues.every(clue=>orderClueMatches(lineup,clue)))
-    .map(lineup=>({lineup,score:clues.filter(clue=>orderClueMatches(lineup,clue)).length}))
-    .sort((a,b)=>b.score-a.score)
-    .slice(0,level<6?2:3).map(candidate=>candidate.lineup);
-  const choices=shuffled([answer,...distractors],random);
-  return {mode:'order',size,clues,choices,correct:choices.indexOf(answer)};
-}
-
 const makeRound={pattern,odd:oddOneOut,matrix,transform};
 export const logicChallengeStart=12;
 export const logicRoundCount=24;
-export function makeLogicRounds(mode:LogicMode,random=Math.random):LogicRound[]{
-  if(mode==='order')return indices(18).map(level=>orderPuzzle(level,random));
+export function makeLogicRounds(mode:LogicMode,random=Math.random):LogicTileRound[]{
   return indices(mode==='transform'?18:logicRoundCount).map(level=>{
     const figures=level>=3&&level%3===1?'friends':'shapes';
     const palette={
